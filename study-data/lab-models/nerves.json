@@ -292,12 +292,12 @@
       "annotation": {
         "kind": "arrow",
         "target": [
-          183,
+          167,
           338
         ],
         "tail": [
-          105,
-          366
+          101,
+          359
         ]
       },
       "questions": [
@@ -332,7 +332,8 @@
         ],
         "scale": 1
       },
-      "imageSha256": "e76ea414ea24eaf895ac60a32b9e9a197f34de9a96d7100f89e0ca0f4cee67a2"
+      "imageSha256": "f76d4dbb173e4bebce5e5bdd3241626b126f0fcddbc194cee7935f782cf452e7",
+      "reference": "Pointer corrected onto the visible lateral forearm nerve itself, rather than the space between the radial and median nerves."
     },
     {
       "id": "nerves-07",
