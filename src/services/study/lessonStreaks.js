@@ -2,7 +2,7 @@ import { STUDY_AWARD_SQL } from './rewards.js';
 import { DEFAULT_ECONOMY_DATA } from '../../utils/constants.js';
 import pgConfig from '../../config/database/postgres.js';
 import { logger } from '../../utils/logger.js';
-export const LESSON_FIRE_EMOJI = '<:fire:1576637392238936166>';
+export const LESSON_FIRE_EMOJI = '<a:fire:1576637392238936166>';
 export const LESSON_DAY_MS = 24 * 60 * 60 * 1000;
 export const LESSON_WARNING_MS = 2 * 60 * 60 * 1000;
 export const LESSON_CHALLENGES = [{ days: 25, bonus: 1000 }, { days: 50, bonus: 2500 }];
