@@ -1,0 +1,387 @@
+{
+  "course": "Anatomy Lab",
+  "category": "Muscles",
+  "modelGroup": "3D Neuromuscular Junction Model",
+  "source": "User-provided SOMSO BS 36 model photo and labeled skeletal muscle review slide. Sarcoplasm located using SOMSO BS 36 model key.",
+  "models": [
+    {
+      "id": "neuromuscular-junction-01",
+      "name": "Neuromuscular junction",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-01",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Neuromuscular junction",
+            "Synaptic knob",
+            "Axon of the motor neuron",
+            "Sarcomeres"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "Neuromuscular junction",
+            "NMJ",
+            "myoneural junction"
+          ],
+          "explanation": "The site where the motor neuron communicates with the skeletal muscle fiber.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-01.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          36,
+          135
+        ],
+        "tip": [
+          81,
+          179
+        ]
+      },
+      "imageSha256": "c18c263b303563064b1a38538261d474d7127a5b79971c251a296d6ff6f956d7"
+    },
+    {
+      "id": "neuromuscular-junction-02",
+      "name": "Synaptic knob",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-02",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axon of the motor neuron",
+            "Synaptic knob",
+            "Sarcomeres",
+            "Myofibrils"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "Synaptic knob",
+            "synaptic end bulb",
+            "terminal bouton",
+            "axon terminal"
+          ],
+          "explanation": "The swollen presynaptic ending releases acetylcholine onto the muscle fiber.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-02.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          6,
+          240
+        ],
+        "tip": [
+          47,
+          284
+        ]
+      },
+      "imageSha256": "1f387a1758a7de6934d71840778766aec9357b43dbe096b1bde95d08d8b351b2"
+    },
+    {
+      "id": "neuromuscular-junction-03",
+      "name": "Axon of the motor neuron",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-03",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sarcomeres",
+            "Myofibrils",
+            "Axon of the motor neuron",
+            "Nuclei"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "Axon of the motor neuron",
+            "motor neuron axon",
+            "motor axon",
+            "axon"
+          ],
+          "explanation": "This long projection carries the motor neuron\u2019s action potential toward the junction.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-03.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          150,
+          465
+        ],
+        "tip": [
+          69,
+          456
+        ]
+      },
+      "imageSha256": "bed5e3a827ba83cfe6b2cc223a6cb43a25c82de6babba2512ea8606743c2b4b8"
+    },
+    {
+      "id": "neuromuscular-junction-04",
+      "name": "Sarcomeres",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-04",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Myofibrils",
+            "Nuclei",
+            "Sarcolemma",
+            "Sarcomeres"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "Sarcomeres",
+            "sarcomere"
+          ],
+          "explanation": "Each sarcomere is a repeating contractile unit between two Z discs.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-04.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          399,
+          100
+        ],
+        "tip": [
+          371,
+          130
+        ]
+      },
+      "imageSha256": "faead19bc18378f4a3ead037bfe0f04b602407270f24c563420ff9ad63b79f88"
+    },
+    {
+      "id": "neuromuscular-junction-05",
+      "name": "Myofibrils",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-05",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Myofibrils",
+            "Nuclei",
+            "Sarcolemma",
+            "Endomysium"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "Myofibrils",
+            "myofibril"
+          ],
+          "explanation": "These longitudinal bundles inside the muscle fiber contain repeating sarcomeres.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-05.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          306,
+          204
+        ],
+        "tip": [
+          345,
+          179
+        ]
+      },
+      "imageSha256": "c54bb648f8c0df1c493e544b605b054ce80d1c33a83827b9f87cf3c6f0e7edc4"
+    },
+    {
+      "id": "neuromuscular-junction-06",
+      "name": "Nuclei",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-06",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sarcolemma",
+            "Nuclei",
+            "Endomysium",
+            "Sarcoplasm"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "Nuclei",
+            "nucleus",
+            "muscle fiber nucleus",
+            "muscle fiber nuclei",
+            "myonucleus",
+            "myonuclei"
+          ],
+          "explanation": "Skeletal muscle fibers have multiple nuclei near the cell membrane.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-06.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          508,
+          245
+        ],
+        "tip": [
+          465,
+          268
+        ]
+      },
+      "imageSha256": "0d4fd3ee7d24c73d14ef57c3b755c2b1d0d19b19c0ca0d605f00c16f5deac17e"
+    },
+    {
+      "id": "neuromuscular-junction-07",
+      "name": "Sarcolemma",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-07",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Endomysium",
+            "Sarcoplasm",
+            "Sarcolemma",
+            "Neuromuscular junction"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "Sarcolemma",
+            "muscle fiber membrane",
+            "muscle cell membrane"
+          ],
+          "explanation": "The sarcolemma is the plasma membrane of a muscle fiber.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-07.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          371,
+          457
+        ],
+        "tip": [
+          309,
+          442
+        ]
+      },
+      "imageSha256": "db2ef3eb7986bd54603ad1ce5179382f089c66f5cbe4bfd35f4ba7a2d3e3e804"
+    },
+    {
+      "id": "neuromuscular-junction-08",
+      "name": "Endomysium",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-08",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sarcoplasm",
+            "Neuromuscular junction",
+            "Synaptic knob",
+            "Endomysium"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "Endomysium"
+          ],
+          "explanation": "This thin connective tissue layer surrounds each individual muscle fiber.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-08.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          468,
+          594
+        ],
+        "tip": [
+          383,
+          561
+        ]
+      },
+      "imageSha256": "56fa0d13b498edb6bdc41982412b02b0bc844cbe8c8e8e39093bf75f2d80de48"
+    },
+    {
+      "id": "neuromuscular-junction-09",
+      "name": "Sarcoplasm",
+      "questions": [
+        {
+          "id": "lab-neuromuscular-junction-09",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sarcoplasm",
+            "Neuromuscular junction",
+            "Synaptic knob",
+            "Axon of the motor neuron"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "Sarcoplasm",
+            "muscle fiber cytoplasm",
+            "muscle cell cytoplasm"
+          ],
+          "explanation": "The sarcoplasm is the cytoplasm of the muscle fiber. The marker points to the model\u2019s region labeled 1.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "neuromuscular-junction/nmj-09.jpg",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          224,
+          80
+        ],
+        "tip": [
+          203,
+          125
+        ]
+      },
+      "imageSha256": "f7ead14db66be12e21e0c36bdfa09b9f07ab11010c34177b0aea529b66b3c6da"
+    }
+  ]
+}

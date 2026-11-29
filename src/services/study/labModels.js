@@ -47,6 +47,7 @@ export const LAB_SETS = [
     { id: 'eye-anatomy', title: '3D Model of Eye Anatomy', category: 'special-senses', showStructureList: true, models: eyeAnatomyModels.filter(model => model.verificationStatus !== 'pending'), pendingStructures: eyeAnatomyModels.filter(model => model.verificationStatus === 'pending').map(model => model.name) },
     { id: 'cow-eye-dissection', title: 'Cow Eye Dissection', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('cow-eye-dissection.json') },
     { id: 'lower-extremities', title: '3D Muscles of the lower extremities (hip, thigh, knee, leg, ankle, and foot)', category: 'muscular', showStructureList: true, models: loadModels('lower-extremities.json') },
+    { id: 'neuromuscular-junction', title: '3D Neuromuscular Junction Model', category: 'muscular', showStructureList: true, sharedPhoto: true, models: loadModels('neuromuscular-junction.json') },
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
