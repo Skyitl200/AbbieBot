@@ -35,6 +35,7 @@ export const LAB_SETS = [
     { id: 'urinary-system', title: '3D Model of Urinary System', category: 'urinary', models: loadModels('urinary-system.json') },
     { id: 'kidney', title: 'Kidney 3D Model', category: 'urinary', models: loadModels('kidney.json') },
     { id: 'bronchial-tree', title: 'Bronchial Tree 3D Model', category: 'respiratory', models: loadModels('bronchial-tree.json') },
+    { id: 'spinal-cord-cross-section', title: '3D Spinal cord cross-section', category: 'nervous', showStructureList: true, models: loadModels('spinal-cord-cross-section.json') },
     { id: 'nerves', title: '3D Model of the Nerves', category: 'nervous', showStructureList: true, models: nerveModels.filter(model => model.verificationStatus !== 'pending'), pendingStructures: nerveModels.filter(model => model.verificationStatus === 'pending').map(model => model.name) },
     { id: 'neuron', title: '3D Neuron Model', category: 'nervous', showStructureList: true, models: loadModels('neuron.json') },
     { id: 'brain-ventricles', title: '3D Model of the Brain Ventricles', category: 'nervous', showStructureList: true, models: loadModels('brain-ventricles.json') },

@@ -1,0 +1,991 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Nervous System",
+  "modelGroup": "3D Spinal cord cross-section",
+  "source": "122233.png from the user-uploaded 122233.zip. Full original dimensions and orientation are retained. The second user image is a location guide with opposite display orientation. Spinous process and vertebral body are excluded as requested.",
+  "sourceImageFile": "spinal-cord-cross-section-original.png",
+  "sourceImageSha256": "33f91e600fbd948918eca3dcb34548b1ac62c1b61e9bcc4fdbf5509be4a8d262",
+  "sourceImageSize": [
+    3817,
+    3019
+  ],
+  "models": [
+    {
+      "id": "spinal-cross-01",
+      "name": "Dorsal median sulcus",
+      "expectedImageFile": "spinal-cord-cross-section/scc-01.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1988,
+          1800
+        ],
+        "tail": [
+          1858,
+          2103
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal median sulcus",
+            "Central canal",
+            "Dorsal column",
+            "Dorsal root (sensory, afferent)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal median sulcus",
+            "posterior median sulcus"
+          ],
+          "explanation": "The shallow posterior midline groove lies on the dorsal side of the spinal cord.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "5bb251fa33c2efb8613e6f8c859526532c51506d235c8768991dd264f1f89af2"
+    },
+    {
+      "id": "spinal-cross-02",
+      "name": "Central canal",
+      "expectedImageFile": "spinal-cord-cross-section/scc-02.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1991,
+          1495
+        ],
+        "tail": [
+          1702,
+          1447
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Central canal",
+            "Dorsal column",
+            "Dorsal root (sensory, afferent)",
+            "Dorsal root ganglion (sensory)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "central canal"
+          ],
+          "explanation": "The small central canal contains cerebrospinal fluid and lies within the gray commissure.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "5e6c4c2f244485d4dee954fedb471bbe5d0eabda3e7795f9e636123cd0d836d9"
+    },
+    {
+      "id": "spinal-cross-03",
+      "name": "Dorsal column",
+      "expectedImageFile": "spinal-cord-cross-section/scc-03.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2068,
+          1686
+        ],
+        "tail": [
+          2198,
+          1988
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal column",
+            "Dorsal root (sensory, afferent)",
+            "Dorsal root ganglion (sensory)",
+            "Lateral column"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal column",
+            "posterior column",
+            "dorsal funiculus",
+            "posterior funiculus"
+          ],
+          "explanation": "The dorsal column is posterior white matter between the dorsal horns and posterior midline.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "17abd714feb1337a44cc2a07195b094c44015120f14c21bb15f253077cce2125"
+    },
+    {
+      "id": "spinal-cross-04",
+      "name": "Dorsal root (sensory, afferent)",
+      "expectedImageFile": "spinal-cord-cross-section/scc-04.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2398,
+          1625
+        ],
+        "tail": [
+          2704,
+          1683
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal root (sensory, afferent)",
+            "Dorsal root ganglion (sensory)",
+            "Lateral column",
+            "Spinal nerve"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal root",
+            "posterior root",
+            "dorsal root sensory afferent"
+          ],
+          "explanation": "The dorsal root carries sensory afferent fibres toward the spinal cord.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "07c0fc5b7d6622e0f6c8095c461a4d6ef4a21ec4d1cec323ccdd1c1ae34e90bc"
+    },
+    {
+      "id": "spinal-cross-05",
+      "name": "Dorsal root ganglion (sensory)",
+      "expectedImageFile": "spinal-cord-cross-section/scc-05.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          3070,
+          929
+        ],
+        "tail": [
+          3388,
+          728
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal root ganglion (sensory)",
+            "Lateral column",
+            "Spinal nerve",
+            "Ventral root"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal root ganglion",
+            "posterior root ganglion",
+            "spinal ganglion",
+            "dorsal root ganglion sensory"
+          ],
+          "explanation": "The dorsal root ganglion contains cell bodies of primary sensory neurons.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "5f01c34d80c449677f9f3501adc7c215549a16c41a8a8af237bd5168ddbc5f3b"
+    },
+    {
+      "id": "spinal-cross-06",
+      "name": "Lateral column",
+      "expectedImageFile": "spinal-cord-cross-section/scc-06.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2367,
+          1520
+        ],
+        "tail": [
+          2694,
+          1492
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral column",
+            "Spinal nerve",
+            "Ventral root",
+            "Ventral column"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral column",
+            "lateral funiculus"
+          ],
+          "explanation": "The lateral column is white matter lateral to the gray horns.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "ecc03bbad58747e7d4fc8d79c3883a101c1e2db8f1bfa033547de71922bdfa3e"
+    },
+    {
+      "id": "spinal-cross-07",
+      "name": "Spinal nerve",
+      "expectedImageFile": "spinal-cord-cross-section/scc-07.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "region",
+        "target": [
+          2672,
+          1164
+        ],
+        "radius": 45
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "The short mixed nerve is identified through the root-convergence region; the marker does not label the centre of the dorsal root ganglion as the spinal nerve.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-07",
+          "question": "Which mixed nerve is formed where the dorsal and ventral roots converge in the marked lateral root region?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spinal nerve",
+            "Ventral root",
+            "Ventral column",
+            "Ventral median fissure"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "spinal nerve",
+            "mixed spinal nerve"
+          ],
+          "explanation": "Dorsal and ventral roots unite to form a mixed spinal nerve containing sensory and motor fibres.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "84fe9a884e86bf2a683c0daef90d8bd14c86afd440f2d1dd6b669601bf3c1c78"
+    },
+    {
+      "id": "spinal-cross-08",
+      "name": "Ventral root",
+      "expectedImageFile": "spinal-cord-cross-section/scc-08.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2475,
+          1193
+        ],
+        "tail": [
+          2516,
+          983
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ventral root",
+            "Ventral column",
+            "Ventral median fissure",
+            "Gray commissure"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ventral root",
+            "anterior root",
+            "ventral root motor efferent"
+          ],
+          "explanation": "The ventral root carries motor efferent fibres away from the spinal cord.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "124457117913d5707465981aeca48517e11d999ea9864b8da65a654943d3fe77"
+    },
+    {
+      "id": "spinal-cross-09",
+      "name": "Ventral column",
+      "expectedImageFile": "spinal-cord-cross-section/scc-09.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2074,
+          1304
+        ],
+        "tail": [
+          2173,
+          1021
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-09",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ventral column",
+            "Ventral median fissure",
+            "Gray commissure",
+            "Ventral horn"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ventral column",
+            "anterior column",
+            "ventral funiculus",
+            "anterior funiculus"
+          ],
+          "explanation": "The ventral column is white matter on the anterior side of the cord.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "49bf083370d87fc9c4096f3fd2d91df9c3f44f08bc456595f4ed797423dad990"
+    },
+    {
+      "id": "spinal-cross-10",
+      "name": "Ventral median fissure",
+      "expectedImageFile": "spinal-cord-cross-section/scc-10.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1988,
+          1320
+        ],
+        "tail": [
+          1794,
+          1031
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-10",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ventral median fissure",
+            "Gray commissure",
+            "Ventral horn",
+            "Lateral horn"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ventral median fissure",
+            "anterior median fissure"
+          ],
+          "explanation": "The anterior midline fissure is deeper than the posterior median sulcus.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "0c866a7c16b5736798d67097acc7b28e36778f89bfce077461e3be93f5d1dcb2"
+    },
+    {
+      "id": "spinal-cross-11",
+      "name": "Gray commissure",
+      "expectedImageFile": "spinal-cord-cross-section/scc-11.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2036,
+          1492
+        ],
+        "tail": [
+          2153,
+          1218
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-11",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Gray commissure",
+            "Ventral horn",
+            "Lateral horn",
+            "Dorsal horn"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "gray commissure",
+            "grey commissure"
+          ],
+          "explanation": "The gray commissure connects the two sides of the spinal gray matter around the central canal.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "6b4f2de5708b4dd7b31d271bb1ab443cf5f188ec9290adf40b722a379aba46b9"
+    },
+    {
+      "id": "spinal-cross-12",
+      "name": "Ventral horn",
+      "expectedImageFile": "spinal-cord-cross-section/scc-12.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2201,
+          1371
+        ],
+        "tail": [
+          2481,
+          1256
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-12",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ventral horn",
+            "Lateral horn",
+            "Dorsal horn",
+            "Dura mater"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ventral horn",
+            "anterior horn",
+            "ventral gray horn",
+            "anterior gray horn"
+          ],
+          "explanation": "The ventral horn contains somatic motor neuron cell bodies.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "7e1d412c585b801b50aa2430f11b992819169127e593e944df1dacda555bcbae"
+    },
+    {
+      "id": "spinal-cross-13",
+      "name": "Lateral horn",
+      "expectedImageFile": "spinal-cord-cross-section/scc-13.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2332,
+          1444
+        ],
+        "tail": [
+          2640,
+          1333
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-13",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral horn",
+            "Dorsal horn",
+            "Dura mater",
+            "Pia mater"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral horn",
+            "lateral gray horn",
+            "lateral grey horn"
+          ],
+          "explanation": "The lateral horn is a lateral projection of gray matter associated with autonomic neurons.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "f46de6c23dca3a1d89d2018104b9d761d1c5651fd2835cac3c9bf6eae1c29d02"
+    },
+    {
+      "id": "spinal-cross-14",
+      "name": "Dorsal horn",
+      "expectedImageFile": "spinal-cord-cross-section/scc-14.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2233,
+          1657
+        ],
+        "tail": [
+          2589,
+          1848
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-14",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal horn",
+            "Dura mater",
+            "Pia mater",
+            "Arachnoid mater"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal horn",
+            "posterior horn",
+            "dorsal gray horn",
+            "posterior gray horn"
+          ],
+          "explanation": "The dorsal horn receives and processes sensory input.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "a7b9e08bbcf0bf7e46d675dd65cc07478f9841f791872dc800ebbbe529880970"
+    },
+    {
+      "id": "spinal-cross-15",
+      "name": "Dura mater",
+      "expectedImageFile": "spinal-cord-cross-section/scc-15.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2058,
+          1963
+        ],
+        "tail": [
+          2446,
+          2201
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-15",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dura mater",
+            "Pia mater",
+            "Arachnoid mater",
+            "Epidural space"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dura mater",
+            "dura"
+          ],
+          "explanation": "Dura mater is the tough outer meningeal covering, external to the arachnoid.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "ab1dc0f73c33f2a92964f36a4a115199d0d4a819d969fe8208bee4d9691a875f"
+    },
+    {
+      "id": "spinal-cross-16",
+      "name": "Pia mater",
+      "expectedImageFile": "spinal-cord-cross-section/scc-16.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2064,
+          1807
+        ],
+        "tail": [
+          2312,
+          2020
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-16",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pia mater",
+            "Arachnoid mater",
+            "Epidural space",
+            "Subarachnoid space"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pia mater",
+            "pia"
+          ],
+          "explanation": "Pia mater closely adheres to the surface of the spinal cord.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "def1b616644a9421fd8a44623e26aa2c5673cf3b61981ad9a7675d43bb969014"
+    },
+    {
+      "id": "spinal-cross-17",
+      "name": "Arachnoid mater",
+      "expectedImageFile": "spinal-cord-cross-section/scc-17.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2061,
+          1928
+        ],
+        "tail": [
+          2408,
+          2071
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-17",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Arachnoid mater",
+            "Epidural space",
+            "Subarachnoid space",
+            "Dorsal median sulcus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "arachnoid mater",
+            "arachnoid"
+          ],
+          "explanation": "Arachnoid mater lies internal to the dura and forms the outer boundary of the subarachnoid space.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "3fa0219ab829fb4dc311c9593bb5be7d93fb70ae8f1c14d4493dccde400baa40"
+    },
+    {
+      "id": "spinal-cross-18",
+      "name": "Epidural space",
+      "expectedImageFile": "spinal-cord-cross-section/scc-18.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2109,
+          1110
+        ],
+        "tail": [
+          2300,
+          913
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-18",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Epidural space",
+            "Subarachnoid space",
+            "Dorsal median sulcus",
+            "Central canal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "epidural space",
+            "spinal epidural space"
+          ],
+          "explanation": "The spinal epidural space lies between the dura and vertebral canal and contains fat and venous vessels.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "94e76d63bad3fa0c45c4a314c9b62f9bafa3b7a7ba657a0ec5c762720a169ca3"
+    },
+    {
+      "id": "spinal-cross-19",
+      "name": "Subarachnoid space",
+      "expectedImageFile": "spinal-cord-cross-section/scc-19.jpg",
+      "renderMethod": "original-photo-pointer-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2166,
+          1858
+        ],
+        "tail": [
+          2529,
+          1994
+        ]
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3817,
+          3019
+        ],
+        "scale": 1
+      },
+      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "questions": [
+        {
+          "id": "lab-spinal-cross-19",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subarachnoid space",
+            "Dorsal median sulcus",
+            "Central canal",
+            "Dorsal column"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subarachnoid space"
+          ],
+          "explanation": "The cerebrospinal-fluid-containing subarachnoid space lies between arachnoid and pia mater.",
+          "requiresModelImage": true
+        }
+      ],
+      "imageSha256": "49cca3ef200fe51eb622cd02af7539cbcdc6b993a2ab9a90b7de6b2fdf5eadb6"
+    }
+  ]
+}
