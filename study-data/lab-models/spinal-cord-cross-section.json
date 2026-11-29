@@ -326,12 +326,15 @@
       "expectedImageFile": "spinal-cord-cross-section/scc-07.jpg",
       "renderMethod": "original-photo-pointer-overlay",
       "annotation": {
-        "kind": "region",
+        "kind": "arrow",
         "target": [
-          2672,
-          1164
+          3510,
+          640
         ],
-        "radius": 45
+        "tail": [
+          3690,
+          800
+        ]
       },
       "view": {
         "crop": [
@@ -342,11 +345,11 @@
         ],
         "scale": 1
       },
-      "reference": "The short mixed nerve is identified through the root-convergence region; the marker does not label the centre of the dorsal root ganglion as the spinal nerve.",
+      "reference": "User-provided labeled reference identifies the spinal nerve at model landmark 20, lateral to the dorsal root ganglion. Pointer mapped to the same landmark on the original, unrotated photograph.",
       "questions": [
         {
           "id": "lab-spinal-cross-07",
-          "question": "Which mixed nerve is formed where the dorsal and ventral roots converge in the marked lateral root region?",
+          "question": "Which structure is indicated by the cyan pointer?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -362,11 +365,11 @@
             "spinal nerve",
             "mixed spinal nerve"
           ],
-          "explanation": "Dorsal and ventral roots unite to form a mixed spinal nerve containing sensory and motor fibres.",
+          "explanation": "The spinal nerve is a mixed nerve carrying sensory and motor fibres after the dorsal and ventral roots unite.",
           "requiresModelImage": true
         }
       ],
-      "imageSha256": "84fe9a884e86bf2a683c0daef90d8bd14c86afd440f2d1dd6b669601bf3c1c78"
+      "imageSha256": "b74a61b005def4f2c87e9142d1e6645a5496f97e77f0c93e63f321c4e9e4d294"
     },
     {
       "id": "spinal-cross-08",
