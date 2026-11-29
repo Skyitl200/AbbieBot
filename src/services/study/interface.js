@@ -177,7 +177,10 @@ async function editStudyReply(interaction, payload) {
 
 // Setup and feedback stay ephemeral; only question cards are published.
 async function publishQuestion(interaction, session) {
-    await editStudyReply(interaction, { content: 'Your question is posted below. Only you can answer it.', embeds: [], components: [] });
+    // Remove the private setup/previous feedback instead of posting a notice for every question.
+    if (interaction.deleteReply) await interaction.deleteReply().catch(error => {
+        if (Number(error.code) !== 10008) throw error;
+    });
     const message = await interaction.followUp({ ...questionMessage(session), flags: 0, allowedMentions: { parse: [] } });
     session.publicQuestionId = message.id;
 }
