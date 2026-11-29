@@ -42,7 +42,7 @@ export function classMessage(ownerId) {
             description: course.description || `Choose a ${course.label} category`,
         })));
     return { content: '', embeds: [new EmbedBuilder().setTitle('📚 Study Classes')
-        .setDescription(`Choose your class, then a category and session length. Correct answers earn **5–30 Merit Coins**, with higher amounts more likely.\n\n${LESSON_FIRE_EMOJI} **Lesson streaks:** answer every question in a full lab set, or answer 25 lecture questions in one session. Skips do not count. Earn one streak day per Eastern date; renew before the 24-hour deadline. Daily bonus: **50 + your streak day** Merit Coins. Optional 25- and 50-day challenges offer extra bonuses.`)], components: [row(menu), row(preferencesButton(ownerId))] };
+        .setDescription(`Choose your class, then a category and session length. Correct answers earn ${COIN_EMOJI} **5–30 Merit Coins**, with higher amounts more likely.\n\n${LESSON_FIRE_EMOJI} **Lesson streaks:** answer every question in a full lab set, or answer 25 lecture questions in one session. Skips do not count. Earn one streak day per Eastern date; renew before the 24-hour deadline. Daily bonus: ${COIN_EMOJI} **50 + your streak day** Merit Coins. Optional 25- and 50-day challenges offer extra bonuses.`)], components: [row(menu), row(preferencesButton(ownerId))] };
 }
 
 export function classCategoriesMessage(ownerId, classId, categories, requestedPage = 0) {
@@ -157,14 +157,14 @@ export function resultMessage(session, correct) {
         const streak = session.lessonStreak;
         embed.addFields({ name: `${LESSON_FIRE_EMOJI} Lesson streak`, value: `**${streak.current} day${streak.current === 1 ? '' : 's'}** · Best: **${streak.longest}**\n${streak.deadline <= Date.now() ? 'Your streak expired. A qualifying lesson on the next Eastern date starts a new streak.' : `${streak.credited ? 'Lesson credited.' : 'Already credited today (Eastern time).'} Next deadline: <t:${Math.floor(streak.deadline / 1000)}:f>.\nComplete a qualifying lesson on the next Eastern date before this deadline. A DM reminder is sent two hours before expiry; enable server DMs to receive it.`}` });
         const activeChallenges = LESSON_CHALLENGES.filter(c => streak.challenges?.[c.days]?.accepted && !streak.challenges[c.days].claimed);
-        if (activeChallenges.length) embed.addFields({ name: 'Accepted streak challenges', value: activeChallenges.map(c => `${streak.current}/${c.days} days · +${c.bonus} Merit Coins on completion`).join('\n') });
-        if (streak.bonus) embed.addFields({ name: 'Lesson streak reward', value: `+**${streak.dailyBonus} Merit Coins** daily bonus saved${streak.completedChallenges.map(c => `\n+**${c.bonus} Merit Coins** — ${c.days}-day challenge completed!`).join('')}` });
+        if (activeChallenges.length) embed.addFields({ name: 'Accepted streak challenges', value: activeChallenges.map(c => `${streak.current}/${c.days} days · ${COIN_EMOJI} +${c.bonus} Merit Coins on completion`).join('\n') });
+        if (streak.bonus) embed.addFields({ name: 'Lesson streak reward', value: `${COIN_EMOJI} +**${streak.dailyBonus} Merit Coins** daily bonus saved${streak.completedChallenges.map(c => `\n${COIN_EMOJI} +**${c.bonus} Merit Coins** — ${c.days}-day challenge completed!`).join('')}` });
     } else if (session.lessonStreakError) embed.addFields({ name: 'Lesson streak', value: 'Your answer is saved, but streak credit could not be saved. Select **Retry streak**.' });
     const components = unpaid ? [row(button(actionId(session, 'reward'), '🪙 Retry coins'))]
         : finished ? [row(button(`study:classes:${session.userId}`, '📚 Choose another class', ButtonStyle.Secondary))]
         : [row(button(actionId(session, 'next'), '➡️ Next Question'))];
     const offers = session.guildId && session.lessonStreak ? LESSON_CHALLENGES.filter(c => c.days > session.lessonStreak.current && !session.lessonStreak.challenges?.[c.days]?.accepted) : [];
-    if (offers.length) components.push(row(...offers.map(c => button(actionId(session, `challenge${c.days}`), `Accept ${c.days} days · +${c.bonus} Merit`, ButtonStyle.Secondary))));
+    if (offers.length) components.push(row(...offers.map(c => button(actionId(session, `challenge${c.days}`), `Accept ${c.days} days · +${c.bonus} Merit`, ButtonStyle.Secondary).setEmoji({ id: '1553709164012900404', name: 'MeritCoins', animated: true }))));
     if (session.lessonStreakError) components.push(row(button(actionId(session, 'streak'), 'Retry streak', ButtonStyle.Secondary)));
     components[0].addComponents(button(actionId(session, 'report'), 'Report', ButtonStyle.Secondary), questionToggleButton(session), preferencesButton(session.userId));
     return addLectureImage({ content: '', embeds: [embed], components }, q);
