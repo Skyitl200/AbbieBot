@@ -137,11 +137,18 @@ test('the 25th lecture answer credits the streak through the real interaction ha
     s.classId = 'ap_lecture'; s.index = 24;
     s.answeredQuestions = new Map(Array.from({ length: 24 }, (_, i) => [i, {}]));
     const db = database(); const replies = [];
+    s.publicQuestionId = 'public-question';
+    const publicEdits = [];
     const interaction = { guildId: 'guild', user: { id: 'user' }, customId: `study:choice:user:${s.id}:24:0:0`,
-        async deferUpdate() {}, async editReply(payload) { replies.push(payload); }, async reply(payload) { replies.push(payload); } };
+        async deferUpdate() {}, async editReply(payload) { replies.push(payload); }, async reply(payload) { replies.push(payload); },
+        async followUp(payload) { replies.push(payload); }, webhook: { async editMessage(id, payload) { publicEdits.push(payload); } } };
     await handleStudyInteraction(interaction, db.client, ['choice', 'user', s.id, '24', '0', '0']);
     assert.equal(s.lessonStreakRecorded, true);
     assert.equal(db.record.current, 1);
+    assert.equal(replies[0].flags, 64, 'Streak results are ephemeral');
+    assert.ok(replies[0].files.some(file => file.name === 'lesson-streak-celebration.gif'));
+    assert.deepEqual(publicEdits, [{ components: [] }], 'Public question receives no streak artwork');
+    assert.equal(s.lessonStreakCelebrationShown, true);
     assert.equal(s.reward.status, 'saved', s.reward.error);
     assert.equal(db.balance, 100 + s.reward.amount + 51);
     const payload = resultMessage(s, true);
