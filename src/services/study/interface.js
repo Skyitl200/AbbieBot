@@ -1,4 +1,4 @@
-import { addLessonStreakArtwork, prepareLessonStreakArtwork } from './lessonStreakArtwork.js';
+import { addLessonStreakArtwork, prepareLessonStreakArtwork, scheduleStreakArtworkRemoval } from './lessonStreakArtwork.js';
 import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
 import { creditTestQuestion } from '../studyTime/tracking.js';
 import { getQuestionPreferences, setQuestionEnabled, enabledQuestions } from './questionPreferences.js';
@@ -185,15 +185,19 @@ async function publishQuestion(interaction, session) {
 async function showResult(interaction, session, correct, client) {
     await updateLessonStreak(session, client);
     await prepareLessonStreakArtwork(session);
+    const result = resultMessage(session, correct);
+    const hasCelebration = result.files?.some(file => file.name === 'lesson-streak-celebration.gif');
     if (!session.publicQuestionId) {
-        await editStudyReply(interaction, resultMessage(session, correct));
+        const message = await editStudyReply(interaction, result);
+        if (hasCelebration) scheduleStreakArtworkRemoval(interaction.webhook, message?.id);
         if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
         if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
         return;
     }
     // Keep the question and image visible without publishing the student's answer or score.
     await interaction.webhook.editMessage(session.publicQuestionId, { components: [] });
-    await interaction.followUp({ ...resultMessage(session, correct), flags: MessageFlags.Ephemeral });
+    const message = await interaction.followUp({ ...result, flags: MessageFlags.Ephemeral });
+    if (hasCelebration) scheduleStreakArtworkRemoval(interaction.webhook, message?.id);
     if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
     if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
 }

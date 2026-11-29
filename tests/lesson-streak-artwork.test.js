@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { readFileSync } from 'node:fs';
 import { parseGIF } from 'gifuct-js';
-import { addLessonStreakArtwork, prepareLessonStreakArtwork, LESSON_STREAK_ARTWORK } from '../src/services/study/lessonStreakArtwork.js';
+import { addLessonStreakArtwork, prepareLessonStreakArtwork, LESSON_STREAK_ARTWORK, scheduleStreakArtworkRemoval } from '../src/services/study/lessonStreakArtwork.js';
 
 test('animated Christmas art preserves frames, timing and full dimensions; day counts differ', async () => {
     const original = parseGIF(readFileSync(LESSON_STREAK_ARTWORK.file));
@@ -63,4 +63,17 @@ test('days outside the holiday pack receive no wrong-day substitute', async () =
     const session = { lessonStreak: { credited: true, current: 91 } };
     await prepareLessonStreakArtwork(session);
     assert.equal(session.lessonStreakArtworkBuffer, undefined);
+});
+
+test('after ten seconds cleanup removes only artwork and retains the latest result and attachments', async () => {
+    let callback, delay, patch;
+    const latest = { embeds: [{ title: 'Updated reward and challenge progress' }, { image: { url: 'https://cdn.discordapp.com/attachments/123/lesson-streak-celebration.gif?token=abc' } }],
+        attachments: new Map([['quiz', { id: 'quiz', name: 'anatomy.png' }], ['art', { id: 'art', name: 'lesson-streak-celebration.gif' }]]) };
+    scheduleStreakArtworkRemoval({ async fetchMessage(id) { assert.equal(id, 'private-result'); return latest; },
+        async editMessage(id, value) { patch = value; } }, 'private-result', (fn, ms) => { callback = fn; delay = ms; return { unref() {} }; });
+    assert.equal(delay, 10000); assert.equal(patch, undefined);
+    await callback();
+    assert.deepEqual(patch.embeds, [{ title: 'Updated reward and challenge progress' }]);
+    assert.deepEqual(patch.attachments, [{ id: 'quiz' }]);
+    assert.equal(patch.components, undefined);
 });
