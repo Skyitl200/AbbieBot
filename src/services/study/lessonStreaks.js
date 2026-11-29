@@ -2,6 +2,7 @@ import { STUDY_AWARD_SQL } from './rewards.js';
 import { DEFAULT_ECONOMY_DATA } from '../../utils/constants.js';
 import pgConfig from '../../config/database/postgres.js';
 import { logger } from '../../utils/logger.js';
+export const LESSON_FIRE_EMOJI = '<:fire:1576637392238936166>';
 export const LESSON_DAY_MS = 24 * 60 * 60 * 1000;
 export const LESSON_WARNING_MS = 2 * 60 * 60 * 1000;
 export const LESSON_CHALLENGES = [{ days: 25, bonus: 1000 }, { days: 50, bonus: 2500 }];
@@ -127,7 +128,7 @@ export async function checkLessonStreakReminders(client, now = Date.now()) {
                 if (lessonReminderDue(record, Date.now())) {
                     try {
                         const user = await client.users.fetch(record.userId);
-                        await user.send({ content: `🔥 Your **${record.current}-day lesson streak** expires <t:${Math.floor(record.deadline / 1000)}:R> (<t:${Math.floor(record.deadline / 1000)}:f>).\nUse /test and answer every question in a full lab set, or answer at least 25 lecture questions in one session, before that deadline to keep it. Only one credit per Eastern date; if you already earned today’s credit, the next credit opens after midnight Eastern.`, allowedMentions: { parse: [] } });
+                        await user.send({ content: `${LESSON_FIRE_EMOJI} Your **${record.current}-day lesson streak** expires <t:${Math.floor(record.deadline / 1000)}:R> (<t:${Math.floor(record.deadline / 1000)}:f>).\nUse /test and answer every question in a full lab set, or answer at least 25 lecture questions in one session, before that deadline to keep it. Only one credit per Eastern date; if you already earned today’s credit, the next credit opens after midnight Eastern.`, allowedMentions: { parse: [] } });
                         record.remindedDeadline = record.deadline;
                         record.reminderRetryAt = null;
                     } catch (error) {

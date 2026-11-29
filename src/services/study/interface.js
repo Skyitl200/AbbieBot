@@ -1,4 +1,4 @@
-import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES } from './lessonStreaks.js';
+import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
 import { creditTestQuestion } from '../studyTime/tracking.js';
 import { getQuestionPreferences, setQuestionEnabled, enabledQuestions } from './questionPreferences.js';
 import { preferencesButton, questionToggleButton, preferenceList } from './questionPreferenceUi.js';
@@ -42,7 +42,7 @@ export function classMessage(ownerId) {
             description: course.description || `Choose a ${course.label} category`,
         })));
     return { content: '', embeds: [new EmbedBuilder().setTitle('📚 Study Classes')
-        .setDescription('Choose your class, then a category and session length. Correct answers earn **5–30 Merit Coins**, with higher amounts more likely.\n\n🔥 **Lesson streaks:** answer every question in a full lab set, or answer 25 lecture questions in one session. Skips do not count. Earn one streak day per Eastern date; renew before the 24-hour deadline. Daily bonus: **50 + your streak day** Merit Coins. Optional 25- and 50-day challenges offer extra bonuses.')], components: [row(menu), row(preferencesButton(ownerId))] };
+        .setDescription(`Choose your class, then a category and session length. Correct answers earn **5–30 Merit Coins**, with higher amounts more likely.\n\n${LESSON_FIRE_EMOJI} **Lesson streaks:** answer every question in a full lab set, or answer 25 lecture questions in one session. Skips do not count. Earn one streak day per Eastern date; renew before the 24-hour deadline. Daily bonus: **50 + your streak day** Merit Coins. Optional 25- and 50-day challenges offer extra bonuses.`)], components: [row(menu), row(preferencesButton(ownerId))] };
 }
 
 export function classCategoriesMessage(ownerId, classId, categories, requestedPage = 0) {
@@ -155,7 +155,7 @@ export function resultMessage(session, correct) {
     if (finished && !unpaid) embed.addFields({ name: '🏆 Test Complete', value: `Score: **${session.score}/${attempted} (${attempted ? Math.round(session.score / attempted * 100) : 0}%)**\n${COIN_EMOJI} Total Merit Coins Earned: **${totalEarned} Merit Coins**\nUse /test to study again.` });
     if (session.lessonStreak) {
         const streak = session.lessonStreak;
-        embed.addFields({ name: '🔥 Lesson streak', value: `**${streak.current} day${streak.current === 1 ? '' : 's'}** · Best: **${streak.longest}**\n${streak.deadline <= Date.now() ? 'Your streak expired. A qualifying lesson on the next Eastern date starts a new streak.' : `${streak.credited ? 'Lesson credited.' : 'Already credited today (Eastern time).'} Next deadline: <t:${Math.floor(streak.deadline / 1000)}:f>.\nComplete a qualifying lesson on the next Eastern date before this deadline. A DM reminder is sent two hours before expiry; enable server DMs to receive it.`}` });
+        embed.addFields({ name: `${LESSON_FIRE_EMOJI} Lesson streak`, value: `**${streak.current} day${streak.current === 1 ? '' : 's'}** · Best: **${streak.longest}**\n${streak.deadline <= Date.now() ? 'Your streak expired. A qualifying lesson on the next Eastern date starts a new streak.' : `${streak.credited ? 'Lesson credited.' : 'Already credited today (Eastern time).'} Next deadline: <t:${Math.floor(streak.deadline / 1000)}:f>.\nComplete a qualifying lesson on the next Eastern date before this deadline. A DM reminder is sent two hours before expiry; enable server DMs to receive it.`}` });
         const activeChallenges = LESSON_CHALLENGES.filter(c => streak.challenges?.[c.days]?.accepted && !streak.challenges[c.days].claimed);
         if (activeChallenges.length) embed.addFields({ name: 'Accepted streak challenges', value: activeChallenges.map(c => `${streak.current}/${c.days} days · +${c.bonus} Merit Coins on completion`).join('\n') });
         if (streak.bonus) embed.addFields({ name: 'Lesson streak reward', value: `+**${streak.dailyBonus} Merit Coins** daily bonus saved${streak.completedChallenges.map(c => `\n+**${c.bonus} Merit Coins** — ${c.days}-day challenge completed!`).join('')}` });
