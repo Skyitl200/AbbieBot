@@ -172,12 +172,12 @@
       "annotation": {
         "kind": "arrow",
         "target": [
-          2398,
-          1625
+          2592,
+          1368
         ],
         "tail": [
-          2704,
-          1683
+          2863,
+          1508
         ]
       },
       "view": {
@@ -189,7 +189,7 @@
         ],
         "scale": 1
       },
-      "reference": "Pointer located anatomically on the original user photograph; orientation retained with the vertebral body superior in the image and spinous process inferior.",
+      "reference": "Matches the user dorsal-root reference: the yellow posterior sensory root between the cord and dorsal root ganglion. Original photo orientation retained.",
       "questions": [
         {
           "id": "lab-spinal-cross-04",
@@ -214,7 +214,7 @@
           "requiresModelImage": true
         }
       ],
-      "imageSha256": "07c0fc5b7d6622e0f6c8095c461a4d6ef4a21ec4d1cec323ccdd1c1ae34e90bc"
+      "imageSha256": "93537206e002096fce5c7bfd37093a1d82e375787fd9c6953f9caf07e94081b4"
     },
     {
       "id": "spinal-cross-05",
