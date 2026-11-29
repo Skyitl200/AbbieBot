@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { parseGIF } from 'gifuct-js';
+import { addLessonStreakArtwork, prepareLessonStreakArtwork, LESSON_STREAK_ARTWORK } from '../src/services/study/lessonStreakArtwork.js';
+
+test('animated Christmas art preserves frames, timing and full dimensions; day counts differ', async () => {
+    const original = parseGIF(readFileSync(LESSON_STREAK_ARTWORK.file));
+    const one = { lessonStreak: { credited: true, current: 1 } };
+    const fifty = { lessonStreak: { credited: true, current: 50 } };
+    await prepareLessonStreakArtwork(one);
+    await prepareLessonStreakArtwork(fifty);
+    assert.ok(one.lessonStreakArtworkBuffer); assert.ok(fifty.lessonStreakArtworkBuffer);
+    assert.ok(fifty.lessonStreakArtworkBuffer.length < 8 * 1024 * 1024, 'Fits Discord upload limits');
+    assert.notDeepEqual(one.lessonStreakArtworkBuffer, fifty.lessonStreakArtworkBuffer);
+    const rendered = parseGIF(fifty.lessonStreakArtworkBuffer);
+    assert.equal(rendered.lsd.width, original.lsd.width); assert.equal(rendered.lsd.height, original.lsd.height);
+    const sourceFrames = original.frames.filter(f => f.image), frames = rendered.frames.filter(f => f.image);
+    assert.equal(frames.length, sourceFrames.length);
+    assert.deepEqual(frames.map(f => f.gce.delay), sourceFrames.map(f => f.gce.delay));
+    const existing = { embeds: [{ title: 'Quiz result' }], files: [{ name: 'anatomy.png' }] };
+    const result = addLessonStreakArtwork(existing, fifty);
+    assert.equal(result.embeds.length, 2); assert.equal(result.files.length, 2);
+    assert.equal(result.files[0].name, 'anatomy.png');
+    assert.match(result.embeds[1].toJSON().image.url, /\.gif$/);
+    assert.match(result.embeds[1].toJSON().title, /50-day/);
+    fifty.lessonStreakCelebrationShown = true;
+    assert.equal(addLessonStreakArtwork(existing, fifty), existing);
+    assert.equal(addLessonStreakArtwork(existing, { lessonStreak: { credited: false } }), existing);
+});

@@ -23,3 +23,7 @@ A minute cron job checks active streaks with two hours or less remaining, and se
 ## Validation
 
 `node --test tests/lesson-streaks.test.js` covers qualification, dates, deadlines, expiry, skipped answers, daily and milestone rewards, opt-in, transactional rollback, lost acknowledgements, reminder retries/deduplication, and the actual 25th-answer interaction path.
+
+## Seasonal celebration artwork
+
+A new daily credit displays a separate Christmas GIF beneath the private quiz results, preserving the lesson image. The current streak count is overlaid in gold. Animation, source framing and frame delays are preserved. Same-day repeats and challenge opt-ins do not show it again. The uploaded source is `src/assets/lesson-streaks/christmas.gif`; replace the seasonal configuration in `lessonStreakArtwork.js` after the holidays. Digits use rasterized DejaVu Sans Bold glyphs. Rendering runs in a worker, one render at a time, with a bounded eight-count cache so it does not block Discord's event loop. Rendering failures do not roll back an earned streak or reward.

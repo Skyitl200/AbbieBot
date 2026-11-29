@@ -1,3 +1,4 @@
+import { addLessonStreakArtwork, prepareLessonStreakArtwork } from './lessonStreakArtwork.js';
 import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
 import { creditTestQuestion } from '../studyTime/tracking.js';
 import { getQuestionPreferences, setQuestionEnabled, enabledQuestions } from './questionPreferences.js';
@@ -167,7 +168,7 @@ export function resultMessage(session, correct) {
     if (offers.length) components.push(row(...offers.map(c => button(actionId(session, `challenge${c.days}`), `Accept ${c.days} days · +${c.bonus} Merit`, ButtonStyle.Secondary).setEmoji({ id: '1553709164012900404', name: 'MeritCoins', animated: true }))));
     if (session.lessonStreakError) components.push(row(button(actionId(session, 'streak'), 'Retry streak', ButtonStyle.Secondary)));
     components[0].addComponents(button(actionId(session, 'report'), 'Report', ButtonStyle.Secondary), questionToggleButton(session), preferencesButton(session.userId));
-    return addLectureImage({ content: '', embeds: [embed], components }, q);
+    return addLessonStreakArtwork(addLectureImage({ content: '', embeds: [embed], components }, q), session);
 }
 
 async function editStudyReply(interaction, payload) {
@@ -183,14 +184,17 @@ async function publishQuestion(interaction, session) {
 
 async function showResult(interaction, session, correct, client) {
     await updateLessonStreak(session, client);
+    await prepareLessonStreakArtwork(session);
     if (!session.publicQuestionId) {
         await editStudyReply(interaction, resultMessage(session, correct));
+        if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
         if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
         return;
     }
     // Keep the question and image visible without publishing the student's answer or score.
     await interaction.webhook.editMessage(session.publicQuestionId, { components: [] });
     await interaction.followUp({ ...resultMessage(session, correct), flags: MessageFlags.Ephemeral });
+    if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
     if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
 }
 
