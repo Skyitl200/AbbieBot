@@ -2,7 +2,7 @@
   "course": "Anatomy Lab",
   "category": "Special Senses",
   "modelGroup": "Cow Eye Dissection",
-  "source": "User-provided unlabeled cow eye dissection photo; user-provided labeled image used to locate visible structures. The cornea was excluded because its location could not be distinguished clearly on the clean photo.",
+  "source": "User-provided unlabeled cow eye dissection photo; user-provided labeled image used to locate visible structures. The reference labels the overlapping front region cornea; the marked blue oval is interpreted here as the lens based on its appearance.",
   "models": [
     {
       "id": "cow-eye-dissection-01",
@@ -26,7 +26,7 @@
             "Lens",
             "crystalline lens"
           ],
-          "explanation": "The lens focuses incoming light onto the retina.",
+          "explanation": "The lens sits behind the iris and helps focus incoming light onto the retina.",
           "requiresModelImage": true
         }
       ],
@@ -43,7 +43,7 @@
           201
         ]
       },
-      "imageSha256": "67fa94d8092fa50cda7a331a7201f051d843077630a68c5d2197d7f6615a24ce"
+      "imageSha256": "39ed02ba51bac903ac2edcc84fb8a9fc092ce9a1d0c8846189f95d61359d2a90"
     },
     {
       "id": "cow-eye-dissection-02",
@@ -83,7 +83,7 @@
           278
         ]
       },
-      "imageSha256": "22c846c574fa2da1435802935d9b7473906496161cc930a958eb782d2fe8acf5"
+      "imageSha256": "d2838fd7b08fa5161a56fd250de3f431dcde444d6ca134fb005504df30ab7126"
     },
     {
       "id": "cow-eye-dissection-03",
@@ -123,7 +123,7 @@
           339
         ]
       },
-      "imageSha256": "3eba7d5617cf9b6e0aa883101146af69a75bad3d4c2a8cde7e5a475cb34e9400"
+      "imageSha256": "659f1a12e9c9f3b17ffdecef1a28e35daa8823e339de44ef3bb43c9309063ab7"
     },
     {
       "id": "cow-eye-dissection-04",
@@ -164,7 +164,7 @@
           136
         ]
       },
-      "imageSha256": "bb24a5f56ba61586e7a256a30e2db507501b4ba4e8082128b00e117acfb62309"
+      "imageSha256": "bc43d3bff70239ce726c32e058bd9a36bcc20b422d6d32ebd1b24402d57d1444"
     },
     {
       "id": "cow-eye-dissection-05",
@@ -206,7 +206,7 @@
           86
         ]
       },
-      "imageSha256": "899531072e5e0db01d93a78e778d6c69a84858f2874dc80349422dba819eb2ce"
+      "imageSha256": "c61086e2d3e2a5e69e689ddcfcab5471d07b9a196c129627f4814998eb0748d3"
     },
     {
       "id": "cow-eye-dissection-06",
@@ -249,7 +249,7 @@
           197
         ]
       },
-      "imageSha256": "560f8457231da1f135750b3869ee8562abee434814d85cca9ef6e9e0ace9fcfa"
+      "imageSha256": "ad324f1e407e14728b8534a8d87b6fce6ba77ae1e3e077b54f9be62ee5b126ed"
     },
     {
       "id": "cow-eye-dissection-07",
@@ -290,7 +290,7 @@
           366
         ]
       },
-      "imageSha256": "063cb67be6f077e0a38f472b211188678faaae11464ca818768b87b84053507b"
+      "imageSha256": "2305cbfde6008ab127dcffcf41087e21045d4a2f62e3c64243ff09195796ee89"
     }
   ]
 }
