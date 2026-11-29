@@ -33,3 +33,28 @@ export function addLessonStreakArtwork(payload, session, artwork = LESSON_STREAK
         files: [...(payload.files || []), { attachment: session.lessonStreakArtworkBuffer, name: filename }],
     };
 }
+
+export const STREAK_ARTWORK_VISIBLE_MS = 10_000;
+export function scheduleStreakArtworkRemoval(webhook, messageId, schedule = setTimeout) {
+    if (!messageId || !webhook?.fetchMessage || !webhook?.editMessage) return;
+    const timer = schedule(async () => {
+        try {
+            // Read the latest message so accepting a challenge or retrying a save
+            // during these ten seconds cannot be overwritten by an old result.
+            const message = await webhook.fetchMessage(messageId);
+            const embeds = message.embeds.map(embed => embed.toJSON?.() || embed);
+            const remaining = embeds.filter(embed => !embed.image?.url?.includes('lesson-streak-celebration.gif'));
+            const attachments = [...message.attachments.values()];
+            const retained = attachments.filter(file => file.name !== 'lesson-streak-celebration.gif');
+            if (remaining.length === embeds.length && retained.length === attachments.length) return;
+            await webhook.editMessage(messageId, { embeds: remaining, attachments: retained.map(file => ({ id: file.id })) });
+        } catch (error) {
+            // Dismissed ephemeral messages and expired tokens need no retry.
+            if (![10008, 10015, 50027].includes(Number(error.code))) {
+                const { logger } = await import('../../utils/logger.js');
+                logger.warn('Streak celebration cleanup failed', { message: error.message });
+            }
+        }
+    }, STREAK_ARTWORK_VISIBLE_MS);
+    timer?.unref?.();
+}
