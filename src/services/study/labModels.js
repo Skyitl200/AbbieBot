@@ -45,6 +45,7 @@ export const LAB_SETS = [
     { id: 'ear-model', title: '3D Model of the Ear', category: 'special-senses', showStructureList: true, models: loadModels('ear-model.json') },
     { id: 'inner-ear', title: '3D Structure of the Inner Ear', category: 'special-senses', showStructureList: true, models: loadModels('inner-ear.json') },
     { id: 'eye-anatomy', title: '3D Model of Eye Anatomy', category: 'special-senses', showStructureList: true, models: eyeAnatomyModels.filter(model => model.verificationStatus !== 'pending'), pendingStructures: eyeAnatomyModels.filter(model => model.verificationStatus === 'pending').map(model => model.name) },
+    { id: 'cow-eye-dissection', title: 'Cow Eye Dissection', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('cow-eye-dissection.json') },
     { id: 'lower-extremities', title: '3D Muscles of the lower extremities (hip, thigh, knee, leg, ankle, and foot)', category: 'muscular', showStructureList: true, models: loadModels('lower-extremities.json') },
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];

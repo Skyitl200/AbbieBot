@@ -1,0 +1,296 @@
+{
+  "course": "Anatomy Lab",
+  "category": "Special Senses",
+  "modelGroup": "Cow Eye Dissection",
+  "source": "User-provided unlabeled cow eye dissection photo; user-provided labeled image used to locate visible structures. The cornea was excluded because its location could not be distinguished clearly on the clean photo.",
+  "models": [
+    {
+      "id": "cow-eye-dissection-01",
+      "name": "Lens",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-01",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lens",
+            "Iris",
+            "Sclera",
+            "Detached retina"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "Lens",
+            "crystalline lens"
+          ],
+          "explanation": "The lens focuses incoming light onto the retina.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-01.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          250,
+          230
+        ],
+        "tip": [
+          213,
+          201
+        ]
+      },
+      "imageSha256": "67fa94d8092fa50cda7a331a7201f051d843077630a68c5d2197d7f6615a24ce"
+    },
+    {
+      "id": "cow-eye-dissection-02",
+      "name": "Iris",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-02",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sclera",
+            "Iris",
+            "Detached retina",
+            "Optic nerve"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "Iris"
+          ],
+          "explanation": "The iris controls pupil diameter and regulates how much light enters.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-02.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          101,
+          327
+        ],
+        "tip": [
+          148,
+          278
+        ]
+      },
+      "imageSha256": "22c846c574fa2da1435802935d9b7473906496161cc930a958eb782d2fe8acf5"
+    },
+    {
+      "id": "cow-eye-dissection-03",
+      "name": "Sclera",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-03",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Detached retina",
+            "Optic nerve",
+            "Sclera",
+            "Blind spot"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "Sclera"
+          ],
+          "explanation": "The sclera is the tough outer coat that protects the eye and helps maintain its shape.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-03.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          243,
+          389
+        ],
+        "tip": [
+          275,
+          339
+        ]
+      },
+      "imageSha256": "3eba7d5617cf9b6e0aa883101146af69a75bad3d4c2a8cde7e5a475cb34e9400"
+    },
+    {
+      "id": "cow-eye-dissection-04",
+      "name": "Detached retina",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-04",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Optic nerve",
+            "Blind spot",
+            "Tapetum lucidum",
+            "Detached retina"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "Detached retina",
+            "retina"
+          ],
+          "explanation": "The thin retina detects light. Here, it has peeled away from the underlying tissue.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-04.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          484,
+          104
+        ],
+        "tip": [
+          505,
+          136
+        ]
+      },
+      "imageSha256": "bb24a5f56ba61586e7a256a30e2db507501b4ba4e8082128b00e117acfb62309"
+    },
+    {
+      "id": "cow-eye-dissection-05",
+      "name": "Optic nerve",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-05",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Optic nerve",
+            "Blind spot",
+            "Tapetum lucidum",
+            "Lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "Optic nerve",
+            "cranial nerve II",
+            "CN II"
+          ],
+          "explanation": "The optic nerve carries visual signals from the retina to the brain.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-05.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          636,
+          44
+        ],
+        "tip": [
+          594,
+          86
+        ]
+      },
+      "imageSha256": "899531072e5e0db01d93a78e778d6c69a84858f2874dc80349422dba819eb2ce"
+    },
+    {
+      "id": "cow-eye-dissection-06",
+      "name": "Blind spot",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-06",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tapetum lucidum",
+            "Blind spot",
+            "Lens",
+            "Iris"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "Blind spot",
+            "optic disc",
+            "optic disk",
+            "optic nerve head"
+          ],
+          "explanation": "At the optic disc, retinal nerve fibers exit the eye. This area has no photoreceptors.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-06.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          646,
+          223
+        ],
+        "tip": [
+          562,
+          197
+        ]
+      },
+      "imageSha256": "560f8457231da1f135750b3869ee8562abee434814d85cca9ef6e9e0ace9fcfa"
+    },
+    {
+      "id": "cow-eye-dissection-07",
+      "name": "Tapetum lucidum",
+      "questions": [
+        {
+          "id": "lab-cow-eye-dissection-07",
+          "question": "What structure is indicated by the marker?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lens",
+            "Iris",
+            "Tapetum lucidum",
+            "Sclera"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "Tapetum lucidum",
+            "tapetum"
+          ],
+          "explanation": "This reflective layer helps cattle see in dim light by reflecting light back through the retina.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "cow-eye-dissection/cow-eye-07.png",
+      "renderMethod": "original-photo-arrow-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tail": [
+          548,
+          426
+        ],
+        "tip": [
+          521,
+          366
+        ]
+      },
+      "imageSha256": "063cb67be6f077e0a38f472b211188678faaae11464ca818768b87b84053507b"
+    }
+  ]
+}
