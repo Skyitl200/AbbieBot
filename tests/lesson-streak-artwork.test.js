@@ -1,5 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
 import { readFileSync } from 'node:fs';
 import { parseGIF } from 'gifuct-js';
 import { addLessonStreakArtwork, prepareLessonStreakArtwork, LESSON_STREAK_ARTWORK } from '../src/services/study/lessonStreakArtwork.js';
@@ -27,4 +29,38 @@ test('animated Christmas art preserves frames, timing and full dimensions; day c
     fifty.lessonStreakCelebrationShown = true;
     assert.equal(addLessonStreakArtwork(existing, fifty), existing);
     assert.equal(addLessonStreakArtwork(existing, { lessonStreak: { credited: false } }), existing);
+});
+
+test('Christmas pack includes 90 distinct numbered animations within Discord limits', () => {
+    const manifest = JSON.parse(readFileSync(join(LESSON_STREAK_ARTWORK.directory, 'manifest.json')));
+    assert.deepEqual(manifest.versions.map(v => v.day), Array.from({ length: 90 }, (_, i) => i + 1));
+    const hashes = new Set();
+    for (const version of manifest.versions) {
+        assert.equal(version.file, `day-${String(version.day).padStart(2, '0')}.gif`);
+        const bytes = readFileSync(join(LESSON_STREAK_ARTWORK.directory, version.file));
+        assert.equal(bytes.length, version.bytes);
+        assert.ok(bytes.length < 8 * 1024 * 1024);
+        const hash = createHash('sha256').update(bytes).digest('hex');
+        assert.equal(hash, version.sha256); hashes.add(hash);
+        const gif = parseGIF(bytes);
+        assert.equal(gif.frames.filter(f => f.image).length, 108);
+        assert.equal(gif.lsd.width, 720); assert.equal(gif.lsd.height, 432);
+    }
+    assert.equal(hashes.size, 90);
+});
+test('the count is absent before the burst and appears only in the badge reveal', async () => {
+    const { drawLessonStreakNumber } = await import('../src/services/study/lessonStreakImage.js');
+    const blank = { width: 720, height: 432, data: new Uint8ClampedArray(720 * 432 * 4).fill(20) };
+    const before = { ...blank, data: blank.data.slice() };
+    drawLessonStreakNumber(before, 50, 36);
+    assert.deepEqual(before.data, blank.data);
+    const after = { ...blank, data: blank.data.slice() };
+    drawLessonStreakNumber(after, 50, 75);
+    assert.notDeepEqual(after.data, blank.data);
+    assert.deepEqual(after.data.subarray(0, 720 * 4 * 100), blank.data.subarray(0, 720 * 4 * 100));
+});
+test('days outside the holiday pack receive no wrong-day substitute', async () => {
+    const session = { lessonStreak: { credited: true, current: 91 } };
+    await prepareLessonStreakArtwork(session);
+    assert.equal(session.lessonStreakArtworkBuffer, undefined);
 });

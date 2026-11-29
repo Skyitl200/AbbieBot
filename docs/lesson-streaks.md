@@ -26,4 +26,8 @@ A minute cron job checks active streaks with two hours or less remaining, and se
 
 ## Seasonal celebration artwork
 
-A new daily credit displays a separate Christmas GIF beneath the private quiz results, preserving the lesson image. The current streak count is overlaid in gold. Animation, source framing and frame delays are preserved. Same-day repeats and challenge opt-ins do not show it again. The uploaded source is `src/assets/lesson-streaks/christmas.gif`; replace the seasonal configuration in `lessonStreakArtwork.js` after the holidays. Digits use rasterized DejaVu Sans Bold glyphs. Rendering runs in a worker, one render at a time, with a bounded eight-count cache so it does not block Discord's event loop. Rendering failures do not roll back an earned streak or reward.
+The Christmas pack contains 90 pre-rendered animated GIFs, one for each streak day 1–90. The source fireworks play first. The requested number fades into the original circular badge after the central burst; the original baked-in 6/7 digits are removed, rather than covered by a permanent extra counter. The village, fireworks, final message, framing, 108 frames and frame timing are preserved. Digits use rasterized DejaVu Serif glyphs.
+
+A new daily credit displays its matching edition below the private quiz results, keeping the lesson image separate. Same-day repeats and challenge opt-ins do not show it again. Streaks beyond day 90 still earn progress/rewards but do not display Christmas art. Replace the pack/configuration in `lessonStreakArtwork.js` after the holidays.
+
+Regenerate with `node scripts/renderLessonStreakEditions.js`. The source is `src/assets/lesson-streaks/christmas.gif`; numbered editions and hashes are under `christmas-days/`. Runtime delivery reads the pre-rendered GIF with a bounded eight-file cache; there is no animation rendering on the bot's event loop. Each GIF is below the 8 MiB budget.

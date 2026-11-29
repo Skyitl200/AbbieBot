@@ -1,37 +1,26 @@
-import { existsSync } from 'node:fs';
-import { Worker } from 'node:worker_threads';
-import { logger } from '../../utils/logger.js';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
 import { EmbedBuilder } from 'discord.js';
 import { LESSON_FIRE_EMOJI } from './lessonStreaks.js';
 
-// Replace this asset after the holidays; keep seasonal artwork out of quiz images.
+// A seasonal pack can be swapped without changing streak or reward logic.
 export const LESSON_STREAK_ARTWORK = {
     theme: 'Christmas edition',
     file: fileURLToPath(new URL('../../assets/lesson-streaks/christmas.gif', import.meta.url)),
+    directory: fileURLToPath(new URL('../../assets/lesson-streaks/christmas-days/', import.meta.url)),
+    firstDay: 1, lastDay: 90,
 };
 const cache = new Map();
-let renderQueue = Promise.resolve();
-function renderArtwork(file, days) {
-    const key = `${file}:${days}`;
-    if (cache.has(key)) return cache.get(key);
-    const task = renderQueue.catch(() => {}).then(() => new Promise((resolve, reject) => {
-        const worker = new Worker(new URL('./lessonStreakArtworkWorker.js', import.meta.url), { workerData: { file, days } });
-        const timeout = setTimeout(() => { worker.terminate(); reject(new Error('Streak image render timed out')); }, 120000);
-        worker.once('message', result => { clearTimeout(timeout); resolve(Buffer.from(result)); });
-        worker.once('error', error => { clearTimeout(timeout); reject(error); });
-        worker.once('exit', code => { clearTimeout(timeout); if (code) reject(new Error(`Streak image worker exited ${code}`)); });
-    }));
-    renderQueue = task;
-    cache.set(key, task);
-    task.catch(() => cache.delete(key));
-    while (cache.size > 8) cache.delete(cache.keys().next().value);
-    return task;
-}
 export async function prepareLessonStreakArtwork(session, artwork = LESSON_STREAK_ARTWORK) {
-    if (!session.lessonStreak?.credited || session.lessonStreakCelebrationShown || session.lessonStreakArtworkBuffer || !existsSync(artwork.file)) return;
-    try { session.lessonStreakArtworkBuffer = await renderArtwork(artwork.file, session.lessonStreak.current); }
-    catch (error) { logger.warn('Lesson streak artwork unavailable', { message: error.message }); }
+    const day = session.lessonStreak?.current;
+    if (!session.lessonStreak?.credited || session.lessonStreakCelebrationShown || session.lessonStreakArtworkBuffer
+        || !Number.isInteger(day) || day < artwork.firstDay || day > artwork.lastDay) return;
+    const file = join(artwork.directory, `day-${String(day).padStart(2, '0')}.gif`);
+    if (!existsSync(file)) return;
+    if (!cache.has(file)) cache.set(file, readFileSync(file));
+    session.lessonStreakArtworkBuffer = cache.get(file);
+    while (cache.size > 8) cache.delete(cache.keys().next().value);
 }
 export function addLessonStreakArtwork(payload, session, artwork = LESSON_STREAK_ARTWORK) {
     if (!session.lessonStreak?.credited || session.lessonStreakCelebrationShown || !session.lessonStreakArtworkBuffer) return payload;
