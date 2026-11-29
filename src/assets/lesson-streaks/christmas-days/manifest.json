@@ -1,0 +1,547 @@
+{
+  "theme": "Christmas edition",
+  "revealStartsAtFrame": 47,
+  "sourceSha256": "75b1f532688b456939db5e6e3764dcaf50507dce44012d0dde43d6300744b296",
+  "versions": [
+    {
+      "day": 1,
+      "file": "day-01.gif",
+      "bytes": 1686623,
+      "sha256": "63527799c0a9f52f0863d6bf6b831bbee1c731dc0347585c42b8fa5eb2ba2dce"
+    },
+    {
+      "day": 2,
+      "file": "day-02.gif",
+      "bytes": 1687515,
+      "sha256": "4aeee897a0189b631146d4ef0c59ce10a8ed23c325ad87e8a1affe8e8df0b761"
+    },
+    {
+      "day": 3,
+      "file": "day-03.gif",
+      "bytes": 1687916,
+      "sha256": "04158b277afdefe9b3288d630c2882b746aa8b113e503f126c8e479e66c32956"
+    },
+    {
+      "day": 4,
+      "file": "day-04.gif",
+      "bytes": 1687458,
+      "sha256": "2ff66e093bb101128426c91febc1d4bf3b7f8875c290c9bf44215c81fc405df8"
+    },
+    {
+      "day": 5,
+      "file": "day-05.gif",
+      "bytes": 1687678,
+      "sha256": "79c0d4d4330b7735b28278e3e9e7500c234b60441f719a2d86d6496d92535690"
+    },
+    {
+      "day": 6,
+      "file": "day-06.gif",
+      "bytes": 1688743,
+      "sha256": "b706e5ef921a7d1d59035de8ecbe77a579d8a09b54b0c442af08a0c7c0c45b1e"
+    },
+    {
+      "day": 7,
+      "file": "day-07.gif",
+      "bytes": 1686848,
+      "sha256": "755d69e10b1c55c9f10a34ed85dd5dbba4983b69d6f7771603ab6d68ddcc4ac6"
+    },
+    {
+      "day": 8,
+      "file": "day-08.gif",
+      "bytes": 1688896,
+      "sha256": "881b766bec04e66d07f8400c60d7f1adc2c30b438beb7bfec862db37b7b75141"
+    },
+    {
+      "day": 9,
+      "file": "day-09.gif",
+      "bytes": 1688785,
+      "sha256": "efe6804dcbec7742801e011b8461a52cf336f740a549e0f2132d9c8cdcd21e6f"
+    },
+    {
+      "day": 10,
+      "file": "day-10.gif",
+      "bytes": 1688913,
+      "sha256": "925fe7342b86ef8051aae0dfc97b3670d7f637fae133fde9be337e5a4a42c46b"
+    },
+    {
+      "day": 11,
+      "file": "day-11.gif",
+      "bytes": 1687160,
+      "sha256": "8d199557fcec3fcab90430633534120ea4c07d7c95991e4cb7b6a4cb34f5d582"
+    },
+    {
+      "day": 12,
+      "file": "day-12.gif",
+      "bytes": 1688083,
+      "sha256": "1d79cd5a7755ad03e852169b51daa6040561c7f2344804544338db4e129e148b"
+    },
+    {
+      "day": 13,
+      "file": "day-13.gif",
+      "bytes": 1688205,
+      "sha256": "afd9d76ce81a9496bbc2d3f10bdd14f724dbf8b8b2ac6bc7d2fdf319f193594d"
+    },
+    {
+      "day": 14,
+      "file": "day-14.gif",
+      "bytes": 1687754,
+      "sha256": "ca97fa03d9e5dc85598aca9ad08e95e10fcdb735e0e1f44f526e5cd0afb5156b"
+    },
+    {
+      "day": 15,
+      "file": "day-15.gif",
+      "bytes": 1688156,
+      "sha256": "d7a3c94a6ae8f94763bc97617219ec4a7c1d11cb396cfcbeae2aac8f556f7684"
+    },
+    {
+      "day": 16,
+      "file": "day-16.gif",
+      "bytes": 1689026,
+      "sha256": "a401e487184c943d70b146c443af5e375eed793b1033726b78a6b1db5d5c8bd4"
+    },
+    {
+      "day": 17,
+      "file": "day-17.gif",
+      "bytes": 1687665,
+      "sha256": "b4836643979c988ac0b3521e0eccdac4e988a3b61aef30106264297db15e4689"
+    },
+    {
+      "day": 18,
+      "file": "day-18.gif",
+      "bytes": 1689320,
+      "sha256": "7888eea35bbf8698de30064c2461fa62e4a96bb17ea950b79be5cd789791a430"
+    },
+    {
+      "day": 19,
+      "file": "day-19.gif",
+      "bytes": 1688934,
+      "sha256": "4286a43ecb3f23a3edce1dc6bf098f7832d97ec5b40412912a17b3df09412c45"
+    },
+    {
+      "day": 20,
+      "file": "day-20.gif",
+      "bytes": 1689643,
+      "sha256": "a96a0ea9cb0d99a4bd9197317c5cea230cdd244fe10b853bfe3c093b3326c323"
+    },
+    {
+      "day": 21,
+      "file": "day-21.gif",
+      "bytes": 1688281,
+      "sha256": "629ccf9d6ca1a947b39b3bced9c177b8c3450180fac3aa963dbebdac74359135"
+    },
+    {
+      "day": 22,
+      "file": "day-22.gif",
+      "bytes": 1688714,
+      "sha256": "aa5f32a0020751368824a943a384f7968d0c6c98e5d17402698f96b0bec6b2d3"
+    },
+    {
+      "day": 23,
+      "file": "day-23.gif",
+      "bytes": 1689175,
+      "sha256": "6ac135c6bfdd7b2b0281a7d4b68b075ae8458956e029a34074df6416a3106fa5"
+    },
+    {
+      "day": 24,
+      "file": "day-24.gif",
+      "bytes": 1688537,
+      "sha256": "86a9a0cb6b15be4fb2bd75a199c34485d7ad0b08dcdb0a90d7db0833784646c8"
+    },
+    {
+      "day": 25,
+      "file": "day-25.gif",
+      "bytes": 1689019,
+      "sha256": "ac112d24b5dda80fec16fadd7ffbe984db12fb4ce044c22dcb707a0518fd47a8"
+    },
+    {
+      "day": 26,
+      "file": "day-26.gif",
+      "bytes": 1689822,
+      "sha256": "56dc0ff5e52e64b35d9b0f7e14b5c85573d3aa4b02423caeb07e52721f6ebf9a"
+    },
+    {
+      "day": 27,
+      "file": "day-27.gif",
+      "bytes": 1688677,
+      "sha256": "0ac87d6306153cb4385376c2484189b72a71caef95daf724baab093f7da79778"
+    },
+    {
+      "day": 28,
+      "file": "day-28.gif",
+      "bytes": 1690173,
+      "sha256": "f00472c7d2ab8371d5210950cb85988a24834267770d6c823fb31ec58be865c2"
+    },
+    {
+      "day": 29,
+      "file": "day-29.gif",
+      "bytes": 1689723,
+      "sha256": "c78197b42684cef54e74ee053e735791ae5ff2728426ea88ef7b5bac4295c21a"
+    },
+    {
+      "day": 30,
+      "file": "day-30.gif",
+      "bytes": 1690032,
+      "sha256": "767287c1ed4abb5f86ffd4ad34072fba886cb605d3d8ab65257b484a91c3ed6f"
+    },
+    {
+      "day": 31,
+      "file": "day-31.gif",
+      "bytes": 1688657,
+      "sha256": "ef326d6b8cd1190dd66028cad208b445c3e3f4554c0def1dfcd1597e2e722af3"
+    },
+    {
+      "day": 32,
+      "file": "day-32.gif",
+      "bytes": 1689255,
+      "sha256": "0f2027050141ef9d1d9f662f2a1160dbb5120c5c52e02ed892cfdbc38e28e807"
+    },
+    {
+      "day": 33,
+      "file": "day-33.gif",
+      "bytes": 1689214,
+      "sha256": "034032481a362a2f8f4ef599987d14eb39f670fb94fa0639751e59de6f394ab3"
+    },
+    {
+      "day": 34,
+      "file": "day-34.gif",
+      "bytes": 1688895,
+      "sha256": "3f2d85f987380e19b078fc1c7f05cf7dc3010dd3b7808d2c89466cd62d6141bd"
+    },
+    {
+      "day": 35,
+      "file": "day-35.gif",
+      "bytes": 1689272,
+      "sha256": "abe633f57ef79b1038b1cbaece141a1a14db1e555c2cdfe6edad5c5f82416701"
+    },
+    {
+      "day": 36,
+      "file": "day-36.gif",
+      "bytes": 1690165,
+      "sha256": "bbea7f13bbdb81ca2f0077f962cdef5977ec1a9388fda8de0d4bdc0843f8333a"
+    },
+    {
+      "day": 37,
+      "file": "day-37.gif",
+      "bytes": 1688901,
+      "sha256": "3994767198e171d5b94e13e376f83a264ca6fe2456ecda326a42b687f89be46c"
+    },
+    {
+      "day": 38,
+      "file": "day-38.gif",
+      "bytes": 1690375,
+      "sha256": "a22bb461b967273c01bfba6ef181c447ae29fc8576046b731394ee95991c1810"
+    },
+    {
+      "day": 39,
+      "file": "day-39.gif",
+      "bytes": 1690193,
+      "sha256": "58f643b8ea21b6ab12d05d972861f69b74f36a55a1985deb204a31749955b59f"
+    },
+    {
+      "day": 40,
+      "file": "day-40.gif",
+      "bytes": 1689643,
+      "sha256": "d8679ea3cb8d21796eb5ba9f84bcbd847f020941802efd3d16428f3ba5e88758"
+    },
+    {
+      "day": 41,
+      "file": "day-41.gif",
+      "bytes": 1688173,
+      "sha256": "f05bfa6e1d9ae5bdcd089129fd67d1438550dbb0912f10d8b3ae35dfe598815c"
+    },
+    {
+      "day": 42,
+      "file": "day-42.gif",
+      "bytes": 1688720,
+      "sha256": "4a2e56773c2054a17f751ce5e01f6c9458209463e3d1637d4f4c397eb11ebacb"
+    },
+    {
+      "day": 43,
+      "file": "day-43.gif",
+      "bytes": 1689022,
+      "sha256": "694c20bb2294d856a246fa31ff6e0613fbd1332953092a7b43be37758959b8b1"
+    },
+    {
+      "day": 44,
+      "file": "day-44.gif",
+      "bytes": 1688084,
+      "sha256": "f92d665af41a35f9161b10bc2cd63ae7920cdce9156688915496fccbffd54978"
+    },
+    {
+      "day": 45,
+      "file": "day-45.gif",
+      "bytes": 1688739,
+      "sha256": "7a0bcd0a5439908b584ddfa14a59609a10bb7d5ed30833823ace995c061fd5c0"
+    },
+    {
+      "day": 46,
+      "file": "day-46.gif",
+      "bytes": 1689730,
+      "sha256": "dfb147143593c5c45593e069bdd0cdaa51fe04735aa7b9db2423dc6181e2b95c"
+    },
+    {
+      "day": 47,
+      "file": "day-47.gif",
+      "bytes": 1688244,
+      "sha256": "9e35c3ae812bc393407cab4dc7a67531f7aeb02f74e4acb006da3bf2f192e804"
+    },
+    {
+      "day": 48,
+      "file": "day-48.gif",
+      "bytes": 1689938,
+      "sha256": "358fe4765ea7a7cee14485216b4db0f92f8fcfdd0169a0429aa3eb79311d4b4e"
+    },
+    {
+      "day": 49,
+      "file": "day-49.gif",
+      "bytes": 1689414,
+      "sha256": "e834047ad8cd6c126730f05569e00d387ec043dbf24cf52648912119840b1313"
+    },
+    {
+      "day": 50,
+      "file": "day-50.gif",
+      "bytes": 1689730,
+      "sha256": "2262b1e67fda010807a455ffd778ca7a1aedba58356c4471438de3c035f593a5"
+    },
+    {
+      "day": 51,
+      "file": "day-51.gif",
+      "bytes": 1688213,
+      "sha256": "c1710ba286ae42f070a94c057c898b1935ff196031f9243c3e2b566ecfcc7ae6"
+    },
+    {
+      "day": 52,
+      "file": "day-52.gif",
+      "bytes": 1688958,
+      "sha256": "d5bb9ebc68f143661264ebcaa9f3b5246a1f7e59d7626cf7409817476a8e5475"
+    },
+    {
+      "day": 53,
+      "file": "day-53.gif",
+      "bytes": 1688997,
+      "sha256": "c83ae66e7edab6ab63faf4fc2ab8f59009084088fd0143e448451322ad73694c"
+    },
+    {
+      "day": 54,
+      "file": "day-54.gif",
+      "bytes": 1688445,
+      "sha256": "506959906c7beb126dcdb29debda602618735660d3de2d2b94de5e687e5f7f1e"
+    },
+    {
+      "day": 55,
+      "file": "day-55.gif",
+      "bytes": 1688583,
+      "sha256": "b87e5fc93f93c28a6481fb1db3d5fb506465fd9d208b33cd0a2197aacd56a429"
+    },
+    {
+      "day": 56,
+      "file": "day-56.gif",
+      "bytes": 1689764,
+      "sha256": "600c8b7fea99af787886432dd129c658de679cb0136da678b8b87f16c2a57da0"
+    },
+    {
+      "day": 57,
+      "file": "day-57.gif",
+      "bytes": 1688455,
+      "sha256": "b54b052c6f350aa692b9bd13b538b60a62ef70654087b2ac6a0bd7115c2da0bb"
+    },
+    {
+      "day": 58,
+      "file": "day-58.gif",
+      "bytes": 1690077,
+      "sha256": "91b8296a6ffe10582e62f010af1818652c6dc4fad4d06f269a9e6a6d2f63f6a0"
+    },
+    {
+      "day": 59,
+      "file": "day-59.gif",
+      "bytes": 1689676,
+      "sha256": "807d8ffb6c1feadda43bf358aca4bf57e90fb82bd465683691828604d4c06364"
+    },
+    {
+      "day": 60,
+      "file": "day-60.gif",
+      "bytes": 1690650,
+      "sha256": "1a85e35beeabe13321b9c0269a231ba4adbbbcec931bf7b59acdb8ba7d68a0b4"
+    },
+    {
+      "day": 61,
+      "file": "day-61.gif",
+      "bytes": 1689191,
+      "sha256": "cbdf379f853ab4491a805b2d3e965ff9c7b785d96b3087658fca06c518bdb0b2"
+    },
+    {
+      "day": 62,
+      "file": "day-62.gif",
+      "bytes": 1689826,
+      "sha256": "b88c4f74f44a5799950b2db285ef7251030145e3f90b705ac60711cd0d7d6b23"
+    },
+    {
+      "day": 63,
+      "file": "day-63.gif",
+      "bytes": 1690087,
+      "sha256": "8571de2c8c151e67839dd9f23b65e46f40b5d686e59a035e0de53612ae28694c"
+    },
+    {
+      "day": 64,
+      "file": "day-64.gif",
+      "bytes": 1689492,
+      "sha256": "c482e84158348c3cbd612b024150bf362798510cf02166cedeb82f4a2bae51ad"
+    },
+    {
+      "day": 65,
+      "file": "day-65.gif",
+      "bytes": 1689851,
+      "sha256": "b359e0e50b238e0d47a01f7f98d2931527229aa8a5099a4cc961937890bba5ee"
+    },
+    {
+      "day": 66,
+      "file": "day-66.gif",
+      "bytes": 1690437,
+      "sha256": "8df69a63d0e72904299d8d3c654785cc7b5149fc57b40bd46d3979913c0dfe96"
+    },
+    {
+      "day": 67,
+      "file": "day-67.gif",
+      "bytes": 1689473,
+      "sha256": "7cec4d16d3276a09cd85b0e3fd3ab92ed41c64f5d25d546a50ac3ea43bfae70b"
+    },
+    {
+      "day": 68,
+      "file": "day-68.gif",
+      "bytes": 1690671,
+      "sha256": "68073c347034c96914d34060a84dd4d2f26d3a0dfad7779a05e97f7bbdccec59"
+    },
+    {
+      "day": 69,
+      "file": "day-69.gif",
+      "bytes": 1690553,
+      "sha256": "c98d76533dbcb87a8129e1c4c6d8fbe0ffc3687fc2571ed25c1c2dd000732cc0"
+    },
+    {
+      "day": 70,
+      "file": "day-70.gif",
+      "bytes": 1689222,
+      "sha256": "8ce7ecc09205a00dd3e93f045584baf5c840847f919e17e92825cccd0801e6c2"
+    },
+    {
+      "day": 71,
+      "file": "day-71.gif",
+      "bytes": 1687733,
+      "sha256": "85485e2623b4e19bcbf91d7e02d05187f204a8cf2d70839c46ae724a5d8b35ca"
+    },
+    {
+      "day": 72,
+      "file": "day-72.gif",
+      "bytes": 1688512,
+      "sha256": "30fc4fc78266821f536ecdaee30954cc5b9d7001a99db4a4b385d3c9135d3ba8"
+    },
+    {
+      "day": 73,
+      "file": "day-73.gif",
+      "bytes": 1688705,
+      "sha256": "c319c253c120d7841acc1f38dce680a1ce66af3c69e69f7cde122c3bf3eda376"
+    },
+    {
+      "day": 74,
+      "file": "day-74.gif",
+      "bytes": 1688160,
+      "sha256": "d480240e6cc0bad1dd30b155b2226212c20a7defcaaadafad07c66a27bd3d700"
+    },
+    {
+      "day": 75,
+      "file": "day-75.gif",
+      "bytes": 1688458,
+      "sha256": "17f8796b9edf598c4a483162646f267678d6f9bbefebd5fea75dce88fb11b8c8"
+    },
+    {
+      "day": 76,
+      "file": "day-76.gif",
+      "bytes": 1689438,
+      "sha256": "c77bc1bb21b2b4bedf6e62c60be19b7bc669e0538f652c4730d3978d9a53cc70"
+    },
+    {
+      "day": 77,
+      "file": "day-77.gif",
+      "bytes": 1687831,
+      "sha256": "0090f6c47e863799bb255af2a54c06f70ebe2f6bc5d4170e59db1c2f6e7f7f2f"
+    },
+    {
+      "day": 78,
+      "file": "day-78.gif",
+      "bytes": 1689708,
+      "sha256": "14c578ec26b52dc2be1fd4d66bf90890fc14d50324f4259725e3f467539ff890"
+    },
+    {
+      "day": 79,
+      "file": "day-79.gif",
+      "bytes": 1689404,
+      "sha256": "b67e65a9d85b4e5dde65893e351ce18f0275e49ced147de07cf69794649058dc"
+    },
+    {
+      "day": 80,
+      "file": "day-80.gif",
+      "bytes": 1690716,
+      "sha256": "6f3bf43403191a4d5e2f58a7411c599db67a2ee948df71066cda09e88a57c49d"
+    },
+    {
+      "day": 81,
+      "file": "day-81.gif",
+      "bytes": 1689288,
+      "sha256": "5976405fce3e5c639ef92bf8b7ff01252339a2b92c8fedf37e4af052e9ce2772"
+    },
+    {
+      "day": 82,
+      "file": "day-82.gif",
+      "bytes": 1689950,
+      "sha256": "e6718464337ced09daac80f7c93c47fa55b6a38dc280c2d318d204c4550cfe17"
+    },
+    {
+      "day": 83,
+      "file": "day-83.gif",
+      "bytes": 1690093,
+      "sha256": "4f7554c4d9c2f23e83ae2da4f4d53722413ca7dd59ced4611bbd533f1b6f32d7"
+    },
+    {
+      "day": 84,
+      "file": "day-84.gif",
+      "bytes": 1689754,
+      "sha256": "ed8048f9238f7c97094862dc1b45ab047abde71c440191f705a112b46199ba95"
+    },
+    {
+      "day": 85,
+      "file": "day-85.gif",
+      "bytes": 1689962,
+      "sha256": "99bd39a1a5229979266d67207329497027cfdb1357d7d0861e05c8464492b4aa"
+    },
+    {
+      "day": 86,
+      "file": "day-86.gif",
+      "bytes": 1690781,
+      "sha256": "94959ebfa09f0c596d1f3a2f6a64b84c77d8bfd5ec84a35be1f35204f9103e28"
+    },
+    {
+      "day": 87,
+      "file": "day-87.gif",
+      "bytes": 1689710,
+      "sha256": "eec3629858a19a442b5f8f5e24e38ffff2dd65a6dbfdb7a7874c6c338cb513c5"
+    },
+    {
+      "day": 88,
+      "file": "day-88.gif",
+      "bytes": 1690814,
+      "sha256": "22294c570097664214c53a6b9e41d56ace34adf0cf9f15db01d1e546dcae3b30"
+    },
+    {
+      "day": 89,
+      "file": "day-89.gif",
+      "bytes": 1690683,
+      "sha256": "63bd134099948ab86ddebd40f33dfdd6dc94fb827840d0cbed8f282feae55762"
+    },
+    {
+      "day": 90,
+      "file": "day-90.gif",
+      "bytes": 1690541,
+      "sha256": "429734dd9a1290ec730f77b1ed00fd046d96c94c7a1b65a73e740258cd65255b"
+    }
+  ]
+}

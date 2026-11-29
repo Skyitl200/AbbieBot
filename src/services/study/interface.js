@@ -1,3 +1,5 @@
+import { addLessonStreakArtwork, prepareLessonStreakArtwork } from './lessonStreakArtwork.js';
+import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
 import { creditTestQuestion } from '../studyTime/tracking.js';
 import { getQuestionPreferences, setQuestionEnabled, enabledQuestions } from './questionPreferences.js';
 import { preferencesButton, questionToggleButton, preferenceList } from './questionPreferenceUi.js';
@@ -41,7 +43,7 @@ export function classMessage(ownerId) {
             description: course.description || `Choose a ${course.label} category`,
         })));
     return { content: '', embeds: [new EmbedBuilder().setTitle('📚 Study Classes')
-        .setDescription('Choose your class, then a category and session length. Correct answers earn **5–30 Merit Coins**, with higher amounts more likely.')], components: [row(menu), row(preferencesButton(ownerId))] };
+        .setDescription(`Choose your class, then a category and session length. Correct answers earn ${COIN_EMOJI} **5–30 Merit Coins**, with higher amounts more likely.\n\n${LESSON_FIRE_EMOJI} **Lesson streaks:** answer every question in a full lab set, or answer 25 lecture questions in one session. Skips do not count. Earn one streak day per Eastern date; renew before the 24-hour deadline. Daily bonus: ${COIN_EMOJI} **50 + your streak day** Merit Coins. Optional 25- and 50-day challenges offer extra bonuses.`)], components: [row(menu), row(preferencesButton(ownerId))] };
 }
 
 export function classCategoriesMessage(ownerId, classId, categories, requestedPage = 0) {
@@ -133,6 +135,7 @@ export function resultMessage(session, correct) {
     const q = session.questions[session.index];
     const finished = session.index + 1 === session.questions.length;
     const reward = session.reward;
+    const totalEarned = session.moneyEarned + (session.lessonStreak?.bonus || 0);
     let description;
     if (reward?.status === 'saved') {
         description = `${COIN_EMOJI} ${correct ? `You earned **+${reward.amount} Merit Coins**!` : 'No Merit Coins earned for this answer.'}\n${BALANCE_EMOJI} New Balance: **${reward.balance.toLocaleString()} Merit Coins**`;
@@ -146,16 +149,26 @@ export function resultMessage(session, correct) {
         .addFields(
             { name: 'Correct Answer', value: answerText(q).slice(0, 1024) },
             { name: 'Explanation', value: q.explanation.slice(0, 1024) },
-            { name: 'Quiz Progress', value: `Question **${session.index + 1} / ${session.questions.length}**\nCorrect: **${session.score}**\nIncorrect: **${session.index + 1 - session.score - (session.skipped || 0)}**\nSkipped: **${session.skipped || 0}**\n${COIN_EMOJI} Merit Coins Earned So Far: **${session.moneyEarned} Merit Coins**` },
+            { name: 'Quiz Progress', value: `Question **${session.index + 1} / ${session.questions.length}**\nCorrect: **${session.score}**\nIncorrect: **${session.index + 1 - session.score - (session.skipped || 0)}**\nSkipped: **${session.skipped || 0}**\n${COIN_EMOJI} Merit Coins Earned So Far: **${totalEarned} Merit Coins**` },
         );
     const unpaid = correct && reward?.status !== 'saved' && Boolean(session.guildId);
     const attempted = session.questions.length - (session.skipped || 0);
-    if (finished && !unpaid) embed.addFields({ name: '🏆 Test Complete', value: `Score: **${session.score}/${attempted} (${attempted ? Math.round(session.score / attempted * 100) : 0}%)**\n${COIN_EMOJI} Total Merit Coins Earned: **${session.moneyEarned} Merit Coins**\nUse /test to study again.` });
+    if (finished && !unpaid) embed.addFields({ name: '🏆 Test Complete', value: `Score: **${session.score}/${attempted} (${attempted ? Math.round(session.score / attempted * 100) : 0}%)**\n${COIN_EMOJI} Total Merit Coins Earned: **${totalEarned} Merit Coins**\nUse /test to study again.` });
+    if (session.lessonStreak) {
+        const streak = session.lessonStreak;
+        embed.addFields({ name: `${LESSON_FIRE_EMOJI} Lesson streak`, value: `**${streak.current} day${streak.current === 1 ? '' : 's'}** · Best: **${streak.longest}**\n${streak.deadline <= Date.now() ? 'Your streak expired. A qualifying lesson on the next Eastern date starts a new streak.' : `${streak.credited ? 'Lesson credited.' : 'Already credited today (Eastern time).'} Next deadline: <t:${Math.floor(streak.deadline / 1000)}:f>.\nComplete a qualifying lesson on the next Eastern date before this deadline. A DM reminder is sent two hours before expiry; enable server DMs to receive it.`}` });
+        const activeChallenges = LESSON_CHALLENGES.filter(c => streak.challenges?.[c.days]?.accepted && !streak.challenges[c.days].claimed);
+        if (activeChallenges.length) embed.addFields({ name: 'Accepted streak challenges', value: activeChallenges.map(c => `${streak.current}/${c.days} days · ${COIN_EMOJI} +${c.bonus} Merit Coins on completion`).join('\n') });
+        if (streak.bonus) embed.addFields({ name: 'Lesson streak reward', value: `${COIN_EMOJI} +**${streak.dailyBonus} Merit Coins** daily bonus saved${streak.completedChallenges.map(c => `\n${COIN_EMOJI} +**${c.bonus} Merit Coins** — ${c.days}-day challenge completed!`).join('')}` });
+    } else if (session.lessonStreakError) embed.addFields({ name: 'Lesson streak', value: 'Your answer is saved, but streak credit could not be saved. Select **Retry streak**.' });
     const components = unpaid ? [row(button(actionId(session, 'reward'), '🪙 Retry coins'))]
         : finished ? [row(button(`study:classes:${session.userId}`, '📚 Choose another class', ButtonStyle.Secondary))]
         : [row(button(actionId(session, 'next'), '➡️ Next Question'))];
+    const offers = session.guildId && session.lessonStreak ? LESSON_CHALLENGES.filter(c => c.days > session.lessonStreak.current && !session.lessonStreak.challenges?.[c.days]?.accepted) : [];
+    if (offers.length) components.push(row(...offers.map(c => button(actionId(session, `challenge${c.days}`), `Accept ${c.days} days · +${c.bonus} Merit`, ButtonStyle.Secondary).setEmoji({ id: '1553709164012900404', name: 'MeritCoins', animated: true }))));
+    if (session.lessonStreakError) components.push(row(button(actionId(session, 'streak'), 'Retry streak', ButtonStyle.Secondary)));
     components[0].addComponents(button(actionId(session, 'report'), 'Report', ButtonStyle.Secondary), questionToggleButton(session), preferencesButton(session.userId));
-    return addLectureImage({ content: '', embeds: [embed], components }, q);
+    return addLessonStreakArtwork(addLectureImage({ content: '', embeds: [embed], components }, q), session);
 }
 
 async function editStudyReply(interaction, payload) {
@@ -169,15 +182,19 @@ async function publishQuestion(interaction, session) {
     session.publicQuestionId = message.id;
 }
 
-async function showResult(interaction, session, correct) {
+async function showResult(interaction, session, correct, client) {
+    await updateLessonStreak(session, client);
+    await prepareLessonStreakArtwork(session);
     if (!session.publicQuestionId) {
         await editStudyReply(interaction, resultMessage(session, correct));
+        if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
         if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
         return;
     }
     // Keep the question and image visible without publishing the student's answer or score.
     await interaction.webhook.editMessage(session.publicQuestionId, { components: [] });
     await interaction.followUp({ ...resultMessage(session, correct), flags: MessageFlags.Ephemeral });
+    if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
     if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
 }
 
@@ -313,6 +330,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             const category = LAB_CATEGORIES.find(category => category.id === set.category)?.title || 'Anatomy and Physiology Lab';
             const session = createStudySession(interaction.guildId, ownerId, questions, `lab_${set.category}`);
             session.classId = 'ap_lab';
+            session.fullLabSet = true;
             session.disabledQuestions = disabled;
             session.topicLabel = `Anatomy and Physiology Lab • ${category} • ${set.title} • ${mode === 'typed' ? 'Type in' : 'Multiple choice'}`;
             await publishQuestion(interaction, session);
@@ -339,6 +357,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             const course = CLASS_BY_ID.get(token);
             const session = createStudySession(interaction.guildId, ownerId, questions, `class_${token}`);
             session.classId = token;
+            session.fullLabSet = token.endsWith('_lab') && index !== 'random' && questions.length === categories.find(item => item.token === index)?.count;
             session.disabledQuestions = disabled;
             session.topicLabel = `${course.label} • ${categories.find(item => item.token === index)?.label || 'Random'}`;
             await publishQuestion(interaction, session);
@@ -381,7 +400,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             await editStudyReply(interaction, lecturePreview(q));
             return;
         }
-        if (action !== 'next' && action !== 'reward' && session.answered) throw new Error('This question has already been answered.');
+        if (action !== 'next' && action !== 'reward' && action !== 'streak' && !action.startsWith('challenge') && session.answered) throw new Error('This question has already been answered.');
         if (action === 'blank') {
             if (q.type !== 'fill_blank') throw new Error('This question does not accept a typed answer');
             const modal = new ModalBuilder().setCustomId(actionId(session, 'typed')).setTitle('Fill in the blank')
@@ -392,12 +411,22 @@ export async function handleStudyInteraction(interaction, client, args) {
         }
         // Mutate synchronously before the first await: repeated deliveries cannot score or advance twice.
         let payload;
-        if (action === 'reward') {
+        if (action.startsWith('challenge')) {
+            await interaction.deferUpdate();
+            await acceptLessonChallenge(session, client, Number(action.slice(9)));
+            await showResult(interaction, session, session.lastCorrect, client);
+            return;
+        } else if (action === 'streak') {
+            if (!session.lessonStreakError) throw new Error('No streak save is pending.');
+            await interaction.deferUpdate();
+            await showResult(interaction, session, session.lastCorrect, client);
+            return;
+        } else if (action === 'reward') {
             if (!session.answered || !session.lastCorrect || session.reward?.status !== 'failed') throw new Error('This reward is already saved or being processed.');
             const pending = Promise.all([settleStudyReward(session, client), creditTestQuestion(session, client)]);
             await interaction.deferUpdate();
             await pending;
-            await showResult(interaction, session, true);
+            await showResult(interaction, session, true, client);
             return;
         } else if (action === 'skip') {
             const previousPublicId = session.publicQuestionId;
@@ -437,7 +466,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             const pending = Promise.all([settleStudyReward(session, client), creditTestQuestion(session, client)]);
             await interaction.deferUpdate();
             await pending;
-            await showResult(interaction, session, correct);
+            await showResult(interaction, session, correct, client);
             return;
         }
         await interaction.deferUpdate();

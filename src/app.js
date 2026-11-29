@@ -1,3 +1,4 @@
+import { checkLessonStreakReminders } from './services/study/lessonStreaks.js';
 import { registerMicrobemonArtwork } from './services/microbemon/artworkDelivery.js';
 ﻿import 'dotenv/config';
 import { Client, Collection, GatewayIntentBits, Partials } from 'discord.js';
@@ -402,6 +403,7 @@ app.get('/subscribe', async (req, res) => {
   }
 
   setupCronJobs() {
+    cron.schedule('* * * * *', runSafeTask('lesson_streak_reminders', () => checkLessonStreakReminders(this)));
     cron.schedule('0 */12 * * *', runSafeTask('program_updates', () => runProgramChecks(this)), { timezone: 'UTC' });
     cron.schedule('* * * * *', runSafeTask('membership_expiry', () => reconcileMemberships(this, logger)));
     cron.schedule('0 6 * * *', runSafeTask('birthday_check', () => checkBirthdays(this)));
