@@ -7,22 +7,28 @@ import {
     MessageFlags,
     SlashCommandBuilder,
 } from 'discord.js';
-import { pgConfig } from '../../config/database/postgres.js';
+import { MERIT_REDEMPTION_DEBIT_SQL, REWARD_SHOP_CHANNEL_ID } from '../../utils/meritRewards.js';
 import { pgDb } from '../../utils/database.js';
 import { logger } from '../../utils/logger.js';
+import { COLOR_PASS_COST, getColorPalette, redeemColorPass } from '../../services/rewardColorPassService.js';
+import { getLessonRecovery, redeemLessonFreeze, STREAK_FREEZE_COST } from '../../services/study/lessonStreaks.js';
+import { BONUS_LFG_COST, isLfgSponsor, redeemBonusLfgPost } from '../../services/lfg/postAllowance.js';
+import { LFG_CHANNEL_ID } from '../../services/lfg/channelAccess.js';
 
-const REWARD_SHOP_CHANNEL_ID = '1551092723698770062';
+export const LFG_CONFIRM_ID = 'hsg_reward_lfg';
+export const FREEZE_CONFIRM_ID = 'hsg_reward_freeze';
+export const COLOR_CONFIRM_ID = 'hsg_reward_color';
 
 const STUDY_ROLE_ID = '1575576483668295840';
 const STUDY_ROLE_NAME = 'Sun or Moon I Study';
 const STUDY_ROLE_COST = 200_000;
 
 const rewards = [
-    ["lfg","Bonus /lfg Post",500],
-    ["freeze","Study Streak Freeze",5000],
+    ["lfg","Bonus /lfg Post", BONUS_LFG_COST],
+    ["freeze","Study Streak Freeze", STREAK_FREEZE_COST],
     ["emoji","Choose a Server Emoji",7000],
     ["xp","24h Double XP",8000],
-    ["color","Role Color Pass · 30 days",10000],
+    ["color","Role Color Pass · 30 days", COLOR_PASS_COST],
     ['study-role', STUDY_ROLE_NAME, STUDY_ROLE_COST],
     ["review","1 Hour Study or TEAS Review Session",350000],
     ["bracelet","HealthScienceGuild Bracelet",450000],
@@ -45,6 +51,8 @@ const compactLabels = {
 const rewardDetails = {
     lfg: 'After reaching the 24-hour limit',
     emoji: 'Added for 1 month',
+    freeze: 'Recover a missed streak within 48 hours',
+    color: 'Choose a display-name color with /color pick',
     'study-role': 'Discord role',
     review: '1-hour study or TEAS review session',
     bracelet: 'HealthScienceGuild Bracelet',
@@ -106,15 +114,7 @@ export async function redeemStudyRole(interaction) {
         }
 
         const result = await db.query(
-            `UPDATE ${pgConfig.tables.economy}
-             SET balance = balance - $3,
-                 data = jsonb_set(
-                     COALESCE(NULLIF(data, '{}'::jsonb), jsonb_build_object('bank', bank)),
-                     '{wallet}', to_jsonb(balance - $3)
-                 ),
-                 updated_at = CURRENT_TIMESTAMP
-             WHERE guild_id = $1 AND user_id = $2 AND balance >= $3
-             RETURNING balance`,
+            MERIT_REDEMPTION_DEBIT_SQL,
             args,
         );
 
@@ -141,22 +141,110 @@ export async function redeemStudyRole(interaction) {
     return interaction.editReply(`You redeemed **${STUDY_ROLE_NAME}** for **${formatCoins.format(STUDY_ROLE_COST)} Merit Coins**. Your role has been added.`);
 }
 
-export async function selectReward(interaction) {
+export async function confirmColorPass(interaction, [buyerId, confirmationId]) {
+    await interaction.deferUpdate();
+    if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !interaction.guild ||
+        buyerId !== interaction.user.id || !/^\d{17,20}$/.test(confirmationId ?? '')) {
+        return interaction.editReply({ content: 'Open the HSG Reward Shop to redeem your own pass.', components: [] });
+    }
+
+    const palette = await getColorPalette(interaction.guild);
+    if (!palette.length) {
+        return interaction.editReply({ content: 'Color roles are currently unavailable. Your Merit Coins were not charged.', components: [] });
+    }
+
+    const expiresAt = await redeemColorPass(interaction.guild.id, buyerId, confirmationId);
+    const content = expiresAt
+        ? `Your **Role Color Pass** is active until <t:${Math.floor(expiresAt.getTime() / 1000)}:f>. Use **/color pick** to choose a color.`
+        : `You need **${formatCoins.format(COLOR_PASS_COST)} Merit Coins** to redeem this pass.`;
+    return interaction.editReply({ content, components: [] });
+}
+
+export async function confirmLessonFreeze(interaction, client, [buyerId, rawDeadline]) {
+    await interaction.deferUpdate();
+    const missedDeadline = Number(rawDeadline);
+    if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !interaction.guildId ||
+        buyerId !== interaction.user.id || !Number.isSafeInteger(missedDeadline) || missedDeadline <= 0) {
+        return interaction.editReply({ content: 'Open the HSG Reward Shop to redeem your own freeze.', components: [] });
+    }
+    const result = await redeemLessonFreeze(client, interaction.guildId, buyerId, missedDeadline);
+    const messages = {
+        insufficient: `You need **${formatCoins.format(STREAK_FREEZE_COST)} Merit Coins** to redeem this freeze.`,
+        closed: 'The 48-hour recovery window has closed. Complete a qualifying **/test** lesson and choose **Restart at day 1**.',
+        restored: `Your **${result.current}-day streak** is saved. Earn your next streak day before <t:${Math.floor(result.deadline / 1000)}:f>. If you already finished a qualifying lesson, return to that study result and select **Apply lesson**.`,
+    };
+    return interaction.editReply({
+        content: messages[result.status] ?? 'This confirmation is no longer valid. Open the reward shop to check your current streak.',
+        components: [],
+    });
+}
+
+async function offerLessonFreeze(interaction, client, label, price) {
+    await interaction.deferReply({ flags: MessageFlags.Ephemeral });
+    const recovery = await getLessonRecovery(client, interaction.user.id);
+    if (recovery.status !== 'recoverable') {
+        const content = recovery.status === 'closed'
+            ? 'The 48-hour recovery window has closed. Complete a qualifying **/test** lesson and choose **Restart at day 1**.'
+            : 'A Study Streak Freeze is available for 48 hours after you miss an existing streak deadline.';
+        return interaction.editReply(content);
+    }
+
+    return interaction.editReply({
+        content: `Restore your **${recovery.current}-day streak** with **${label}** for **${formatCoins.format(price)} Merit Coins**? Redeem before <t:${Math.floor(recovery.recoveryEndsAt / 1000)}:f>.`,
+        components: [new ActionRowBuilder().addComponents(
+            new ButtonBuilder()
+                .setCustomId(`${FREEZE_CONFIRM_ID}:${interaction.user.id}:${recovery.missedDeadline}`)
+                .setLabel('Confirm redemption')
+                .setStyle(ButtonStyle.Success),
+        )],
+    });
+}
+
+export async function confirmBonusLfgPost(interaction, client, [buyerId, confirmationId]) {
+    await interaction.deferUpdate();
+    if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !interaction.guildId ||
+        buyerId !== interaction.user.id || !/^\d{17,20}$/.test(confirmationId ?? '')) {
+        return interaction.editReply({ content: 'Open the HSG Reward Shop to redeem your own bonus post.', components: [] });
+    }
+    if (isLfgSponsor(interaction)) {
+        return interaction.editReply({ content: 'Sponsors already have unlimited LFG posts.', components: [] });
+    }
+    const status = await redeemBonusLfgPost(client, interaction.guildId, buyerId, confirmationId);
+    const messages = {
+        redeemed: `One **Bonus /lfg Post** is ready. Use **/lfg** in <#${LFG_CHANNEL_ID}>. Your bonus is used when a post publishes after you’ve used all your free posts.`,
+        used: 'You already used the bonus post from this redemption.',
+        'free-available': 'You still have a free LFG post available. No Merit Coins were charged.',
+        insufficient: `You need **${formatCoins.format(BONUS_LFG_COST)} Merit Coins** to redeem a bonus post.`,
+    };
+    return interaction.editReply({ content: messages[status], components: [] });
+}
+
+export async function selectReward(interaction, client) {
     const reward = rewards.find(([id]) => id === interaction.values[0]);
     if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !reward) {
         return interaction.reply({ content: 'Open the HSG Reward Shop to choose a reward.', flags: MessageFlags.Ephemeral });
     }
 
     const [id, label, price] = reward;
-    if (id !== 'study-role') {
+    if (id === 'freeze') return offerLessonFreeze(interaction, client, label, price);
+    if (id === 'lfg' && isLfgSponsor(interaction)) {
+        return interaction.reply({ content: 'Sponsors already have unlimited LFG posts.', flags: MessageFlags.Ephemeral });
+    }
+    if (!['study-role', 'color', 'lfg'].includes(id)) {
         return interaction.reply({ content: `**${label}** is coming soon. No Merit Coins were charged.`, flags: MessageFlags.Ephemeral });
     }
 
+    const confirmationIds = {
+        color: `${COLOR_CONFIRM_ID}:${interaction.user.id}:${interaction.id}`,
+        lfg: `${LFG_CONFIRM_ID}:${interaction.user.id}:${interaction.id}`,
+        'study-role': 'hsg_reward_shop_role',
+    };
     return interaction.reply({
-        content: `Redeem **${label}** for **${formatCoins.format(price)} Merit Coins**?`,
+        content: `Redeem **${label}** for **${formatCoins.format(price)} Merit Coins**?` +
+            (id === 'color' ? ' If you already have an active pass, this adds 30 days.' : ''),
         components: [new ActionRowBuilder().addComponents(
             new ButtonBuilder()
-                .setCustomId('hsg_reward_shop_role')
+.setCustomId(confirmationIds[id])
                 .setLabel('Confirm redemption')
                 .setStyle(ButtonStyle.Success),
         )],
@@ -195,7 +283,7 @@ export default {
                 value: id,
                 description: [
                     formatCoins.format(price) + ' Merit Coins',
-                    id === 'study-role' ? null : 'Coming soon',
+                    ['study-role', 'color', 'freeze', 'lfg'].includes(id) ? null : 'Coming soon',
                     rewardDetails[id],
                 ].filter(Boolean).join(' · '),
             })));

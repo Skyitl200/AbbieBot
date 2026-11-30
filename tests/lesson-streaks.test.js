@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { advanceLessonStreak, qualifiesForLessonStreak, streakBonus, lessonReminderDue, lessonDay, LESSON_DAY_MS as DAY, saveLessonStreak, acceptLessonChallenge, checkLessonStreakReminders } from '../src/services/study/lessonStreaks.js';
+import { advanceLessonStreak, qualifiesForLessonStreak, streakBonus, lessonReminderDue, lessonDay, LESSON_DAY_MS as DAY, saveLessonStreak, redeemLessonFreeze, acceptLessonChallenge, checkLessonStreakReminders } from '../src/services/study/lessonStreaks.js';
 import { createStudySession } from '../src/services/study/sessions.js';
 import { handleStudyInteraction, resultMessage } from '../src/services/study/interface.js';
+import { selectReward, confirmLessonFreeze } from '../src/commands/Economy/reward-shop.js';
+import { MERIT_REDEMPTION_DEBIT_SQL, REWARD_SHOP_CHANNEL_ID } from '../src/utils/meritRewards.js';
 import { STUDY_AWARD_SQL } from '../src/services/study/rewards.js';
 const at = Date.parse('2026-11-29T15:00:00Z');
 const session = (classId = 'ap_lecture', answers = 25, total = 50) => ({ userId: 'user', guildId: 'guild', rewardId: 'session', classId, questions: Array(total).fill({}), answeredQuestions: new Map(Array.from({ length: answers }, (_, i) => [i, {}])), reward: { status: 'saved', balance: 0 } });
@@ -64,8 +66,8 @@ test('warning window includes exactly two hours and excludes expired or already 
 
 // Transactional fake keeps committed state separate so rollback and response-loss
 // retries exercise the persistence boundary rather than just inspecting SQL text.
-function database(initial = null) {
-    let record = structuredClone(initial), balance = 100, staged, failWallet = false, loseCommit = false;
+function database(initial = null, initialBalance = 100) {
+    let record = structuredClone(initial), balance = initialBalance, staged, failWallet = false, loseCommit = false;
     const events = [];
     const connection = {
         release() {},
@@ -77,12 +79,17 @@ function database(initial = null) {
             if (sql.includes('pg_try_advisory')) return { rows: [{ acquired: true }] };
             if (sql.includes('pg_advisory')) return { rows: [] };
             if (sql.startsWith('SELECT value')) return { rows: staged.record ? [{ value: structuredClone(staged.record) }] : [] };
+            if (sql === MERIT_REDEMPTION_DEBIT_SQL) {
+                if (staged.balance < args[2]) return { rowCount: 0 };
+                staged.balance -= args[2];
+                return { rowCount: 1 };
+            }
             if (sql === STUDY_AWARD_SQL) { if (failWallet) throw new Error('wallet unavailable'); staged.balance += args[2]; return { rows: [{ balance: staged.balance }] }; }
             if (sql.startsWith('INSERT INTO temp_data')) { staged.record = JSON.parse(args[1]); return {}; }
             return { rows: [] };
         },
     };
-    const pool = { connect: async () => connection, query: async (sql, args) => { if (sql === STUDY_AWARD_SQL) { balance += args[2]; return { rows: [{ balance }] }; } if (sql.startsWith('SELECT COALESCE')) return { rows: [{ balance }] }; return { rows: record ? [{ key: 'lesson-streak:user' }] : [] }; } };
+    const pool = { connect: async () => connection, query: async (sql, args) => { if (sql.startsWith('SELECT value')) return { rows: record ? [{ value: structuredClone(record) }] : [] }; if (sql === STUDY_AWARD_SQL) { balance += args[2]; return { rows: [{ balance }] }; } if (sql.startsWith('SELECT COALESCE')) return { rows: [{ balance }] }; return { rows: record ? [{ key: 'lesson-streak:user' }] : [] }; } };
     return { client: { db: { pool, get: async () => null, set: async () => true }, config: {}, users: { fetch: async () => ({ send: async () => {} }) } },
         get record() { return record; }, get balance() { return balance; }, events,
         failWallet(value) { failWallet = value; }, loseCommit() { loseCommit = true; } };
@@ -157,4 +164,105 @@ test('the 25th lecture answer credits the streak through the real interaction ha
     assert.match(text, /challenge25/); assert.match(text, /challenge50/);
     for (const row of payload.components) assert.ok(row.toJSON().components.length <= 5);
     for (const embed of payload.embeds) embed.toJSON();
+});
+
+
+function missedStreak(deadline = at + DAY) {
+    return { current: 7, longest: 10, lastDay: lessonDay(deadline - DAY), deadline, userId: 'user' };
+}
+
+test('a freeze costs 5,000 and preserves the count until a qualifying lesson is credited', async () => {
+    const record = missedStreak();
+    const db = database(record, 6000);
+    const lesson = session();
+    const now = record.deadline + DAY;
+    await saveLessonStreak(lesson, db.client, now);
+    assert.equal(lesson.lessonStreakRecovery.status, 'recoverable');
+    assert.equal(db.balance, 6000);
+    assert.equal(db.record.current, 7);
+
+    db.loseCommit();
+    await assert.rejects(redeemLessonFreeze(db.client, 'guild', 'user', record.deadline, now), /response lost/);
+    const result = await redeemLessonFreeze(db.client, 'guild', 'user', record.deadline, now);
+    assert.deepEqual(result, { status: 'restored', current: 7, missedDeadline: record.deadline, deadline: now + DAY });
+    assert.equal(db.balance, 1000);
+    assert.equal(db.record.current, 7);
+
+    await saveLessonStreak(lesson, db.client, now);
+    assert.equal(db.record.current, 8);
+    assert.equal(db.record.longest, 10);
+    assert.equal(db.balance, 1058);
+    await saveLessonStreak(lesson, db.client, now);
+    assert.equal(db.balance, 1058);
+});
+
+test('the recovery window closes exactly 48 hours after the missed deadline and supports a free restart', async () => {
+    const record = missedStreak();
+    const cutoff = record.deadline + 2 * DAY;
+    const db = database(record, 5000);
+    assert.equal((await redeemLessonFreeze(db.client, 'guild', 'user', record.deadline, cutoff)).status, 'closed');
+    assert.equal(db.balance, 5000);
+    const lesson = session();
+    await saveLessonStreak(lesson, db.client, cutoff);
+    assert.equal(lesson.lessonStreakRecovery.status, 'closed');
+    await saveLessonStreak(lesson, db.client, cutoff, record.deadline);
+    assert.equal(db.record.current, 1);
+    assert.equal(db.record.longest, 10);
+    assert.equal(db.balance, 5051);
+});
+
+test('active, stale, and unaffordable freezes never charge coins', async () => {
+    const record = missedStreak();
+    const db = database(record, 4999);
+    assert.equal((await redeemLessonFreeze(db.client, 'guild', 'user', record.deadline, record.deadline - 1)).status, 'active');
+    assert.equal((await redeemLessonFreeze(db.client, 'guild', 'user', record.deadline - 1, record.deadline)).status, 'recoverable');
+    assert.equal((await redeemLessonFreeze(db.client, 'guild', 'user', record.deadline, record.deadline + 2 * DAY - 1)).status, 'insufficient');
+    assert.equal(db.balance, 4999);
+    assert.deepEqual(db.record, record);
+});
+
+test('the reward shop confirms an eligible freeze and rejects a different buyer', async () => {
+    const record = missedStreak(Date.now() - 1000);
+    const db = database(record, 5000);
+    const interaction = {
+        user: { id: 'user' }, guildId: 'guild', channelId: REWARD_SHOP_CHANNEL_ID, values: ['freeze'],
+        async deferReply() {}, async deferUpdate() {}, async editReply(reply) { return reply; },
+    };
+    const offer = await selectReward(interaction, db.client);
+    assert.match(offer.content, /5,000 Merit Coins/);
+    const customId = offer.components[0].toJSON().components[0].custom_id;
+    assert.equal(customId, `hsg_reward_freeze:user:${record.deadline}`);
+    const args = customId.split(':').slice(1);
+    await confirmLessonFreeze({ ...interaction, user: { id: 'different' } }, db.client, args);
+    assert.equal(db.balance, 5000);
+    const confirmation = await confirmLessonFreeze(interaction, db.client, args);
+    assert.match(confirmation.content, /7-day streak.*saved/);
+    assert.equal(db.balance, 0);
+});
+
+test('a qualifying study result offers a free restart after the recovery window closes', async () => {
+    const record = missedStreak(Date.now() - 3 * DAY);
+    const db = database(record, 5000);
+    const question = { id: 'recovery-q', type: 'multiple_choice', question: 'Which?', options: ['A', 'B', 'C', 'D'], correct: [0], explanation: 'A.', difficulty: 'easy' };
+    const s = createStudySession('guild', 'user', Array.from({ length: 25 }, () => question), 'random');
+    s.classId = 'ap_lecture';
+    s.index = 24;
+    s.answered = true;
+    s.lastCorrect = false;
+    s.answeredQuestions = new Map(Array.from({ length: 25 }, (_, i) => [i, {}]));
+    await saveLessonStreak(s, db.client);
+    const buttons = resultMessage(s, false).components.flatMap(row => row.toJSON().components);
+    const restart = buttons.find(button => button.label === 'Restart at day 1');
+    assert.ok(restart);
+    assert.equal(buttons.some(button => button.label === 'Apply lesson'), false);
+    const replies = [];
+    const interaction = {
+        guildId: 'guild', user: { id: 'user' },
+        async deferUpdate() {}, async editReply(payload) { replies.push(payload); }, async reply(payload) { replies.push(payload); },
+    };
+    await handleStudyInteraction(interaction, db.client, restart.custom_id.split(':').slice(1));
+    assert.equal(db.record.current, 1);
+    assert.equal(db.record.longest, 10);
+    assert.equal(db.balance, 5051);
+    assert.match(JSON.stringify(replies[0]), /Lesson credited/);
 });

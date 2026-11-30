@@ -1,3 +1,5 @@
+import { reconcileColorPasses } from '../services/rewardColorPassService.js';
+import { runSafeTask } from '../utils/errorHandler.js';
 import { startStudyTime } from '../services/studyTime/tracking.js';
 import { reconcileMemberships } from '../services/paypal/membershipService.js';
 import { refreshStoreChannel } from '../services/storeChannelRefresh.js';
@@ -15,6 +17,7 @@ export default {
   once: true,
 
   async execute(client) {
+    void runSafeTask('reward_color_expiry', () => reconcileColorPasses(client))();
     try {
       await startStudyTime(client);
       await reconcileMemberships(client, logger);

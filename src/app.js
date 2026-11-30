@@ -24,6 +24,7 @@ import { EXPECTED_SCHEMA_VERSION, EXPECTED_SCHEMA_LABEL } from './config/databas
 import {
   verifyPayPalWebhook
 } from './services/paypal/paypalService.js';
+import { reconcileColorPasses } from './services/rewardColorPassService.js';
 import { ensureMembershipPlan, processMembershipPayment, reconcileMemberships } from './services/paypal/membershipService.js';
 class TitanBot extends Client {
   constructor() {
@@ -405,6 +406,7 @@ app.get('/subscribe', async (req, res) => {
   setupCronJobs() {
     cron.schedule('* * * * *', runSafeTask('lesson_streak_reminders', () => checkLessonStreakReminders(this)));
     cron.schedule('0 */12 * * *', runSafeTask('program_updates', () => runProgramChecks(this)), { timezone: 'UTC' });
+    cron.schedule('* * * * *', runSafeTask('reward_color_expiry', () => reconcileColorPasses(this)));
     cron.schedule('* * * * *', runSafeTask('membership_expiry', () => reconcileMemberships(this, logger)));
     cron.schedule('0 6 * * *', runSafeTask('birthday_check', () => checkBirthdays(this)));
     cron.schedule('* * * * *', runSafeTask('giveaway_check', () => checkGiveaways(this)));

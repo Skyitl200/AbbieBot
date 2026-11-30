@@ -91,6 +91,7 @@ const selectedProgram =
             pendingLfgDescriptions.set(
     interaction.user.id,
     {
+        id: interaction.id,
         selectedSubject,
         selectedProgram,
         description
@@ -110,7 +111,7 @@ const selectedProgram =
             const capacityMenu =
                 new StringSelectMenuBuilder()
                     .setCustomId(
-                        `${LFG_CAPACITY_SELECT_PREFIX}${interaction.user.id}`
+                        `${LFG_CAPACITY_SELECT_PREFIX}${interaction.user.id}:${interaction.id}`
                     )
                     .setPlaceholder(
                         '👥 Select maximum Study Room size'

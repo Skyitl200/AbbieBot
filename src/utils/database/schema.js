@@ -114,6 +114,28 @@ export const tableStatements = [
         FOREIGN KEY (user_id) REFERENCES ${t.users}(id) ON DELETE CASCADE
     )`,
 
+    `CREATE TABLE IF NOT EXISTS reward_lfg_posts (
+        confirmation_id VARCHAR(20) PRIMARY KEY,
+        guild_id VARCHAR(20) NOT NULL,
+        user_id VARCHAR(20) NOT NULL,
+        used_at TIMESTAMPTZ
+    )`,
+
+    `CREATE TABLE IF NOT EXISTS reward_color_passes (
+        guild_id VARCHAR(20) NOT NULL,
+        user_id VARCHAR(20) NOT NULL,
+        expires_at TIMESTAMPTZ NOT NULL,
+        color_role_id VARCHAR(20),
+        PRIMARY KEY (guild_id, user_id)
+    )`,
+
+    `CREATE TABLE IF NOT EXISTS reward_color_redemptions (
+        confirmation_id VARCHAR(20) PRIMARY KEY,
+        guild_id VARCHAR(20) NOT NULL,
+        user_id VARCHAR(20) NOT NULL,
+        expires_at TIMESTAMPTZ NOT NULL
+    )`,
+
     `CREATE TABLE IF NOT EXISTS ${t.economy} (
         guild_id VARCHAR(20),
         user_id VARCHAR(20),
@@ -176,6 +198,8 @@ export const tableStatements = [
 ];
 
 export const indexStatements = [
+    'CREATE INDEX IF NOT EXISTS idx_reward_lfg_posts_unused ON reward_lfg_posts(guild_id, user_id, confirmation_id) WHERE used_at IS NULL',
+    'CREATE INDEX IF NOT EXISTS idx_reward_color_pass_expiry ON reward_color_passes(expires_at)',
     `CREATE INDEX IF NOT EXISTS idx_guild_users_guild_id ON ${t.guild_users}(guild_id)`,
     `CREATE INDEX IF NOT EXISTS idx_guild_users_user_id ON ${t.guild_users}(user_id)`,
     `CREATE INDEX IF NOT EXISTS idx_birthdays_guild_id ON ${t.birthdays}(guild_id)`,

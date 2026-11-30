@@ -1,5 +1,6 @@
+import { REWARD_SHOP_CHANNEL_ID } from '../../utils/meritRewards.js';
 import { addLessonStreakArtwork, prepareLessonStreakArtwork, scheduleStreakArtworkRemoval } from './lessonStreakArtwork.js';
-import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
+import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI, STREAK_FREEZE_COST } from './lessonStreaks.js';
 import { creditTestQuestion } from '../studyTime/tracking.js';
 import { getQuestionPreferences, setQuestionEnabled, enabledQuestions } from './questionPreferences.js';
 import { preferencesButton, questionToggleButton, preferenceList } from './questionPreferenceUi.js';
@@ -160,13 +161,30 @@ export function resultMessage(session, correct) {
         const activeChallenges = LESSON_CHALLENGES.filter(c => streak.challenges?.[c.days]?.accepted && !streak.challenges[c.days].claimed);
         if (activeChallenges.length) embed.addFields({ name: 'Accepted streak challenges', value: activeChallenges.map(c => `${streak.current}/${c.days} days · ${COIN_EMOJI} +${c.bonus} Merit Coins on completion`).join('\n') });
         if (streak.bonus) embed.addFields({ name: 'Lesson streak reward', value: `${COIN_EMOJI} +**${streak.dailyBonus} Merit Coins** daily bonus saved${streak.completedChallenges.map(c => `\n${COIN_EMOJI} +**${c.bonus} Merit Coins** — ${c.days}-day challenge completed!`).join('')}` });
-    } else if (session.lessonStreakError) embed.addFields({ name: 'Lesson streak', value: 'Your answer is saved, but streak credit could not be saved. Select **Retry streak**.' });
+    } else if (session.lessonStreakRecovery) {
+        const recovery = session.lessonStreakRecovery;
+        const canRecover = Date.now() < recovery.recoveryEndsAt;
+        const options = canRecover
+            ? `Redeem a **Study Streak Freeze** for **${STREAK_FREEZE_COST.toLocaleString('en-US')} Merit Coins** in <#${REWARD_SHOP_CHANNEL_ID}> before <t:${Math.floor(recovery.recoveryEndsAt / 1000)}:f>, then select **Apply lesson**. You can also restart for free.`
+            : 'The 48-hour recovery window has closed. Select **Restart at day 1** to count this lesson toward a new streak.';
+        embed.addFields({ name: `${LESSON_FIRE_EMOJI} Missed lesson streak`, value: `**${recovery.current} days** · Best: **${recovery.longest}**\n${options}` });
+    }
+    if (session.lessonStreakError) embed.addFields({ name: 'Lesson streak', value: session.lessonStreakRecovery
+        ? 'The streak update could not be saved. Try your streak action again.'
+        : 'Your answer is saved, but streak credit could not be saved. Select **Retry streak**.' });
     const components = unpaid ? [row(button(actionId(session, 'reward'), '🪙 Retry coins'))]
         : finished ? [row(button(`study:classes:${session.userId}`, '📚 Choose another class', ButtonStyle.Secondary))]
         : [row(button(actionId(session, 'next'), '➡️ Next Question'))];
     const offers = session.guildId && session.lessonStreak ? LESSON_CHALLENGES.filter(c => c.days > session.lessonStreak.current && !session.lessonStreak.challenges?.[c.days]?.accepted) : [];
     if (offers.length) components.push(row(...offers.map(c => button(actionId(session, `challenge${c.days}`), `Accept ${c.days} days · +${c.bonus} Merit`, ButtonStyle.Secondary).setEmoji({ id: '1553709164012900404', name: 'MeritCoins', animated: true }))));
-    if (session.lessonStreakError) components.push(row(button(actionId(session, 'streak'), 'Retry streak', ButtonStyle.Secondary)));
+    if (session.lessonStreakRecovery) {
+        const actions = [button(actionId(session, 'restartstreak'), 'Restart at day 1', ButtonStyle.Secondary)];
+        if (Date.now() < session.lessonStreakRecovery.recoveryEndsAt) {
+            actions.push(button(actionId(session, 'applystreak'), 'Apply lesson', ButtonStyle.Primary));
+        }
+        components.push(row(...actions));
+    }
+    if (session.lessonStreakError && !session.lessonStreakRecovery) components.push(row(button(actionId(session, 'streak'), 'Retry streak', ButtonStyle.Secondary)));
     components[0].addComponents(button(actionId(session, 'report'), 'Report', ButtonStyle.Secondary), questionToggleButton(session), preferencesButton(session.userId));
     return addLessonStreakArtwork(addLectureImage({ content: '', embeds: [embed], components }, q), session);
 }
@@ -185,12 +203,12 @@ async function publishQuestion(interaction, session) {
     session.publicQuestionId = message.id;
 }
 
-async function showResult(interaction, session, correct, client) {
-    await updateLessonStreak(session, client);
+async function showResult(interaction, session, correct, client, recoveryAction) {
+    await updateLessonStreak(session, client, recoveryAction?.restartDeadline);
     await prepareLessonStreakArtwork(session);
     const result = resultMessage(session, correct);
     const hasCelebration = result.files?.some(file => file.name === 'lesson-streak-celebration.gif');
-    if (!session.publicQuestionId) {
+    if (!session.publicQuestionId || recoveryAction) {
         const message = await editStudyReply(interaction, result);
         if (hasCelebration) scheduleStreakArtworkRemoval(interaction.webhook, message?.id);
         if (session.lessonStreak?.credited) { session.lessonStreakCelebrationShown = true; session.lessonStreakArtworkBuffer = null; }
@@ -407,7 +425,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             await editStudyReply(interaction, lecturePreview(q));
             return;
         }
-        if (action !== 'next' && action !== 'reward' && action !== 'streak' && !action.startsWith('challenge') && session.answered) throw new Error('This question has already been answered.');
+        if (!['next', 'reward', 'streak', 'applystreak', 'restartstreak'].includes(action) && !action.startsWith('challenge') && session.answered) throw new Error('This question has already been answered.');
         if (action === 'blank') {
             if (q.type !== 'fill_blank') throw new Error('This question does not accept a typed answer');
             const modal = new ModalBuilder().setCustomId(actionId(session, 'typed')).setTitle('Fill in the blank')
@@ -422,6 +440,14 @@ export async function handleStudyInteraction(interaction, client, args) {
             await interaction.deferUpdate();
             await acceptLessonChallenge(session, client, Number(action.slice(9)));
             await showResult(interaction, session, session.lastCorrect, client);
+            return;
+        } else if (action === 'applystreak' || action === 'restartstreak') {
+            const recovery = session.lessonStreakRecovery;
+            if (!session.answered || !recovery) throw new Error('This lesson is no longer awaiting a streak decision.');
+            await interaction.deferUpdate();
+            await showResult(interaction, session, session.lastCorrect, client, {
+                restartDeadline: action === 'restartstreak' ? recovery.missedDeadline : undefined,
+            });
             return;
         } else if (action === 'streak') {
             if (!session.lessonStreakError) throw new Error('No streak save is pending.');
