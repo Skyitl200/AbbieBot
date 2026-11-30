@@ -7,6 +7,7 @@ import {
     StringSelectMenuBuilder,
     EmbedBuilder
 } from 'discord.js';
+import { publishWithLfgAllowance } from '../services/lfg/postAllowance.js';
 import { buildLfgPost } from '../services/lfg/lfgPost.js';
 
 import { logger } from '../utils/logger.js';
@@ -330,273 +331,87 @@ export const lfgProgramSelectMenu = {
     }
 };
 export const lfgCapacitySelectMenu = {
-
     name: 'lfg_capacity',
 
-    async execute(interaction) {
+    async execute(interaction, client = interaction.client) {
+        if (!await requireLfgChannel(interaction)) return;
 
-        try {
-
-            if (!await requireLfgChannel(interaction)) return;
-
-            /*
-             * Custom ID:
-             *
-             * lfg_capacity:USER_ID
-             */
-            const parts =
-                interaction.customId.split(':');
-
-            const creatorId =
-                parts[1];
-
-            /*
-             * Validate creator ID.
-             */
-            if (!creatorId) {
-
-                return interaction.reply({
-                    content:
-                        '❌ Invalid LFG request.',
-                    ephemeral: true
-                });
-
-            }
-
-            /*
-             * Only the person who created
-             * the LFG can select its capacity.
-             */
-            if (
-                creatorId !==
-                interaction.user.id
-            ) {
-
-                return interaction.reply({
-                    content:
-                        '❌ This LFG belongs to someone else.',
-                    ephemeral: true
-                });
-
-            }
-
-            /*
-             * Get selected capacity.
-             */
-            const selectedCapacity =
-                Number(
-                    interaction.values[0]
-                );
-
-            /*
-             * Only allow:
-             *
-             * 2
-             * 3
-             * 4
-             * 5
-             */
-            if (
-                ![2, 3, 4, 5].includes(
-                    selectedCapacity
-                )
-            ) {
-
-                return interaction.reply({
-                    content:
-                        '❌ Invalid Study Room capacity.',
-                    ephemeral: true
-                });
-
-            }
-
-            /*
-             * Retrieve the information saved
-             * by lfgDescription.js.
-             */
-            const pending =
-                pendingLfgDescriptions.get(
-                    interaction.user.id
-                );
-
-            if (!pending) {
-
-                return interaction.reply({
-                    content:
-                        '❌ This LFG request has expired. Please create a new LFG.',
-                    ephemeral: true
-                });
-
-            }
-
-const selectedSubject =
-    pending.selectedSubject;
-
-const selectedProgram =
-    pending.selectedProgram;
-
-const description =
-    pending.description;
-
-/*
- * Get subject information.
- */
-const subject =
-    SUBJECTS[selectedSubject];
-
-            if (!subject) {
-
-                pendingLfgDescriptions.delete(
-                    interaction.user.id
-                );
-
-                return interaction.reply({
-                    content:
-                        '❌ The selected LFG subject is no longer valid.',
-                    ephemeral: true
-                });
-
-            }
-
-            /*
-             * Register the creator's existing
-             * Study Room and apply the capacity.
-             */
-            const result =
-                await createLfgVoiceChannel(
-                    interaction,
-                    subject.label,
-                    selectedCapacity
-                );
-
-            if (!result.success) {
-
-                return interaction.reply({
-                    content:
-                        result.error ||
-                        '❌ I could not create your LFG.',
-                    ephemeral: true
-                });
-
-            }
-
-            const channel =
-                result.channel;
-
-            /*
-             * Make sure the Study Room has
-             * the selected maximum capacity.
-             */
-            try {
-
-                await channel.setUserLimit(
-                    selectedCapacity
-                );
-
-            } catch (capacityError) {
-
-                logger.warn(
-                    'Could not update LFG Study Room capacity:',
-                    capacityError
-                );
-
-            }
-
-            /*
-             * Create a REAL Discord voice invite.
-             *
-             * The invite is placed in the card
-             * link button without an extra preview.
-             */
-            let voiceInvite;
-
-            try {
-
-                voiceInvite =
-                    await channel.createInvite({
-                        maxAge: 0,
-                        maxUses: 0,
-                        unique: true,
-                        reason:
-                            `LFG Study Room created by ${interaction.user.tag}`
-                    });
-
-            } catch (inviteError) {
-
-                logger.error(
-                    'Could not create LFG voice invite:',
-                    inviteError
-                );
-
-                return interaction.reply({
-                    content:
-                        '❌ The Study Room was created, but I could not create the Discord voice invite. Please make sure the bot has **Create Invite** permission.',
-                    ephemeral: true
-                });
-
-            }
-
-            const program = selectedProgram ? PROGRAMS[selectedProgram] : null;
-            await interaction.channel.send(buildLfgPost({
-                hostName: interaction.member.displayName,
-                hostAvatar: interaction.user.displayAvatarURL(),
-                subject: program || subject,
-                description,
-                capacity: selectedCapacity,
-                channel,
-                inviteUrl: voiceInvite.url
-            }));
-
-            /*
-             * Remove temporary LFG data.
-             */
-            pendingLfgDescriptions.delete(
-                interaction.user.id
-            );
-
-            /*
-             * Acknowledge the selection, then dismiss the private setup message.
-             * Keep the public LFG card and its Join button.
-             */
-            await interaction.update({
-                content:
-                    '✅ Your LFG has been created!',
-                embeds: [],
-                components: []
-            });
-            try {
-                await interaction.deleteReply();
-            } catch (cleanupError) {
-                // The public post succeeded; a dismissed/expired prompt is harmless.
-                logger.warn('Could not dismiss completed LFG setup:', cleanupError);
-            }
-
-        } catch (error) {
-
-            logger.error(
-                'LFG capacity select error:',
-                error
-            );
-
-            if (
-                !interaction.replied &&
-                !interaction.deferred
-            ) {
-
-                await interaction.reply({
-                    content:
-                        '❌ Something went wrong while creating your LFG.',
-                    ephemeral: true
-                });
-
-            }
-
+        const [, creatorId, setupId] = interaction.customId.split(':');
+        if (creatorId !== interaction.user.id) {
+            return interaction.reply({ content: 'This LFG belongs to someone else.', ephemeral: true });
         }
 
-    }
+        const capacity = Number(interaction.values[0]);
+        if (![2, 3, 4, 5].includes(capacity)) {
+            return interaction.reply({ content: 'Invalid Study Room capacity.', ephemeral: true });
+        }
 
+        const pending = pendingLfgDescriptions.get(creatorId);
+        if (!setupId || !pending || pending.id !== setupId) {
+            return interaction.reply({ content: 'This LFG setup has expired. Use /lfg to start again.', ephemeral: true });
+        }
+        if (pending.publishing) {
+            return interaction.reply({ content: 'This LFG post is already being published.', ephemeral: true });
+        }
+
+        const subject = SUBJECTS[pending.selectedSubject];
+        if (!subject) {
+            pendingLfgDescriptions.delete(creatorId);
+            return interaction.reply({ content: 'The selected LFG subject is no longer valid.', ephemeral: true });
+        }
+
+        pending.publishing = true;
+        let failureMessage = 'Something went wrong while publishing your LFG. Please try again.';
+        try {
+            await interaction.deferUpdate();
+            const result = await publishWithLfgAllowance(interaction, client, async () => {
+                const voice = await createLfgVoiceChannel(interaction, subject.label, capacity);
+                if (!voice.success) {
+                    failureMessage = voice.error || 'I could not create your LFG.';
+                    throw new Error(failureMessage);
+                }
+
+                let invite;
+                try {
+                    invite = await voice.channel.createInvite({
+                        maxAge: 0, maxUses: 0, unique: true,
+                        reason: `LFG Study Room created by ${interaction.user.tag}`,
+                    });
+                } catch (error) {
+                    failureMessage = 'I could not create the voice invite. Please check that the bot has Create Invite permission.';
+                    throw error;
+                }
+
+                const program = pending.selectedProgram ? PROGRAMS[pending.selectedProgram] : null;
+                await interaction.channel.send({
+                    ...buildLfgPost({
+                        hostName: interaction.member.displayName,
+                        hostAvatar: interaction.user.displayAvatarURL(),
+                        subject: program || subject,
+                        description: pending.description,
+                        capacity,
+                        channel: voice.channel,
+                        inviteUrl: invite.url,
+                    }),
+                    nonce: pending.id,
+                    enforceNonce: true,
+                });
+                return { posted: true };
+            });
+            if (!result.posted) return await interaction.followUp({ content: result.error, ephemeral: true });
+
+            if (pendingLfgDescriptions.get(creatorId) === pending) pendingLfgDescriptions.delete(creatorId);
+            await interaction.deleteReply().catch(error => logger.warn('Could not dismiss completed LFG setup:', error));
+        } catch (error) {
+            logger.error('LFG capacity select error:', error);
+            const reply = { content: failureMessage, ephemeral: true };
+            if (interaction.deferred || interaction.replied) await interaction.followUp(reply);
+            else await interaction.reply(reply);
+        } finally {
+            pending.publishing = false;
+        }
+    },
 };
-
 
 /*
  * =========================================================

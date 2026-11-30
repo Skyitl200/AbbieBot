@@ -97,7 +97,7 @@ test('description replaces the original private menu instead of adding a reply',
     const { pendingLfgDescriptions } = await import('../src/handlers/lfgSelectMenus.js');
     let prompt;
     await modal.execute({ ...lfgContext(),
-        user: { id: 'cleanup-student' },
+        id: '123456789012345678', user: { id: 'cleanup-student' },
         fields: { getTextInputValue: () => 'Review anatomy' },
         isFromMessage: () => true,
         update: async payload => { prompt = payload; },
@@ -105,6 +105,7 @@ test('description replaces the original private menu instead of adding a reply',
     }, null, ['cleanup-student', 'anatomy_1']);
     assert.deepEqual(prompt.embeds, []);
     assert.equal(prompt.components.length, 1);
+    assert.equal(prompt.components[0].toJSON().components[0].custom_id, 'lfg_capacity:cleanup-student:123456789012345678');
     pendingLfgDescriptions.delete('cleanup-student');
 });
 
@@ -115,17 +116,17 @@ test('successful LFG removes private setup only after publishing the public card
     const room = { id: 'cleanup-room', name: 'Study Room', guild: { id: 'guild' },
         setUserLimit: async () => {}, permissionOverwrites: { edit: async () => {} },
         createInvite: async () => ({ url: 'https://discord.gg/study' }) };
-    pendingLfgDescriptions.set('cleanup-student', { selectedSubject: 'anatomy_1', description: 'Review anatomy' });
+    pendingLfgDescriptions.set('cleanup-student', { id: '123456789012345678', selectedSubject: 'anatomy_1', description: 'Review anatomy' });
     await lfgCapacitySelectMenu.execute({ ...lfgContext(),
-        customId: 'lfg_capacity:cleanup-student', values: ['4'],
+        customId: 'lfg_capacity:cleanup-student:123456789012345678', values: ['4'],
         user: { id: 'cleanup-student', tag: 'Student', displayAvatarURL: () => 'https://cdn.discordapp.com/embed/avatars/0.png' },
-        member: { displayName: 'Student', voice: { channel: room } },
-        channel: { send: async payload => { assert.equal(payload.components.length, 1); calls.push('post'); } },
-        update: async payload => { assert.deepEqual(payload.components, []); calls.push('acknowledge'); },
+        member: { displayName: 'Student', voice: { channel: room }, roles: { cache: new Map([['1552123365760831488', {}]]) } },
+        channel: { send: async payload => { assert.equal(payload.components.length, 1); assert.equal(payload.enforceNonce, true); calls.push('post'); } },
+        deferUpdate: async () => calls.push('acknowledge'),
         deleteReply: async () => calls.push('dismiss'),
         reply: async () => assert.fail('Success must not create another reply')
     });
-    assert.deepEqual(calls, ['post', 'acknowledge', 'dismiss']);
+    assert.deepEqual(calls, ['acknowledge', 'post', 'dismiss']);
     assert.equal(pendingLfgDescriptions.has('cleanup-student'), false);
     unregisterLfgChannel(room.id);
 });

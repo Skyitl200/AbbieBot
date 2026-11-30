@@ -12,7 +12,10 @@ import { pgDb } from '../../utils/database.js';
 import { logger } from '../../utils/logger.js';
 import { COLOR_PASS_COST, getColorPalette, redeemColorPass } from '../../services/rewardColorPassService.js';
 import { getLessonRecovery, redeemLessonFreeze, STREAK_FREEZE_COST } from '../../services/study/lessonStreaks.js';
+import { BONUS_LFG_COST, isLfgSponsor, redeemBonusLfgPost } from '../../services/lfg/postAllowance.js';
+import { LFG_CHANNEL_ID } from '../../services/lfg/channelAccess.js';
 
+export const LFG_CONFIRM_ID = 'hsg_reward_lfg';
 export const FREEZE_CONFIRM_ID = 'hsg_reward_freeze';
 export const COLOR_CONFIRM_ID = 'hsg_reward_color';
 
@@ -21,7 +24,7 @@ const STUDY_ROLE_NAME = 'Sun or Moon I Study';
 const STUDY_ROLE_COST = 200_000;
 
 const rewards = [
-    ["lfg","Bonus /lfg Post",500],
+    ["lfg","Bonus /lfg Post", BONUS_LFG_COST],
     ["freeze","Study Streak Freeze", STREAK_FREEZE_COST],
     ["emoji","Choose a Server Emoji",7000],
     ["xp","24h Double XP",8000],
@@ -197,6 +200,25 @@ async function offerLessonFreeze(interaction, client, label, price) {
     });
 }
 
+export async function confirmBonusLfgPost(interaction, client, [buyerId, confirmationId]) {
+    await interaction.deferUpdate();
+    if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !interaction.guildId ||
+        buyerId !== interaction.user.id || !/^\d{17,20}$/.test(confirmationId ?? '')) {
+        return interaction.editReply({ content: 'Open the HSG Reward Shop to redeem your own bonus post.', components: [] });
+    }
+    if (isLfgSponsor(interaction)) {
+        return interaction.editReply({ content: 'Sponsors already have unlimited LFG posts.', components: [] });
+    }
+    const status = await redeemBonusLfgPost(client, interaction.guildId, buyerId, confirmationId);
+    const messages = {
+        redeemed: `One **Bonus /lfg Post** is ready. Use **/lfg** in <#${LFG_CHANNEL_ID}>. Your bonus is used when a post publishes after you’ve used all your free posts.`,
+        used: 'You already used the bonus post from this redemption.',
+        'free-available': 'You still have a free LFG post available. No Merit Coins were charged.',
+        insufficient: `You need **${formatCoins.format(BONUS_LFG_COST)} Merit Coins** to redeem a bonus post.`,
+    };
+    return interaction.editReply({ content: messages[status], components: [] });
+}
+
 export async function selectReward(interaction, client) {
     const reward = rewards.find(([id]) => id === interaction.values[0]);
     if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !reward) {
@@ -205,18 +227,24 @@ export async function selectReward(interaction, client) {
 
     const [id, label, price] = reward;
     if (id === 'freeze') return offerLessonFreeze(interaction, client, label, price);
-    if (id !== 'study-role' && id !== 'color') {
+    if (id === 'lfg' && isLfgSponsor(interaction)) {
+        return interaction.reply({ content: 'Sponsors already have unlimited LFG posts.', flags: MessageFlags.Ephemeral });
+    }
+    if (!['study-role', 'color', 'lfg'].includes(id)) {
         return interaction.reply({ content: `**${label}** is coming soon. No Merit Coins were charged.`, flags: MessageFlags.Ephemeral });
     }
 
+    const confirmationIds = {
+        color: `${COLOR_CONFIRM_ID}:${interaction.user.id}:${interaction.id}`,
+        lfg: `${LFG_CONFIRM_ID}:${interaction.user.id}:${interaction.id}`,
+        'study-role': 'hsg_reward_shop_role',
+    };
     return interaction.reply({
         content: `Redeem **${label}** for **${formatCoins.format(price)} Merit Coins**?` +
             (id === 'color' ? ' If you already have an active pass, this adds 30 days.' : ''),
         components: [new ActionRowBuilder().addComponents(
             new ButtonBuilder()
-                .setCustomId(id === 'color'
-                    ? `${COLOR_CONFIRM_ID}:${interaction.user.id}:${interaction.id}`
-                    : 'hsg_reward_shop_role')
+.setCustomId(confirmationIds[id])
                 .setLabel('Confirm redemption')
                 .setStyle(ButtonStyle.Success),
         )],
@@ -255,7 +283,7 @@ export default {
                 value: id,
                 description: [
                     formatCoins.format(price) + ' Merit Coins',
-                    ['study-role', 'color', 'freeze'].includes(id) ? null : 'Coming soon',
+                    ['study-role', 'color', 'freeze', 'lfg'].includes(id) ? null : 'Coming soon',
                     rewardDetails[id],
                 ].filter(Boolean).join(' · '),
             })));
