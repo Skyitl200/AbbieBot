@@ -1,5 +1,5 @@
 import { PermissionFlagsBits, RESTJSONErrorCodes } from 'discord.js';
-import { pgConfig } from '../config/database/postgres.js';
+import { MERIT_REDEMPTION_DEBIT_SQL } from '../utils/meritRewards.js';
 import { pgDb } from '../utils/database.js';
 import { logger } from '../utils/logger.js';
 
@@ -47,14 +47,7 @@ export async function redeemColorPass(guildId, userId, confirmationId) {
         if (previous.rowCount) return previous.rows[0].expires_at;
 
         const debit = await db.query(
-            `UPDATE ${pgConfig.tables.economy}
-             SET balance = balance - $3,
-                 data = jsonb_set(
-                     COALESCE(NULLIF(data, '{}'::jsonb), jsonb_build_object('bank', bank)),
-                     '{wallet}', to_jsonb(balance - $3)
-                 ),
-                 updated_at = CURRENT_TIMESTAMP
-             WHERE guild_id = $1 AND user_id = $2 AND balance >= $3`,
+            MERIT_REDEMPTION_DEBIT_SQL,
             [guildId, userId, COLOR_PASS_COST],
         );
         if (!debit.rowCount) return null;

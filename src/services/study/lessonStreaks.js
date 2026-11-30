@@ -1,9 +1,13 @@
 import { STUDY_AWARD_SQL } from './rewards.js';
 import { DEFAULT_ECONOMY_DATA } from '../../utils/constants.js';
 import pgConfig from '../../config/database/postgres.js';
+import { MERIT_REDEMPTION_DEBIT_SQL, REWARD_SHOP_CHANNEL_ID } from '../../utils/meritRewards.js';
 import { logger } from '../../utils/logger.js';
 export const LESSON_FIRE_EMOJI = '<a:fire:1576637392238936166>';
 export const LESSON_DAY_MS = 24 * 60 * 60 * 1000;
+export const STREAK_FREEZE_COST = 5_000;
+const STREAK_RECOVERY_MS = 2 * LESSON_DAY_MS;
+const freezePrice = STREAK_FREEZE_COST.toLocaleString('en-US');
 export const LESSON_WARNING_MS = 2 * 60 * 60 * 1000;
 export const LESSON_CHALLENGES = [{ days: 25, bonus: 1000 }, { days: 50, bonus: 2500 }];
 const prefix = 'lesson-streak:';
@@ -39,6 +43,58 @@ async function writeRecord(connection, key, record) {
     await connection.query(`INSERT INTO ${pgConfig.tables.temp_data} (key, value, expires_at)
         VALUES ($1, $2::jsonb, NULL) ON CONFLICT (key) DO UPDATE SET value = EXCLUDED.value, expires_at = NULL`, [key, JSON.stringify(record)]);
 }
+function lessonRecoveryStatus(record, now) {
+    if (!record?.current || !record.deadline) return { status: 'none' };
+    if (record.deadline > now) return { status: 'active' };
+    const recoveryEndsAt = record.deadline + STREAK_RECOVERY_MS;
+    return {
+        status: now < recoveryEndsAt ? 'recoverable' : 'closed',
+        missedDeadline: record.deadline,
+        recoveryEndsAt,
+        current: record.current,
+        longest: record.longest,
+    };
+}
+
+export async function getLessonRecovery(client, userId) {
+    const record = await readRecord(poolFor(client), prefix + userId);
+    return lessonRecoveryStatus(record, Date.now());
+}
+
+export async function redeemLessonFreeze(client, guildId, userId, missedDeadline, now) {
+    const key = prefix + userId;
+    const connection = await poolFor(client).connect();
+    try {
+        await connection.query('BEGIN');
+        await connection.query('SELECT pg_advisory_xact_lock(hashtextextended($1, 0))', [key]);
+        const record = await readRecord(connection, key);
+        const redeemedAt = now ?? Date.now();
+        const recovery = lessonRecoveryStatus(record, redeemedAt);
+        let result = recovery;
+        if (record?.lastFreeze?.missedDeadline === missedDeadline) {
+            result = { status: 'restored', ...record.lastFreeze };
+        } else if (recovery.status === 'recoverable' && recovery.missedDeadline === missedDeadline) {
+            const debit = await connection.query(MERIT_REDEMPTION_DEBIT_SQL, [guildId, userId, STREAK_FREEZE_COST]);
+            if (debit.rowCount) {
+                const deadline = redeemedAt + LESSON_DAY_MS;
+                const lastFreeze = { missedDeadline, deadline, current: record.current };
+                await writeRecord(connection, key, {
+                    ...record, deadline, lastFreeze, remindedDeadline: null, reminderRetryAt: null,
+                });
+                result = { status: 'restored', ...lastFreeze };
+            } else {
+                result = { status: 'insufficient' };
+            }
+        }
+        await connection.query('COMMIT');
+        return result;
+    } catch (error) {
+        await connection.query('ROLLBACK').catch(() => {});
+        throw error;
+    } finally {
+        connection.release();
+    }
+}
 export function streakBonus(record, credited) {
     if (!credited) return { amount: 0, daily: 0, completed: [] };
     const completed = LESSON_CHALLENGES.filter(c => record.challenges?.[c.days]?.accepted && !record.challenges[c.days].claimed && record.current >= c.days);
@@ -72,14 +128,25 @@ export async function acceptLessonChallenge(session, client, days) {
     } catch (error) { await connection.query('ROLLBACK').catch(() => {}); throw error; }
     finally { connection.release(); }
 }
-export async function saveLessonStreak(session, client, now = Date.now()) {
+export async function saveLessonStreak(session, client, now, restartDeadline) {
     if (!qualifiesForLessonStreak(session) || session.lessonStreakRecorded) return;
     const connection = await poolFor(client).connect();
     const key = prefix + session.userId;
     try {
         await connection.query('BEGIN');
         await connection.query('SELECT pg_advisory_xact_lock(hashtextextended($1, 0))', [key]);
-        const result = advanceLessonStreak(await readRecord(connection, key), session.rewardId || session.id, now);
+        const previous = await readRecord(connection, key);
+        const completedAt = now ?? Date.now();
+        const receipt = session.rewardId || session.id;
+        const recovery = lessonRecoveryStatus(previous, completedAt);
+        if (recovery.missedDeadline && recovery.missedDeadline !== restartDeadline &&
+            !previous.receipts?.includes(receipt)) {
+            await connection.query('COMMIT');
+            session.lessonStreakRecovery = recovery;
+            session.lessonStreakError = false;
+            return;
+        }
+        const result = advanceLessonStreak(previous, receipt, completedAt);
         const bonus = streakBonus(result.record, result.credited);
         // Wallet and streak share a transaction: neither can commit on its own.
         const balance = await awardBonus(connection, session, client, bonus.amount, `lesson-streak:${session.userId}:${result.record.lastDay}`);
@@ -88,6 +155,7 @@ export async function saveLessonStreak(session, client, now = Date.now()) {
         }
         await writeRecord(connection, key, { ...result.record, userId: session.userId });
         await connection.query('COMMIT');
+        session.lessonStreakRecovery = null;
         session.lessonStreak = { ...result.record, credited: result.credited, bonus: session.guildId ? bonus.amount : 0, dailyBonus: session.guildId ? bonus.daily : 0, completedChallenges: session.guildId ? bonus.completed : [] };
         if (balance !== undefined && session.reward?.status === 'saved') session.reward.balance = balance;
         session.lessonStreakRecorded = true;
@@ -97,9 +165,9 @@ export async function saveLessonStreak(session, client, now = Date.now()) {
         throw error;
     } finally { connection.release(); }
 }
-export async function updateLessonStreak(session, client) {
+export async function updateLessonStreak(session, client, restartDeadline) {
     if (!qualifiesForLessonStreak(session) || session.lessonStreakRecorded) return;
-    try { await saveLessonStreak(session, client); }
+    try { await saveLessonStreak(session, client, undefined, restartDeadline); }
     catch (error) { session.lessonStreakError = true; logger.warn('Lesson streak save failed', { message: error.message }); }
 }
 export function lessonReminderDue(record, now) {
@@ -128,7 +196,7 @@ export async function checkLessonStreakReminders(client, now = Date.now()) {
                 if (lessonReminderDue(record, Date.now())) {
                     try {
                         const user = await client.users.fetch(record.userId);
-                        await user.send({ content: `${LESSON_FIRE_EMOJI} Your **${record.current}-day lesson streak** expires <t:${Math.floor(record.deadline / 1000)}:R> (<t:${Math.floor(record.deadline / 1000)}:f>).\nUse /test and answer every question in a full lab set, or answer at least 25 lecture questions in one session, before that deadline to keep it. Only one credit per Eastern date; if you already earned today’s credit, the next credit opens after midnight Eastern.`, allowedMentions: { parse: [] } });
+                        await user.send({ content: `${LESSON_FIRE_EMOJI} Your **${record.current}-day lesson streak** expires <t:${Math.floor(record.deadline / 1000)}:R> (<t:${Math.floor(record.deadline / 1000)}:f>).\nUse /test and answer every question in a full lab set, or answer at least 25 lecture questions in one session, before that deadline to keep it. Only one credit per Eastern date; if you already earned today’s credit, the next credit opens after midnight Eastern.\nIf you miss the deadline, you have 48 hours to redeem a Study Streak Freeze for ${freezePrice} Merit Coins in <#${REWARD_SHOP_CHANNEL_ID}>.`, allowedMentions: { parse: [] } });
                         record.remindedDeadline = record.deadline;
                         record.reminderRetryAt = null;
                     } catch (error) {
