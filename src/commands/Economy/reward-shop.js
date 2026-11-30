@@ -10,7 +10,9 @@ import {
 import { pgConfig } from '../../config/database/postgres.js';
 import { pgDb } from '../../utils/database.js';
 import { logger } from '../../utils/logger.js';
+import { COLOR_PASS_COST, getColorPalette, redeemColorPass } from '../../services/rewardColorPassService.js';
 
+export const COLOR_CONFIRM_ID = 'hsg_reward_color';
 const REWARD_SHOP_CHANNEL_ID = '1551092723698770062';
 
 const STUDY_ROLE_ID = '1575576483668295840';
@@ -22,7 +24,7 @@ const rewards = [
     ["freeze","Study Streak Freeze",5000],
     ["emoji","Choose a Server Emoji",7000],
     ["xp","24h Double XP",8000],
-    ["color","Role Color Pass · 30 days",10000],
+    ["color","Role Color Pass · 30 days", COLOR_PASS_COST],
     ['study-role', STUDY_ROLE_NAME, STUDY_ROLE_COST],
     ["review","1 Hour Study or TEAS Review Session",350000],
     ["bracelet","HealthScienceGuild Bracelet",450000],
@@ -45,6 +47,7 @@ const compactLabels = {
 const rewardDetails = {
     lfg: 'After reaching the 24-hour limit',
     emoji: 'Added for 1 month',
+    color: 'Choose a display-name color with /color pick',
     'study-role': 'Discord role',
     review: '1-hour study or TEAS review session',
     bracelet: 'HealthScienceGuild Bracelet',
@@ -141,6 +144,25 @@ export async function redeemStudyRole(interaction) {
     return interaction.editReply(`You redeemed **${STUDY_ROLE_NAME}** for **${formatCoins.format(STUDY_ROLE_COST)} Merit Coins**. Your role has been added.`);
 }
 
+export async function confirmColorPass(interaction, [buyerId, confirmationId]) {
+    await interaction.deferUpdate();
+    if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !interaction.guild ||
+        buyerId !== interaction.user.id || !/^\d{17,20}$/.test(confirmationId ?? '')) {
+        return interaction.editReply({ content: 'Open the HSG Reward Shop to redeem your own pass.', components: [] });
+    }
+
+    const palette = await getColorPalette(interaction.guild);
+    if (!palette.length) {
+        return interaction.editReply({ content: 'Color roles are currently unavailable. Your Merit Coins were not charged.', components: [] });
+    }
+
+    const expiresAt = await redeemColorPass(interaction.guild.id, buyerId, confirmationId);
+    const content = expiresAt
+        ? `Your **Role Color Pass** is active until <t:${Math.floor(expiresAt.getTime() / 1000)}:f>. Use **/color pick** to choose a color.`
+        : `You need **${formatCoins.format(COLOR_PASS_COST)} Merit Coins** to redeem this pass.`;
+    return interaction.editReply({ content, components: [] });
+}
+
 export async function selectReward(interaction) {
     const reward = rewards.find(([id]) => id === interaction.values[0]);
     if (interaction.channelId !== REWARD_SHOP_CHANNEL_ID || !reward) {
@@ -148,15 +170,18 @@ export async function selectReward(interaction) {
     }
 
     const [id, label, price] = reward;
-    if (id !== 'study-role') {
+    if (id !== 'study-role' && id !== 'color') {
         return interaction.reply({ content: `**${label}** is coming soon. No Merit Coins were charged.`, flags: MessageFlags.Ephemeral });
     }
 
     return interaction.reply({
-        content: `Redeem **${label}** for **${formatCoins.format(price)} Merit Coins**?`,
+        content: `Redeem **${label}** for **${formatCoins.format(price)} Merit Coins**?` +
+            (id === 'color' ? ' If you already have an active pass, this adds 30 days.' : ''),
         components: [new ActionRowBuilder().addComponents(
             new ButtonBuilder()
-                .setCustomId('hsg_reward_shop_role')
+                .setCustomId(id === 'color'
+                    ? `${COLOR_CONFIRM_ID}:${interaction.user.id}:${interaction.id}`
+                    : 'hsg_reward_shop_role')
                 .setLabel('Confirm redemption')
                 .setStyle(ButtonStyle.Success),
         )],
@@ -195,7 +220,7 @@ export default {
                 value: id,
                 description: [
                     formatCoins.format(price) + ' Merit Coins',
-                    id === 'study-role' ? null : 'Coming soon',
+                    id === 'study-role' || id === 'color' ? null : 'Coming soon',
                     rewardDetails[id],
                 ].filter(Boolean).join(' · '),
             })));
