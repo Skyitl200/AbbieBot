@@ -12,12 +12,14 @@ Every card has two linked questions: **What is this muscle?** and **What is its 
 
 Function preferences are stored in existing PostgreSQL `temp_data` rows with no expiry, under `muscle-functions:<guild-or-dm>:<user>:<model>`. Advisory transaction locks serialize edits and prevent concurrent changes from disabling the final active function.
 
-## Content and remaining image work
+## Content and photo verification
 
-`study-data/lab-models/head-neck-muscles.json` prepares 15 muscle cards with 20 individually selectable actions from the supplied tables. Frontalis/occipitalis and zygomaticus major/minor are separate. Source clarifications document corrected action wording; blinking/squinting and whistling/blowing/sucking are contexts rather than multiple distinct functions.
+The manifest contains 15 muscle entries and 20 action choices from the supplied tables. **14 muscle cards / 19 actions are available** under Muscles. Frontalis/occipitalis and zygomaticus major/minor are separate. Source clarifications document corrected action wording; blinking/squinting and whistling/blowing/sucking are contexts rather than multiple independent functions.
 
-The supplied inline model photographs are not available as original workspace files. **The set is deliberately not registered in LAB_SETS and is not released.** The four original images must be uploaded, preserved at full framing, annotated and visually verified first. Buccinator is deep to masseter and must not be marked on a superficial neighboring muscle if it is not exposed. Trapezius is used in four-function toggle tests as the user's example; it is not silently added to the table-defined set without a supplied function reference.
+All four uploaded JPG originals are retained byte-for-byte under `head-neck-muscles/originals`. Pointers were placed on the best matching frontal/lateral/posterior view. Every quiz image retains the source photo's full native dimensions and orientation. No crops or zoom are applied. `scripts/renderHeadNeckMuscles.py` reproduces the overlays and a labeled contact-sheet preview. Manifest source/output hashes and pointer coordinates allow verification.
 
-Once the photographs are available: render/verify model pointer assets, update verification status and hashes, then register the manifest in the Muscles category. `labQuestions` already handles paired cards in both answer modes.
+**Buccinator remains pending**, and is explicitly listed as such in the set. It is deep to masseter and a confidently exposed target could not be verified in the supplied photos. Its question is excluded rather than marking a superficial neighboring muscle. An additional exposed view or a confirmed marked reference is needed to enable it. Trapezius remains the user's four-function toggle example in tests; it is not silently added to the table-defined scope.
 
-Validation: `node --test tests/muscle-functions.test.js tests/question-preferences.test.js`, plus focused existing quiz/skip regressions. No live quiz content or function preferences were changed during development.
+## Validation
+
+`node --test tests/muscle-functions.test.js tests/question-preferences.test.js` covers paired grading, all-to-one function focus, two typed inputs, two private multiple-choice selections, saved-setting isolation, atomic protection of the final enabled function, both live set answer modes, source/output hashes and native image dimensions. Focused existing quiz/reward/skip tests also pass. No live member preferences or quiz sessions are modified during validation.

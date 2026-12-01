@@ -8,6 +8,7 @@ const loadModels = file => JSON.parse(readFileSync(new URL(`../../../study-data/
 export const LAB_MODELS = loadModels('early-development.json');
 const nerveModels = loadModels('nerves.json');
 const eyeAnatomyModels = loadModels('eye-anatomy.json');
+const headNeckMuscles = loadModels('head-neck-muscles.json');
 export const LAB_SETS = [
     { id: 'early-development', title: 'Early Development Models', category: 'reproductive', models: LAB_MODELS },
     { id: 'one-month-embryo', title: '3D Model of 1 Month Embryo Parts', category: 'reproductive', showStructureList: true, models: loadModels('one-month-embryo.json') },
@@ -47,6 +48,7 @@ export const LAB_SETS = [
     { id: 'inner-ear', title: '3D Structure of the Inner Ear', category: 'special-senses', showStructureList: true, models: loadModels('inner-ear.json') },
     { id: 'eye-anatomy', title: '3D Model of Eye Anatomy', category: 'special-senses', showStructureList: true, models: eyeAnatomyModels.filter(model => model.verificationStatus !== 'pending'), pendingStructures: eyeAnatomyModels.filter(model => model.verificationStatus === 'pending').map(model => model.name) },
     { id: 'cow-eye-dissection', title: 'Cow Eye Dissection', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('cow-eye-dissection.json') },
+    { id: 'head-neck-muscles', title: '3D Muscles of the Face, Head, and Neck', category: 'muscular', showStructureList: true, models: headNeckMuscles.filter(model => model.verificationStatus === 'ready'), pendingStructures: headNeckMuscles.filter(model => model.verificationStatus !== 'ready').map(model => model.name) },
     { id: 'lower-extremities', title: '3D Muscles of the lower extremities (hip, thigh, knee, leg, ankle, and foot)', category: 'muscular', showStructureList: true, models: loadModels('lower-extremities.json') },
     { id: 'neuromuscular-junction', title: '3D Neuromuscular Junction Model', category: 'muscular', showStructureList: true, sharedPhoto: true, models: loadModels('neuromuscular-junction.json') },
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },

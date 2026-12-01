@@ -2,7 +2,7 @@
   "course": "Anatomy and Physiology Lab",
   "category": "Muscles",
   "modelGroup": "3D Muscles of the Face, Head, and Neck",
-  "status": "Prepared content; awaiting original four model photos and verified pointer placement. Not yet registered in the quiz menu.",
+  "status": "14 verified full-photo muscle cards; buccinator pending an exposed view.",
   "source": "User-provided Exercise 12 pages: Table 12.1 facial expression, Table 12.2 mastication, Table 12.3 head movement, and buccinator table/Figure 12.1. Model photographs are frontal, lateral, posterior, and superior views; preserve full framing.",
   "sourceClarifications": [
     "Epicranius is represented by separate frontalis and occipitalis cards, each with its own action.",
@@ -17,7 +17,7 @@
     {
       "id": "head-neck-muscles-01",
       "name": "Frontalis",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-01.jpg",
       "questions": [
         {
@@ -105,12 +105,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          956,
+          416
+        ],
+        "tail": [
+          1238,
+          281
+        ]
+      },
+      "imageSha256": "4c2db2210d5d68f3f2ab18deb6525d8076cc6e1c145dea8956b2fd4a8ee260f6"
     },
     {
       "id": "head-neck-muscles-02",
       "name": "Occipitalis",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-02.jpg",
       "questions": [
         {
@@ -198,12 +226,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK.jpg",
+      "sourceImageSha256": "c420d691fdd5d8c363369e4734c5b5e7b3cab2a5ac26f76e421647a337b0fd40",
+      "sourceImageSize": [
+        2160,
+        2880
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1259,
+          1100
+        ],
+        "tail": [
+          1541,
+          720
+        ]
+      },
+      "imageSha256": "f61e884a592cbfca6e4a36c7d42e267474e3aab7aef6cdc370093a633b18d028"
     },
     {
       "id": "head-neck-muscles-03",
       "name": "Orbicularis oculi",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-03.jpg",
       "questions": [
         {
@@ -291,12 +347,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          802,
+          884
+        ],
+        "tail": [
+          478,
+          816
+        ]
+      },
+      "imageSha256": "6ec4c353748814670807e5b2622ef992e8c41507595674ce6fe32105486dfc7f"
     },
     {
       "id": "head-neck-muscles-04",
       "name": "Orbicularis oris",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-04.jpg",
       "questions": [
         {
@@ -418,12 +502,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1010,
+          1168
+        ],
+        "tail": [
+          1153,
+          1317
+        ]
+      },
+      "imageSha256": "0953aa263ac8310b8baf763fdd98939141bd686c77e11292226ace30eae59443"
     },
     {
       "id": "head-neck-muscles-05",
       "name": "Levator labii superioris",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-05.jpg",
       "questions": [
         {
@@ -510,12 +622,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          908,
+          1036
+        ],
+        "tail": [
+          1218,
+          915
+        ]
+      },
+      "imageSha256": "6a390c096e86d3e3b11dd1fab85cd704151b0334a488ea7244c4e7c28202574b"
     },
     {
       "id": "head-neck-muscles-06",
       "name": "Zygomaticus major",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-06.jpg",
       "questions": [
         {
@@ -604,12 +744,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          785,
+          1086
+        ],
+        "tail": [
+          551,
+          1168
+        ]
+      },
+      "imageSha256": "47e333b2b8da09f180bddab9be5caa099d9e25d3f26bc2a8ba30deb9bf702464"
     },
     {
       "id": "head-neck-muscles-07",
       "name": "Zygomaticus minor",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-07.jpg",
       "questions": [
         {
@@ -696,12 +864,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          855,
+          1033
+        ],
+        "tail": [
+          560,
+          962
+        ]
+      },
+      "imageSha256": "682b7233758b97308b92f0e6b46fb485c49cdeeb4c85caff19e5edfedc5cfdd4"
     },
     {
       "id": "head-neck-muscles-08",
       "name": "Mentalis",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-08.jpg",
       "questions": [
         {
@@ -819,12 +1015,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1077,
+          1444
+        ],
+        "tail": [
+          1260,
+          1565
+        ]
+      },
+      "imageSha256": "97e6011f6d99de19bb7690f5930e5d80c0595ddc0d7b25730c497ff83457cd47"
     },
     {
       "id": "head-neck-muscles-09",
       "name": "Platysma",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-09.jpg",
       "questions": [
         {
@@ -946,12 +1170,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          849,
+          1641
+        ],
+        "tail": [
+          543,
+          1584
+        ]
+      },
+      "imageSha256": "0b62be5ad867f193164b90a496ab277ae6e50977d514536b9c3dc9b8588a0071"
     },
     {
       "id": "head-neck-muscles-10",
       "name": "Depressor labii inferioris",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-10.jpg",
       "questions": [
         {
@@ -1038,12 +1290,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1021,
+          1399
+        ],
+        "tail": [
+          773,
+          1528
+        ]
+      },
+      "imageSha256": "00f39c2a6f57938fea4e50e8a5d0675dd34705074fc56d755e522e0e70aaa6c6"
     },
     {
       "id": "head-neck-muscles-11",
       "name": "Depressor anguli oris",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-11.jpg",
       "questions": [
         {
@@ -1132,12 +1412,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          903,
+          1393
+        ],
+        "tail": [
+          675,
+          1317
+        ]
+      },
+      "imageSha256": "7cbfadc3102bec14f66d66f312c26835339b9832278c67cfc7eed53c004eae5b"
     },
     {
       "id": "head-neck-muscles-12",
       "name": "Masseter",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-12.jpg",
       "questions": [
         {
@@ -1226,12 +1534,40 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK2.jpg",
+      "sourceImageSha256": "a899ca88a431f9bed0024de9cd642b49d9d5b36adf0348534985cf6c2c8491ec",
+      "sourceImageSize": [
+        2160,
+        2880
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1267,
+          1699
+        ],
+        "tail": [
+          979,
+          2007
+        ]
+      },
+      "imageSha256": "9656c08fe4b5443290f84d1179da03c22434227b45266d4d706cf00b35d9c993"
     },
     {
       "id": "head-neck-muscles-13",
       "name": "Temporalis",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-13.jpg",
       "questions": [
         {
@@ -1354,7 +1690,35 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK2.jpg",
+      "sourceImageSha256": "a899ca88a431f9bed0024de9cd642b49d9d5b36adf0348534985cf6c2c8491ec",
+      "sourceImageSize": [
+        2160,
+        2880
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          700,
+          1014
+        ],
+        "tail": [
+          305,
+          953
+        ]
+      },
+      "imageSha256": "24eb176aea3fe71f71ddcb3e4d13554fd591080bb0dac324e3133d76bb2786db"
     },
     {
       "id": "head-neck-muscles-14",
@@ -1446,12 +1810,13 @@
             ]
           }
         }
-      ]
+      ],
+      "pendingReason": "Deep to masseter; no confidently exposed buccinator target could be verified in these photos."
     },
     {
       "id": "head-neck-muscles-15",
       "name": "Sternocleidomastoid",
-      "verificationStatus": "pending",
+      "verificationStatus": "ready",
       "expectedImageFile": "head-neck-muscles/hn-15.jpg",
       "questions": [
         {
@@ -1575,7 +1940,53 @@
             ]
           }
         }
-      ]
+      ],
+      "sourceImageFile": "head-neck-muscles/originals/JFK4.jpg",
+      "sourceImageSha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1",
+      "sourceImageSize": [
+        2160,
+        2814
+      ],
+      "renderMethod": "original-photo-pointer-overlay",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2814
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1266,
+          1787
+        ],
+        "tail": [
+          1558,
+          1745
+        ]
+      },
+      "imageSha256": "fa8ce685e8469068131f35b03b366b261dbf123a77a89ad6ea5d612dd8dd8ed8"
     }
-  ]
+  ],
+  "sources": {
+    "JFK.jpg": {
+      "file": "head-neck-muscles/originals/JFK.jpg",
+      "sha256": "c420d691fdd5d8c363369e4734c5b5e7b3cab2a5ac26f76e421647a337b0fd40"
+    },
+    "JFK2.jpg": {
+      "file": "head-neck-muscles/originals/JFK2.jpg",
+      "sha256": "a899ca88a431f9bed0024de9cd642b49d9d5b36adf0348534985cf6c2c8491ec"
+    },
+    "JFK3.jpg": {
+      "file": "head-neck-muscles/originals/JFK3.jpg",
+      "sha256": "55b471db617037b636e01c3c9aa82a7ab75d71e3e112b87c0ea9d39f706a7f3c"
+    },
+    "JFK4.jpg": {
+      "file": "head-neck-muscles/originals/JFK4.jpg",
+      "sha256": "0be3a6daa46781d03019480c272ebddfc4ec576ab197f4a2dbe272e42c13fbb1"
+    }
+  }
 }

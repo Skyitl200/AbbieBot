@@ -93,14 +93,52 @@ test('multiple-choice selections stay private and score only after both answers 
     assert.deepEqual(s.muscleFeedback, { muscle: true, functions: true });
     assert.equal(calls.find(c => c[0] === 'followUp')[1].flags, 64);
 });
-test('head/neck draft records requested functions and flags unverified photos; antagonists do not grade as typos', async () => {
+test('head/neck content preserves requested functions and holds the unexposed buccinator; antagonists do not grade as typos', async () => {
     const { readFileSync } = await import('node:fs');
     const content = JSON.parse(readFileSync(new URL('../study-data/lab-models/head-neck-muscles.json', import.meta.url)));
     assert.equal(content.models.length, 15);
     assert.equal(content.models.reduce((sum, m) => sum + m.questions[0].pairedMuscle.functions.length, 0), 20);
-    assert.ok(content.models.every(m => m.verificationStatus === 'pending'));
+    assert.equal(content.models.filter(m => m.verificationStatus === 'ready').length, 14);
+    assert.deepEqual(content.models.filter(m => m.verificationStatus === 'pending').map(m => m.name), ['Buccinator']);
     const temporalis = content.models.find(m => m.name === 'Temporalis');
     const question = configureMuscleFunctions({ ...temporalis.questions[0], labModelId: temporalis.id, modelName: temporalis.name, type: 'fill_blank' }, ['elevate-jaw']);
     assert.equal(gradeQuestion(question, { muscle: 'temporalis', functions: 'protracts mandible' }), false);
     assert.equal(gradeQuestion(question, { muscle: 'temporalis', functions: 'retracts mandible' }), true);
+});
+
+test('verified head/neck set loads both paired answer modes and native-size verified photo assets', async () => {
+    const { LAB_SETS, labQuestions, labModelImage } = await import('../src/services/study/labModels.js');
+    const { readFileSync } = await import('node:fs');
+    const { createHash } = await import('node:crypto');
+    const { execFileSync } = await import('node:child_process');
+    const set = LAB_SETS.find(s => s.id === 'head-neck-muscles');
+    assert.equal(set.category, 'muscular'); assert.equal(set.models.length, 14);
+    assert.deepEqual(set.pendingStructures, ['Buccinator']);
+    for (const mode of ['multiple_choice', 'typed']) {
+        const questions = labQuestions(set.id, mode); assert.equal(questions.length, 14);
+        for (const q of questions) {
+            assert.ok(labModelImage(q)); assert.ok(q.pairedMuscle);
+            const answer = { muscle: q.pairedMuscle.names[0], functions: activeMuscleFunctions(q).map(f => f.accepted[0]).join('; ') };
+            assert.equal(gradeQuestion(q, answer), true, q.modelName);
+            assert.equal(q.type, mode === 'typed' ? 'fill_blank' : 'multiple_choice');
+        }
+    }
+    for (const model of set.models) {
+        assert.deepEqual(model.view, { crop: [0, 0, ...model.sourceImageSize], scale: 1 });
+        const buffer = readFileSync(new URL('../study-assets/lab-models/' + model.expectedImageFile, import.meta.url));
+        assert.equal(createHash('sha256').update(buffer).digest('hex'), model.imageSha256);
+        const source = readFileSync(new URL('../study-assets/lab-models/' + model.sourceImageFile, import.meta.url));
+        assert.equal(createHash('sha256').update(source).digest('hex'), model.sourceImageSha256);
+    }
+    execFileSync('python', ['-c', `import json
+from PIL import Image
+from pathlib import Path
+r=Path.cwd(); d=json.loads((r/'study-data/lab-models/head-neck-muscles.json').read_text())
+for m in d['models']:
+ if m['verificationStatus']!='ready':continue
+ image=Image.open(r/'study-assets/lab-models'/m['expectedImageFile'])
+ original=Image.open(r/'study-assets/lab-models'/m['sourceImageFile'])
+ assert image.size==original.size==tuple(m['sourceImageSize'])
+ x,y=m['annotation']['target']; assert 0<=x<image.width and 0<=y<image.height
+`], { cwd: new URL('..', import.meta.url) });
 });

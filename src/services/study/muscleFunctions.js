@@ -9,6 +9,7 @@ export function configureMuscleFunctions(question, off = []) {
     const active = activeMuscleFunctions(next);
     if (!active.length) throw new Error('Keep at least one function ON for this muscle.');
     next.functionOptions = [active.map(f => f.label).join('; '), ...pairedMuscle.distractors.slice(0, 3)];
+    next.explanation = `${question.modelName || pairedMuscle.names[0]}: ${active.map(f => f.label).join('; ')}.`;
     return next;
 }
 export function gradeMuscleAnswer(question, answer) {
