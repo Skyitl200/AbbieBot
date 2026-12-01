@@ -14,9 +14,11 @@ Function preferences are stored in existing PostgreSQL `temp_data` rows with no 
 
 ## Content and photo verification
 
-The manifest contains 15 muscle entries and 20 action choices from the supplied tables. **14 muscle cards / 19 actions are available** under Muscles. Frontalis/occipitalis and zygomaticus major/minor are separate. Source clarifications document corrected action wording; blinking/squinting and whistling/blowing/sucking are contexts rather than multiple independent functions.
+The manifest contains 15 muscle entries and 20 action choices from the supplied tables. **13 muscle cards / 18 actions are available** under Muscles. Frontalis/occipitalis and zygomaticus major/minor are separate. Source clarifications document corrected action wording; blinking/squinting and whistling/blowing/sucking are contexts rather than multiple independent functions.
 
 All four uploaded JPG originals are retained byte-for-byte under `head-neck-muscles/originals`. Pointers were placed on the best matching frontal/lateral/posterior view. Every quiz image retains the source photo's full native dimensions and orientation. No crops or zoom are applied. `scripts/renderHeadNeckMuscles.py` reproduces the overlays and a labeled contact-sheet preview. Manifest source/output hashes and pointer coordinates allow verification.
+
+**Levator labii superioris is pending a separate confirmed target:** the user identified its previous marker as Zygomaticus major, and that marker is now assigned to Zygomaticus major. It is excluded to avoid teaching the same target under two different names. All available cards use bright cyan (`#00ffff`) pointers with dark outlines.
 
 **Buccinator remains pending**, and is explicitly listed as such in the set. It is deep to masseter and a confidently exposed target could not be verified in the supplied photos. Its question is excluded rather than marking a superficial neighboring muscle. An additional exposed view or a confirmed marked reference is needed to enable it. Trapezius remains the user's four-function toggle example in tests; it is not silently added to the table-defined scope.
 

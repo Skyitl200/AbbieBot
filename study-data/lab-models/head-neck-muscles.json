@@ -2,7 +2,7 @@
   "course": "Anatomy and Physiology Lab",
   "category": "Muscles",
   "modelGroup": "3D Muscles of the Face, Head, and Neck",
-  "status": "14 verified full-photo muscle cards; buccinator pending an exposed view.",
+  "status": "13 full-photo muscle cards; levator labii superioris awaits a separate confirmed target, and buccinator awaits an exposed view.",
   "source": "User-provided Exercise 12 pages: Table 12.1 facial expression, Table 12.2 mastication, Table 12.3 head movement, and buccinator table/Figure 12.1. Model photographs are frontal, lateral, posterior, and superior views; preserve full framing.",
   "sourceClarifications": [
     "Epicranius is represented by separate frontalis and occipitalis cards, each with its own action.",
@@ -131,9 +131,11 @@
         "tail": [
           1238,
           281
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "4c2db2210d5d68f3f2ab18deb6525d8076cc6e1c145dea8956b2fd4a8ee260f6"
+      "imageSha256": "720a679f6523fbdd962a4a6955fd1e91e91a1bf2e106442b8dbad998663d1748"
     },
     {
       "id": "head-neck-muscles-02",
@@ -252,9 +254,11 @@
         "tail": [
           1541,
           720
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "f61e884a592cbfca6e4a36c7d42e267474e3aab7aef6cdc370093a633b18d028"
+      "imageSha256": "2221108bb00b388181605c6a5ebdae0b36c75a1f6325be1aefddb8757702b9b2"
     },
     {
       "id": "head-neck-muscles-03",
@@ -373,9 +377,11 @@
         "tail": [
           478,
           816
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "6ec4c353748814670807e5b2622ef992e8c41507595674ce6fe32105486dfc7f"
+      "imageSha256": "0e06867ba621f0851a7d826e953440c35217f3d14bcf6ff1917027a62ddb1d55"
     },
     {
       "id": "head-neck-muscles-04",
@@ -528,14 +534,16 @@
         "tail": [
           1153,
           1317
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "0953aa263ac8310b8baf763fdd98939141bd686c77e11292226ace30eae59443"
+      "imageSha256": "cbfbbb53219cd152d3e307b915b44cc7ff86b8a8711dd16abd23586c78ed0010"
     },
     {
       "id": "head-neck-muscles-05",
       "name": "Levator labii superioris",
-      "verificationStatus": "ready",
+      "verificationStatus": "pending",
       "expectedImageFile": "head-neck-muscles/hn-05.jpg",
       "questions": [
         {
@@ -650,7 +658,8 @@
           915
         ]
       },
-      "imageSha256": "6a390c096e86d3e3b11dd1fab85cd704151b0334a488ea7244c4e7c28202574b"
+      "imageSha256": "6a390c096e86d3e3b11dd1fab85cd704151b0334a488ea7244c4e7c28202574b",
+      "pendingReason": "The prior marker was identified by the user as zygomaticus major. A separate confirmed levator labii superioris target is required."
     },
     {
       "id": "head-neck-muscles-06",
@@ -764,15 +773,18 @@
       "annotation": {
         "kind": "arrow",
         "target": [
-          785,
-          1086
+          908,
+          1036
         ],
         "tail": [
-          551,
-          1168
-        ]
+          1218,
+          915
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "47e333b2b8da09f180bddab9be5caa099d9e25d3f26bc2a8ba30deb9bf702464"
+      "imageSha256": "c17f5932154cb39a855ae0ef7c74754196a6912789dd0063d08ac51c64ef2002",
+      "reference": "User correction screenshot: maps zygomaticus major to the exact former hn-05 target, native coordinates [908, 1036]."
     },
     {
       "id": "head-neck-muscles-07",
@@ -890,9 +902,11 @@
         "tail": [
           560,
           962
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "682b7233758b97308b92f0e6b46fb485c49cdeeb4c85caff19e5edfedc5cfdd4"
+      "imageSha256": "da18cfe1f1aafe8279cf63a53f4ab51b067301fc7b01255678880519c16f3924"
     },
     {
       "id": "head-neck-muscles-08",
@@ -1041,9 +1055,11 @@
         "tail": [
           1260,
           1565
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "97e6011f6d99de19bb7690f5930e5d80c0595ddc0d7b25730c497ff83457cd47"
+      "imageSha256": "b2e29299c6f486490b85fb4e88fa210a1385969a3de4615ad98b60e6a5659068"
     },
     {
       "id": "head-neck-muscles-09",
@@ -1196,9 +1212,11 @@
         "tail": [
           543,
           1584
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "0b62be5ad867f193164b90a496ab277ae6e50977d514536b9c3dc9b8588a0071"
+      "imageSha256": "d6fbc373f2cd07372b178e51c2a8f1c59efc8a2146c493d6e2b16ad6238455eb"
     },
     {
       "id": "head-neck-muscles-10",
@@ -1316,9 +1334,11 @@
         "tail": [
           773,
           1528
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "00f39c2a6f57938fea4e50e8a5d0675dd34705074fc56d755e522e0e70aaa6c6"
+      "imageSha256": "b9a8c2b0efe77c572b4c87068f1f0b8233248ed9b3ba5e5c713d4628d3e7c5b4"
     },
     {
       "id": "head-neck-muscles-11",
@@ -1438,9 +1458,11 @@
         "tail": [
           675,
           1317
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "7cbfadc3102bec14f66d66f312c26835339b9832278c67cfc7eed53c004eae5b"
+      "imageSha256": "794675221b51fdb4abdb831e93e61da20cf8d68f9c43dba3b2cf0edae0d2d02c"
     },
     {
       "id": "head-neck-muscles-12",
@@ -1560,9 +1582,11 @@
         "tail": [
           979,
           2007
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "9656c08fe4b5443290f84d1179da03c22434227b45266d4d706cf00b35d9c993"
+      "imageSha256": "f78ad41df83c64ae1324c59ef112cd5b1d9436035fe60703a005880720f8f556"
     },
     {
       "id": "head-neck-muscles-13",
@@ -1716,9 +1740,11 @@
         "tail": [
           305,
           953
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "24eb176aea3fe71f71ddcb3e4d13554fd591080bb0dac324e3133d76bb2786db"
+      "imageSha256": "569d745e4bed54bb3fd3dcaabb555348cf43ac73fd12ba66eb650343907804c8"
     },
     {
       "id": "head-neck-muscles-14",
@@ -1966,9 +1992,11 @@
         "tail": [
           1558,
           1745
-        ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
       },
-      "imageSha256": "fa8ce685e8469068131f35b03b366b261dbf123a77a89ad6ea5d612dd8dd8ed8"
+      "imageSha256": "e37e90685f0ffa2991fce211c071a27a147e6091927b7f803c89f2780bdd5db8"
     }
   ],
   "sources": {
