@@ -1,0 +1,1581 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Muscles",
+  "modelGroup": "3D Muscles of the Face, Head, and Neck",
+  "status": "Prepared content; awaiting original four model photos and verified pointer placement. Not yet registered in the quiz menu.",
+  "source": "User-provided Exercise 12 pages: Table 12.1 facial expression, Table 12.2 mastication, Table 12.3 head movement, and buccinator table/Figure 12.1. Model photographs are frontal, lateral, posterior, and superior views; preserve full framing.",
+  "sourceClarifications": [
+    "Epicranius is represented by separate frontalis and occipitalis cards, each with its own action.",
+    "The two zygomaticus muscles are separated: major elevates the mouth corner; minor elevates the upper lip. The table combines them.",
+    "Levator labii superioris elevates the upper lip. The table phrase opens the mouth is not used as jaw-opening action.",
+    "Depressor anguli oris depresses the mouth corner; the table phrase draws it laterally is corrected.",
+    "Blinking/squinting and whistling/blowing/sucking are contexts, not duplicate independent functions.",
+    "Trapezius was an example of four-function toggling; it is not added to the requested table scope without a supplied function reference.",
+    "Buccinator is deep to masseter: require a clearly exposed matching structure before adding its pointer, otherwise keep it pending."
+  ],
+  "models": [
+    {
+      "id": "head-neck-muscles-01",
+      "name": "Frontalis",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-01.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-01",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi",
+            "Orbicularis oris"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "frontalis",
+            "frontal belly of epicranius"
+          ],
+          "explanation": "Frontalis: Raises the eyebrows.",
+          "pairedMuscle": {
+            "names": [
+              "frontalis",
+              "frontal belly of epicranius"
+            ],
+            "competingNames": [
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "eyebrows",
+                "label": "Raises the eyebrows",
+                "accepted": [
+                  "raises the eyebrows",
+                  "raises eyebrows",
+                  "elevates eyebrows",
+                  "elevates the eyebrows"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-02",
+      "name": "Occipitalis",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-02.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-02",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Occipitalis",
+            "Frontalis",
+            "Orbicularis oculi",
+            "Orbicularis oris"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "occipitalis",
+            "occipital belly of epicranius"
+          ],
+          "explanation": "Occipitalis: Retracts the scalp.",
+          "pairedMuscle": {
+            "names": [
+              "occipitalis",
+              "occipital belly of epicranius"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "scalp",
+                "label": "Retracts the scalp",
+                "accepted": [
+                  "retracts the scalp",
+                  "retracts scalp",
+                  "pulls scalp posteriorly",
+                  "pulls the scalp posteriorly"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-03",
+      "name": "Orbicularis oculi",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-03.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-03",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Orbicularis oculi",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oris"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "orbicularis oculi"
+          ],
+          "explanation": "Orbicularis oculi: Closes the eyelids.",
+          "pairedMuscle": {
+            "names": [
+              "orbicularis oculi"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "eyelids",
+                "label": "Closes the eyelids",
+                "accepted": [
+                  "closes the eyelids",
+                  "closes eyelids",
+                  "closes eyes",
+                  "closes the eyes",
+                  "eye closure"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-04",
+      "name": "Orbicularis oris",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-04.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-04",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Orbicularis oris",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "orbicularis oris"
+          ],
+          "explanation": "Orbicularis oris: Closes the mouth; Protrudes the lips.",
+          "pairedMuscle": {
+            "names": [
+              "orbicularis oris"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "close-mouth",
+                "label": "Closes the mouth",
+                "accepted": [
+                  "closes the mouth",
+                  "closes mouth",
+                  "closes lips",
+                  "closes the lips"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              },
+              {
+                "id": "protrude-lips",
+                "label": "Protrudes the lips",
+                "accepted": [
+                  "protrudes the lips",
+                  "protrudes lips",
+                  "purses lips",
+                  "purses the lips",
+                  "puckers lips",
+                  "puckers the lips"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-05",
+      "name": "Levator labii superioris",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-05.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-05",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Levator labii superioris",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "levator labii superioris"
+          ],
+          "explanation": "Levator labii superioris: Elevates the upper lip.",
+          "pairedMuscle": {
+            "names": [
+              "levator labii superioris"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "upper-lip",
+                "label": "Elevates the upper lip",
+                "accepted": [
+                  "elevates the upper lip",
+                  "elevates upper lip",
+                  "raises upper lip",
+                  "raises the upper lip"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-06",
+      "name": "Zygomaticus major",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-06.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-06",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Zygomaticus major",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "zygomaticus major"
+          ],
+          "explanation": "Zygomaticus major: Elevates the corner of the mouth.",
+          "pairedMuscle": {
+            "names": [
+              "zygomaticus major"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "smile",
+                "label": "Elevates the corner of the mouth",
+                "accepted": [
+                  "elevates the corner of the mouth",
+                  "elevates corner of mouth",
+                  "raises corner of mouth",
+                  "raises the corner of the mouth",
+                  "smiling",
+                  "smiles"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-07",
+      "name": "Zygomaticus minor",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-07.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-07",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Zygomaticus minor",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "zygomaticus minor"
+          ],
+          "explanation": "Zygomaticus minor: Elevates the upper lip.",
+          "pairedMuscle": {
+            "names": [
+              "zygomaticus minor"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "upper-lip",
+                "label": "Elevates the upper lip",
+                "accepted": [
+                  "elevates the upper lip",
+                  "elevates upper lip",
+                  "raises upper lip",
+                  "raises the upper lip"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-08",
+      "name": "Mentalis",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-08.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-08",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Mentalis",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mentalis"
+          ],
+          "explanation": "Mentalis: Protrudes the lower lip; Wrinkles the chin.",
+          "pairedMuscle": {
+            "names": [
+              "mentalis"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "lower-lip",
+                "label": "Protrudes the lower lip",
+                "accepted": [
+                  "protrudes the lower lip",
+                  "protrudes lower lip",
+                  "protrusion of lower lip"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              },
+              {
+                "id": "chin",
+                "label": "Wrinkles the chin",
+                "accepted": [
+                  "wrinkles the chin",
+                  "wrinkles chin",
+                  "wrinkling of chin"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-09",
+      "name": "Platysma",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-09.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-09",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Platysma",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "platysma"
+          ],
+          "explanation": "Platysma: Depresses the mandible; Depresses the lower lip.",
+          "pairedMuscle": {
+            "names": [
+              "platysma"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "jaw",
+                "label": "Depresses the mandible",
+                "accepted": [
+                  "depresses the mandible",
+                  "depresses mandible",
+                  "lowers jaw",
+                  "lowers the jaw",
+                  "depresses jaw",
+                  "depresses the jaw"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              },
+              {
+                "id": "lower-lip",
+                "label": "Depresses the lower lip",
+                "accepted": [
+                  "depresses the lower lip",
+                  "depresses lower lip",
+                  "lowers lower lip",
+                  "lowers the lower lip"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-10",
+      "name": "Depressor labii inferioris",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-10.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-10",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Depressor labii inferioris",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "depressor labii inferioris"
+          ],
+          "explanation": "Depressor labii inferioris: Depresses the lower lip.",
+          "pairedMuscle": {
+            "names": [
+              "depressor labii inferioris"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "lower-lip",
+                "label": "Depresses the lower lip",
+                "accepted": [
+                  "depresses the lower lip",
+                  "depresses lower lip",
+                  "lowers lower lip",
+                  "lowers the lower lip"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-11",
+      "name": "Depressor anguli oris",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-11.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-11",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Depressor anguli oris",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "depressor anguli oris"
+          ],
+          "explanation": "Depressor anguli oris: Depresses the corner of the mouth.",
+          "pairedMuscle": {
+            "names": [
+              "depressor anguli oris"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "masseter",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "mouth-corner",
+                "label": "Depresses the corner of the mouth",
+                "accepted": [
+                  "depresses the corner of the mouth",
+                  "depresses corner of mouth",
+                  "lowers corner of mouth",
+                  "lowers the corner of the mouth",
+                  "frowning",
+                  "frowns"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-12",
+      "name": "Masseter",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-12.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-12",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Masseter",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "masseter"
+          ],
+          "explanation": "Masseter: Elevates the mandible.",
+          "pairedMuscle": {
+            "names": [
+              "masseter"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "temporalis",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "jaw",
+                "label": "Elevates the mandible",
+                "accepted": [
+                  "elevates the mandible",
+                  "elevates mandible",
+                  "raises jaw",
+                  "raises the jaw",
+                  "closes jaw",
+                  "closes the jaw"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-13",
+      "name": "Temporalis",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-13.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-13",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Temporalis",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "temporalis"
+          ],
+          "explanation": "Temporalis: Elevates the mandible; Retracts the mandible.",
+          "pairedMuscle": {
+            "names": [
+              "temporalis"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "buccinator",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "elevate-jaw",
+                "label": "Elevates the mandible",
+                "accepted": [
+                  "elevates the mandible",
+                  "elevates mandible",
+                  "raises jaw",
+                  "raises the jaw",
+                  "closes jaw",
+                  "closes the jaw"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              },
+              {
+                "id": "retract-jaw",
+                "label": "Retracts the mandible",
+                "accepted": [
+                  "retracts the mandible",
+                  "retracts mandible",
+                  "retracts jaw",
+                  "retracts the jaw",
+                  "pulls jaw backward"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-14",
+      "name": "Buccinator",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-14.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-14",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Buccinator",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "buccinator"
+          ],
+          "explanation": "Buccinator: Compresses the cheek.",
+          "pairedMuscle": {
+            "names": [
+              "buccinator"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "functions": [
+              {
+                "id": "cheek",
+                "label": "Compresses the cheek",
+                "accepted": [
+                  "compresses the cheek",
+                  "compresses cheek",
+                  "compresses cheeks",
+                  "compresses the cheeks"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "head-neck-muscles-15",
+      "name": "Sternocleidomastoid",
+      "verificationStatus": "pending",
+      "expectedImageFile": "head-neck-muscles/hn-15.jpg",
+      "questions": [
+        {
+          "id": "lab-head-neck-muscles-15",
+          "question": "Identify the marked muscle and give its enabled function or functions.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "requiresModelImage": true,
+          "options": [
+            "Sternocleidomastoid",
+            "Frontalis",
+            "Occipitalis",
+            "Orbicularis oculi"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sternocleidomastoid",
+            "scm"
+          ],
+          "explanation": "Sternocleidomastoid: Flexes the neck bilaterally; Rotates the head to the opposite side.",
+          "pairedMuscle": {
+            "names": [
+              "sternocleidomastoid",
+              "scm"
+            ],
+            "competingNames": [
+              "frontalis",
+              "frontal belly of epicranius",
+              "occipitalis",
+              "occipital belly of epicranius",
+              "orbicularis oculi",
+              "orbicularis oris",
+              "levator labii superioris",
+              "zygomaticus major",
+              "zygomaticus minor",
+              "mentalis",
+              "platysma",
+              "depressor labii inferioris",
+              "depressor anguli oris",
+              "masseter",
+              "temporalis",
+              "buccinator"
+            ],
+            "functions": [
+              {
+                "id": "bilateral",
+                "label": "Flexes the neck bilaterally",
+                "accepted": [
+                  "flexes the neck bilaterally",
+                  "flexes neck",
+                  "flexes the neck",
+                  "neck flexion",
+                  "bilateral neck flexion",
+                  "flexes neck bilaterally"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              },
+              {
+                "id": "unilateral",
+                "label": "Rotates the head to the opposite side",
+                "accepted": [
+                  "rotates the head to the opposite side",
+                  "rotates head to opposite side",
+                  "contralateral head rotation",
+                  "rotates head contralaterally",
+                  "rotates the head contralaterally"
+                ],
+                "competing": [
+                  "protracts mandible",
+                  "protracts the mandible",
+                  "protracts jaw",
+                  "protracts the jaw",
+                  "protracts scalp",
+                  "protracts the scalp",
+                  "rotates head to same side",
+                  "rotates the head to the same side",
+                  "ipsilateral head rotation",
+                  "extends neck",
+                  "extends the neck",
+                  "lowers eyebrows",
+                  "lowers the eyebrows",
+                  "opens eyelids",
+                  "opens the eyelids",
+                  "opens mouth",
+                  "opens the mouth",
+                  "depresses upper lip",
+                  "depresses the upper lip",
+                  "elevates lower lip",
+                  "elevates the lower lip"
+                ]
+              }
+            ],
+            "distractors": [
+              "Extends the knee",
+              "Plantar flexes the ankle",
+              "Flexes the elbow"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

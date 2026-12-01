@@ -1,3 +1,4 @@
+import { configureMuscleFunctions } from './muscleFunctions.js';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { ActionRowBuilder, ButtonBuilder, ButtonStyle, EmbedBuilder, StringSelectMenuBuilder } from 'discord.js';
@@ -113,6 +114,7 @@ export function labQuestions(selection, mode) {
         .filter(question => question.requiresModelImage)
         .map(question => {
             const base = { ...question, labModelId: model.id, modelName: model.name };
+            if (question.pairedMuscle) return configureMuscleFunctions({ ...base, type: mode === 'typed' ? 'fill_blank' : 'multiple_choice', answers: question.typedAnswers || question.pairedMuscle.names });
             if (mode === 'multiple_choice') return base;
             const { options, correct, ...typed } = base;
             return { ...typed, type: 'fill_blank', question: question.typedQuestion || question.question, answers: [...new Set(question.typedAnswers)], competingAnswers: [...models.filter(other => other.id !== model.id && other.name !== model.name).flatMap(other => other.questions.flatMap(q => q.typedAnswers)), ...(question.targetType === 'action' ? question.incorrectAnswers || [] : [])].filter(answer => question.targetType !== 'action' || !question.typedAnswers.includes(answer)) };
