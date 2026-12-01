@@ -21,6 +21,8 @@ function prepareQuestion(session) {
     // Don't reveal an ordering answer through an accidentally sorted initial display.
     if (q.type === 'ordering' && session.displayOrder.every((value, i) => value === q.correct[i])) session.displayOrder.reverse();
     session.order = [];
+    resetMuscleChoices(session);
+    session.pairedAnswerMessageId = null;
     session.answered = false;
     session.reward = null;
     session.lastCorrect = null;
@@ -80,4 +82,12 @@ export function skipStudyQuestion(session) {
     session.skipped = (session.skipped || 0) + 1;
     session.revision++;
     session.expiresAt = Date.now() + TTL;
+}
+
+export function resetMuscleChoices(session) {
+    const q = session.questions[session.index];
+    session.muscleNameChoice = null;
+    session.muscleFunctionChoice = null;
+    session.functionDisplayOrder = q.pairedMuscle ? shuffle(q.functionOptions.map((_, i) => i)) : [];
+    session.muscleFeedback = null;
 }

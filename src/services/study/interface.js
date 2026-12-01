@@ -1,3 +1,4 @@
+import { activeMuscleFunctions, configureMuscleFunctions, gradeMuscleAnswer, muscleFunctionButton, muscleFunctionPanel, getMuscleFunctionPreferences, setMuscleFunctionPreference } from './muscleFunctions.js';
 import { addLessonStreakArtwork, prepareLessonStreakArtwork, scheduleStreakArtworkRemoval } from './lessonStreakArtwork.js';
 import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
 import { creditTestQuestion } from '../studyTime/tracking.js';
@@ -20,7 +21,7 @@ import { settleStudyReward, COIN_EMOJI, BALANCE_EMOJI } from './rewards.js';
 import { answerText, loadQuestionBanks, selectQuestions } from './questions.js';
 import {
     createStudySession, getStudySession, checkStudyAction, chooseOrderItem,
-    undoOrderItem, submitStudyAnswer, nextStudyQuestion, skipStudyQuestion,
+    undoOrderItem, submitStudyAnswer, nextStudyQuestion, skipStudyQuestion, resetMuscleChoices,
 } from './sessions.js';
 
 // Standalone authored-bank previews can run without a bot database; deployed clients
@@ -99,7 +100,20 @@ export function questionMessage(session) {
     const prompt = displayedQuestionPrompt(q);
     let description = q.labModelId && !q.requiresModelImage ? `**Model: ${q.modelName}**\n\n${prompt}` : prompt;
     const components = [];
-    if (q.type === 'fill_blank') {
+    if (q.pairedMuscle) {
+        const count = activeMuscleFunctions(q).length;
+        description = 'Answer both boxes. Both must be correct to earn the question reward.';
+        if (q.type === 'fill_blank') {
+            description += `\nGive ${count} enabled function${count === 1 ? '' : 's'}, one per line.`;
+            components.push(row(button(actionId(session, 'blank'), 'Enter muscle + functions')));
+        } else {
+            description += '\n\n**1. What is this muscle?**\n' + session.displayOrder.map((value, i) => `**${String.fromCharCode(65 + i)}.** ${q.options[value]}`).join('\n');
+            description += `\n\n**2. What ${count === 1 ? 'is its function' : 'are its functions'}?**\n` + session.functionDisplayOrder.map((value, i) => `**${String.fromCharCode(65 + i)}.** ${q.functionOptions[value]}`).join('\n');
+            components.push(row(...session.displayOrder.map((value, i) => button(`${actionId(session, 'musclenamechoice')}:${value}`, `Muscle ${String.fromCharCode(65 + i)}`, session.muscleNameChoice === value ? ButtonStyle.Success : ButtonStyle.Secondary))));
+            components.push(row(...session.functionDisplayOrder.map((value, i) => button(`${actionId(session, 'muscleactionchoice')}:${value}`, `Function ${String.fromCharCode(65 + i)}`, session.muscleFunctionChoice === value ? ButtonStyle.Success : ButtonStyle.Secondary))));
+            components.push(row(button(actionId(session, 'musclesubmit'), 'Submit both answers').setDisabled(session.muscleNameChoice === null || session.muscleFunctionChoice === null)));
+        }
+    } else if (q.type === 'fill_blank') {
         description += q.labModelId ? '\n\nSelect **Enter answer** to type your answer.' : '\n\nSelect **Enter answer** to type the missing term.';
         components.push(row(button(actionId(session, 'blank'), 'Enter answer')));
     } else {
@@ -125,10 +139,11 @@ export function questionMessage(session) {
         button(actionId(session, 'skip'), 'Skip', ButtonStyle.Secondary),
         button(actionId(session, 'report'), 'Report', ButtonStyle.Secondary),
         questionToggleButton(session),
+        ...(q.pairedMuscle ? [muscleFunctionButton(session)] : []),
     ));
     const label = session.topicLabel || TOPIC_BY_ID.get(session.topicId)?.label || 'Random A&P';
     return addLectureImage({ content: '', embeds: [new EmbedBuilder().setTitle(`Question ${session.index + 1} of ${session.questions.length}`)
-        .setDescription(description).setFooter({ text: `${label} • ${TYPE_LABELS[q.type]} • ${q.difficulty}` })], components }, q);
+        .setDescription(description).addFields(...(q.pairedMuscle && q.type === 'fill_blank' ? [{ name: '1. What is this muscle?', value: 'Enter the muscle name in the first answer box.' }, { name: '2. What is its function or functions?', value: `Give ${activeMuscleFunctions(q).length} enabled function(s) in the second answer box.` }] : [])).setFooter({ text: `${label} • ${TYPE_LABELS[q.type]} • ${q.difficulty}` })], components }, q);
 }
 
 export function resultMessage(session, correct) {
@@ -151,6 +166,7 @@ export function resultMessage(session, correct) {
             { name: 'Explanation', value: q.explanation.slice(0, 1024) },
             { name: 'Quiz Progress', value: `Question **${session.index + 1} / ${session.questions.length}**\nCorrect: **${session.score}**\nIncorrect: **${session.index + 1 - session.score - (session.skipped || 0)}**\nSkipped: **${session.skipped || 0}**\n${COIN_EMOJI} Merit Coins Earned So Far: **${totalEarned} Merit Coins**` },
         );
+    if (session.muscleFeedback) embed.addFields({ name: 'Muscle name', value: session.muscleFeedback.muscle ? '✅ Correct' : '❌ Incorrect' }, { name: 'Functions', value: session.muscleFeedback.functions ? '✅ Correct' : '❌ Incorrect or missing an enabled function' });
     const unpaid = correct && reward?.status !== 'saved' && Boolean(session.guildId);
     const attempted = session.questions.length - (session.skipped || 0);
     if (finished && !unpaid) embed.addFields({ name: '🏆 Test Complete', value: `Score: **${session.score}/${attempted} (${attempted ? Math.round(session.score / attempted * 100) : 0}%)**\n${COIN_EMOJI} Total Merit Coins Earned: **${totalEarned} Merit Coins**\nUse /test to study again.` });
@@ -168,6 +184,7 @@ export function resultMessage(session, correct) {
     if (offers.length) components.push(row(...offers.map(c => button(actionId(session, `challenge${c.days}`), `Accept ${c.days} days · +${c.bonus} Merit`, ButtonStyle.Secondary).setEmoji({ id: '1553709164012900404', name: 'MeritCoins', animated: true }))));
     if (session.lessonStreakError) components.push(row(button(actionId(session, 'streak'), 'Retry streak', ButtonStyle.Secondary)));
     components[0].addComponents(button(actionId(session, 'report'), 'Report', ButtonStyle.Secondary), questionToggleButton(session), preferencesButton(session.userId));
+    if (q.pairedMuscle) components.push(row(muscleFunctionButton(session)));
     return addLessonStreakArtwork(addLectureImage({ content: '', embeds: [embed], components }, q), session);
 }
 
@@ -197,6 +214,7 @@ async function showResult(interaction, session, correct, client) {
         if (session.reward?.status === 'saved') await announceCrateDrop(interaction, session.userId, session.reward);
         return;
     }
+    if (session.pairedAnswerMessageId) await interaction.webhook.editMessage(session.pairedAnswerMessageId, { components: [] });
     // Keep the question and image visible without publishing the student's answer or score.
     await interaction.webhook.editMessage(session.publicQuestionId, { components: [] });
     const message = await interaction.followUp({ ...result, flags: MessageFlags.Ephemeral });
@@ -327,7 +345,8 @@ export async function handleStudyInteraction(interaction, client, args) {
             const mode = interaction.values?.[0];
             await interaction.deferUpdate();
             const disabled = await preferencesFor(client, interaction.guildId, ownerId);
-            const questions = enabledQuestions(labQuestions(token, mode), disabled);
+            let questions = enabledQuestions(labQuestions(token, mode), disabled);
+            questions = await Promise.all(questions.map(async q => q.pairedMuscle ? configureMuscleFunctions(q, await getMuscleFunctionPreferences(client, interaction.guildId, ownerId, q)) : q));
             if (!questions.length) {
                 await editStudyReply(interaction, countMessage(ownerId, 'Anatomy and Physiology Lab', 0, `study:configurelab:${ownerId}:${token}`));
                 return;
@@ -407,9 +426,60 @@ export async function handleStudyInteraction(interaction, client, args) {
             await editStudyReply(interaction, lecturePreview(q));
             return;
         }
+        if (['musclefunctions', 'musclefunctiontoggle', 'musclefunctionreturn'].includes(action)) {
+            if (!q.pairedMuscle) throw new Error('This card has no function choices.');
+            if (action === 'musclefunctions') {
+                await interaction.deferReply({ flags: MessageFlags.Ephemeral });
+                const off = await getMuscleFunctionPreferences(client, session.guildId, ownerId, q);
+                await editStudyReply(interaction, muscleFunctionPanel(session, q, off));
+            } else {
+                await interaction.deferUpdate();
+                if (action === 'musclefunctiontoggle') {
+                    const [state, functionId] = String(choice).split('|');
+                    if (!['on', 'off'].includes(state)) throw new Error('Invalid function preference');
+                    const off = await setMuscleFunctionPreference(client, session, q, functionId, state === 'on');
+                    // Settings use explicit ON/OFF targets; keep existing quiz controls valid until Back refreshes the card.
+                    await editStudyReply(interaction, muscleFunctionPanel(session, q, off));
+                } else {
+                    if (!session.answered) {
+                        session.questions[session.index] = configureMuscleFunctions(q, await getMuscleFunctionPreferences(client, session.guildId, ownerId, q));
+                        resetMuscleChoices(session); session.revision++;
+                        if (session.pairedAnswerMessageId || session.publicQuestionId) await interaction.webhook.editMessage(session.pairedAnswerMessageId || session.publicQuestionId, questionMessage(session));
+                    }
+                    await editStudyReply(interaction, { content: 'Function choices saved. Continue with your question above. Your completed answer has not changed.', embeds: [], components: [] });
+                }
+            }
+            return;
+        }
+        if (['musclenamechoice', 'muscleactionchoice'].includes(action)) {
+            if (session.answered || !q.pairedMuscle || q.type !== 'multiple_choice') throw new Error('Invalid muscle answer selection');
+            const selected = Number(choice);
+            if (!(action === 'musclenamechoice' ? session.displayOrder : session.functionDisplayOrder).includes(selected)) throw new Error('Invalid muscle answer selection');
+            if (action === 'musclenamechoice') session.muscleNameChoice = selected;
+            else session.muscleFunctionChoice = selected;
+            session.revision++;
+            if (session.publicQuestionId && !session.pairedAnswerMessageId) {
+                await interaction.deferReply({ flags: MessageFlags.Ephemeral });
+                const privateMessage = await editStudyReply(interaction, questionMessage(session));
+                session.pairedAnswerMessageId = privateMessage?.id;
+                await interaction.webhook.editMessage(session.publicQuestionId, { components: [] });
+            } else {
+                await interaction.deferUpdate();
+                await editStudyReply(interaction, questionMessage(session));
+            }
+            return;
+        }
         if (action !== 'next' && action !== 'reward' && action !== 'streak' && !action.startsWith('challenge') && session.answered) throw new Error('This question has already been answered.');
         if (action === 'blank') {
             if (q.type !== 'fill_blank') throw new Error('This question does not accept a typed answer');
+            if (q.pairedMuscle) {
+                const count = activeMuscleFunctions(q).length;
+                const modal = new ModalBuilder().setCustomId(actionId(session, 'typed')).setTitle('Muscle and functions')
+                    .addComponents(row(new TextInputBuilder().setCustomId('muscle').setLabel('1. What is this muscle?').setStyle(TextInputStyle.Short).setRequired(true).setMaxLength(100)),
+                        row(new TextInputBuilder().setCustomId('functions').setLabel(`2. Function(s) — ${count} required`).setPlaceholder('One enabled function per line').setStyle(TextInputStyle.Paragraph).setRequired(true).setMaxLength(600)));
+                await interaction.showModal(modal);
+                return;
+            }
             const modal = new ModalBuilder().setCustomId(actionId(session, 'typed')).setTitle('Fill in the blank')
                 .addComponents(row(new TextInputBuilder().setCustomId('answer').setLabel('Your answer')
                     .setStyle(TextInputStyle.Short).setRequired(true).setMaxLength(300)));
@@ -465,10 +535,15 @@ export async function handleStudyInteraction(interaction, client, args) {
             payload = questionMessage(session);
         } else {
             let answer;
-            if (action === 'choice' && q.type === 'multiple_choice' && session.displayOrder.includes(Number(choice))) answer = [Number(choice)];
+            if (action === 'musclesubmit' && q.pairedMuscle && q.type === 'multiple_choice') {
+                if (session.muscleNameChoice === null || session.muscleFunctionChoice === null) throw new Error('Choose both muscle and functions before submitting.');
+                answer = { muscle: q.options[session.muscleNameChoice], functionIds: session.muscleFunctionChoice === 0 ? activeMuscleFunctions(q).map(f => f.id) : ['incorrect-choice'] };
+            } else if (action === 'typed' && q.pairedMuscle) answer = { muscle: interaction.fields.getTextInputValue('muscle'), functions: interaction.fields.getTextInputValue('functions') };
+            else if (action === 'choice' && q.type === 'multiple_choice' && session.displayOrder.includes(Number(choice))) answer = [Number(choice)];
             else if (action === 'typed' && q.type === 'fill_blank') answer = interaction.fields.getTextInputValue('answer');
             else if (action === 'ordered' && q.type === 'ordering' && session.order.length === q.options.length) answer = [...session.order];
             else throw new Error('Invalid answer action');
+            if (q.pairedMuscle) session.muscleFeedback = gradeMuscleAnswer(q, answer);
             const correct = submitStudyAnswer(session, answer);
             const pending = Promise.all([settleStudyReward(session, client), creditTestQuestion(session, client)]);
             await interaction.deferUpdate();

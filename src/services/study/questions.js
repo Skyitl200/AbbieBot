@@ -1,3 +1,4 @@
+import { gradeMuscleAnswer, muscleAnswerText } from './muscleFunctions.js';
 import { buildLectureChoiceContext, prepareLectureChoice } from './lectureChoices.js';
 import { matchesLabAnswer, matchesLabParts } from './answerMatching.js';
 import { readFile } from 'node:fs/promises';
@@ -77,6 +78,7 @@ export async function loadQuestionBanks(directory = defaultDirectory, { complete
 }
 
 export function gradeQuestion(question, answer) {
+    if (question.pairedMuscle) { const result = gradeMuscleAnswer(question, answer); return result.muscle && result.functions; }
     if (question.type === 'fill_blank' && question.labModelId && question.answerParts) return matchesLabParts(answer, question.answerParts);
     if (question.type === 'fill_blank' && question.labModelId) return matchesLabAnswer(answer, question.answers, question.competingAnswers);
     if (question.type === 'fill_blank') return question.answers.some(a => normalizeAnswer(a) === normalizeAnswer(answer));
@@ -88,6 +90,7 @@ export function gradeQuestion(question, answer) {
 }
 
 export function answerText(question) {
+    if (question.pairedMuscle) return muscleAnswerText(question);
     return question.type === 'fill_blank' ? question.answers[0] : question.correct.map(i => question.options[i]).join(question.type === 'ordering' ? ' → ' : '; ');
 }
 
