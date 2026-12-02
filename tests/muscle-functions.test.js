@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { configureMuscleFunctions, activeMuscleFunctions, gradeMuscleAnswer, muscleFunctionPanel, setMuscleFunctionPreference } from '../src/services/study/muscleFunctions.js';
+import { configureMuscleFunctions, activeMuscleFunctions, gradeMuscleAnswer, muscleFunctionPanel, setMuscleFunctionPreference, getMuscleFunctionPreferences, getMuscleFunctionMode, setMuscleFunctionMode } from '../src/services/study/muscleFunctions.js';
 import { gradeQuestion, answerText } from '../src/services/study/questions.js';
 import { createStudySession } from '../src/services/study/sessions.js';
 import { questionMessage, handleStudyInteraction, resultMessage } from '../src/services/study/interface.js';
@@ -30,7 +30,7 @@ test('turning three off permits one function and does not mutate the all-on ques
     assert.equal(gradeQuestion(focused, { muscle: 'trapezius', functions: 'scapular depression' }), false);
     assert.equal(gradeQuestion(focused, { muscle: 'trapezius', functions: all }), false);
     assert.equal(activeMuscleFunctions(q).length, 4);
-    assert.throws(() => configureMuscleFunctions(q, functions.map(f => f.id)), /at least one/);
+    assert.equal(activeMuscleFunctions(configureMuscleFunctions(q, functions.map(f => f.id))).length, 0);
     assert.equal(answerText(focused), 'Trapezius — Elevates the scapula');
 });
 test('two-question multiple choice requires a name and the entire enabled function set', () => {
@@ -65,13 +65,14 @@ test('typed submission shows separate name/function feedback and cannot score on
     assert.match(fields.find(f => f.name === 'Muscle name').value, /Correct/);
     assert.match(fields.find(f => f.name === 'Functions').value, /missing/);
 });
-test('function preference transaction prevents turning off the final active action', async () => {
+test('function preference transaction permits turning off the final active action', async () => {
     const events = [];
     const connection = { async query(sql) { events.push(sql); return sql.startsWith('SELECT value') ? { rows: [{ value: { off: ['retract', 'depress', 'rotate'] } }] } : { rows: [] }; }, release() {} };
     const client = { db: { pool: { query() {}, async connect() { return connection; } } } };
-    await assert.rejects(setMuscleFunctionPreference(client, { guildId: 'g', userId: 'u' }, q, 'elevate', false), /at least one/);
-    assert.ok(events.includes('ROLLBACK'));
-    assert.equal(events.some(sql => sql.startsWith('INSERT')), false);
+    const off = await setMuscleFunctionPreference(client, { guildId: 'g', userId: 'u' }, q, 'elevate', false);
+    assert.deepEqual(new Set(off), new Set(functions.map(f => f.id)));
+    assert.ok(events.includes('COMMIT'));
+    assert.equal(events.some(sql => sql.startsWith('INSERT')), true);
 });
 
 test('multiple-choice selections stay private and score only after both answers are submitted', async () => {
@@ -144,4 +145,61 @@ for m in d['models']:
  assert image.size==original.size==tuple(m['sourceImageSize'])
  x,y=m['annotation']['target']; assert 0<=x<image.width and 0<=y<image.height
 `], { cwd: new URL('..', import.meta.url) });
+});
+
+test('identification-only grades the name without demanding any function answer', async () => {
+    const only = configureMuscleFunctions(q, functions.map(f => f.id));
+    assert.equal(gradeQuestion(only, { muscle: 'trapezius' }), true);
+    assert.equal(gradeQuestion(only, { muscle: 'masseter' }), false);
+    assert.equal(answerText(only), 'Trapezius');
+    const s = createStudySession('g', 'u', [only], 'lab_muscular'); let modal;
+    await handleStudyInteraction({ guildId: 'g', user: { id: 'u' }, async showModal(m) { modal = m.toJSON(); } }, {}, ['blank', 'u', s.id, '0', '0']);
+    assert.equal(modal.components.length, 1);
+    assert.equal(modal.components[0].components[0].custom_id, 'muscle');
+    assert.equal(questionMessage(s).embeds[0].toJSON().fields.length, 1);
+});
+test('names-only multiple choice can submit just the name and hides function choices', async () => {
+    const only = configureMuscleFunctions({ ...q, type: 'multiple_choice' }, functions.map(f => f.id));
+    const s = createStudySession(null, 'u', [only], 'lab_muscular');
+    s.muscleNameChoice = 0;
+    const payload = questionMessage(s);
+    assert.equal(payload.components.length, 3);
+    assert.equal(payload.components[1].toJSON().components[0].disabled, false);
+    assert.equal(payload.embeds[0].toJSON().description.includes('**2.'), false);
+    await handleStudyInteraction({ guildId: null, user: { id: 'u' }, async deferUpdate() {}, async editReply() {}, async reply() {} }, {}, ['musclesubmit', 'u', s.id, '0', '0']);
+    assert.equal(s.score, 1);
+    assert.match(resultMessage(s, true).embeds[0].toJSON().fields.find(f => f.name === 'Functions').value, /Not required/);
+});
+test('saved names-only mode is isolated per student/server and restores personal function choices', async () => {
+    const rows = new Map([['muscle-functions:g:alice:paired-trap', { off: ['retract', 'depress', 'rotate'] }]]);
+    const client = { db: { pool: { async query(sql, args) {
+        if (sql.startsWith('SELECT')) return { rows: rows.has(args[0]) ? [{ value: rows.get(args[0]) }] : [] };
+        rows.set(args[0], JSON.parse(args[1])); return { rows: [] };
+    } } } };
+    await setMuscleFunctionMode(client, 'g', 'alice', false);
+    assert.equal(await getMuscleFunctionMode(client, 'g', 'alice'), false);
+    assert.equal(await getMuscleFunctionMode(client, 'g', 'bob'), true);
+    assert.equal(await getMuscleFunctionMode(client, 'other-guild', 'alice'), true);
+    assert.equal((await getMuscleFunctionPreferences(client, 'g', 'alice', q)).length, 4);
+    assert.deepEqual(await getMuscleFunctionPreferences(client, 'g', 'bob', q), []);
+    await setMuscleFunctionMode(client, 'g', 'alice', true);
+    assert.deepEqual(await getMuscleFunctionPreferences(client, 'g', 'alice', q), ['retract', 'depress', 'rotate']);
+    const panel = muscleFunctionPanel({ id: 's', userId: 'alice', index: 0, revision: 0 }, q, functions.map(f => f.id), false);
+    assert.ok(panel.components[0].toJSON().components.every(b => b.disabled));
+    assert.match(panel.components[1].toJSON().components[0].label, /Include functions/);
+});
+
+test('a saved names-only mode applies when the next muscle question is published', async () => {
+    const s = createStudySession('g', 'alice', [{ ...q, type: 'multiple_choice' }, { ...q, type: 'multiple_choice' }], 'lab_muscular');
+    s.answered = true;
+    const client = { db: { pool: { async query(sql, args) {
+        return { rows: args[0] === 'muscle-functions-mode:g:alice' ? [{ value: { includeFunctions: false } }] : [] };
+    } } } };
+    let posted;
+    await handleStudyInteraction({ guildId: 'g', user: { id: 'alice' }, async deferUpdate() {}, async editReply() {},
+        async followUp(payload) { posted = payload; return { id: 'public-next' }; }, async reply() {} }, client, ['next', 'alice', s.id, '0', '0']);
+    assert.equal(s.index, 1);
+    assert.equal(activeMuscleFunctions(s.questions[1]).length, 0);
+    assert.equal(s.functionDisplayOrder.length, 0);
+    assert.match(posted.embeds[0].toJSON().description, /Identification-only/);
 });
