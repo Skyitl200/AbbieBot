@@ -1,0 +1,546 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Special Senses",
+  "modelGroup": "3D Tongue and Taste Buds Model",
+  "source": "User-provided merged photograph, separated at its existing x=390 divider into two native-resolution views. Only the relevant view is attached per question. Model cell and papilla locations checked against the 3B Scientific D17 manufacturer key, pages 10 and 14 (PDF page indexes 9 and 13). Type I cell used for supporting cell; Type II for gustatory cells; Type IV for basal cell. Sensory-neuron question identifies neuron type from its processes, not a nonexistent soma.",
+  "sourceImageFile": "tongue-taste-buds-original.jpg",
+  "sourceImageSha256": "31683d26c1ba33be1e98e3e7fa864ad527dfb0b61dec2c60bae09a8a5d7f3289",
+  "referenceUrl": "https://www.3bscientific.com/product-manual/D17.pdf",
+  "models": [
+    {
+      "id": "tongue-taste-buds-01",
+      "name": "Circumvallate papilla",
+      "expectedImageFile": "tongue-taste-buds/ttb-01.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "papillae",
+      "view": {
+        "crop": [
+          390,
+          0,
+          1024,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          415,
+          270
+        ],
+        "tail": [
+          513,
+          212
+        ]
+      },
+      "imageSha256": "98224f4c4a48d5a2feeb9648b4230c7d500f3a25e61ebbd72acb7d0303b1eb28",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-01",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Circumvallate papilla",
+            "Filiform papilla",
+            "Sensory neuron",
+            "Sensory nerves"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "circumvallate papilla",
+            "circumvallate papillae",
+            "vallate papilla",
+            "vallate papillae"
+          ],
+          "explanation": "The circumvallate papilla is the large papilla surrounded by a trench; taste buds occur in its lateral epithelial walls.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-02",
+      "name": "Taste bud",
+      "expectedImageFile": "tongue-taste-buds/ttb-02.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "taste-bud",
+      "view": {
+        "crop": [
+          0,
+          0,
+          390,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "ellipse",
+        "bounds": [
+          28,
+          85,
+          346,
+          445
+        ]
+      },
+      "imageSha256": "41d8a7d14c7bf17ad162dc869269144e43f9fc0eb8a52a73c05def4a3748723d",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-02",
+          "question": "What entire sensory structure is outlined in cyan?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Supporting cell",
+            "Taste bud",
+            "Fungiform papilla",
+            "Basal cell (stem cell)"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "taste bud",
+            "taste buds",
+            "gustatory bud"
+          ],
+          "explanation": "A taste bud is the entire cluster of gustatory receptor cells, supporting cells and basal cells, with associated sensory nerve fibers.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-03",
+      "name": "Filiform papilla",
+      "expectedImageFile": "tongue-taste-buds/ttb-03.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "papillae",
+      "view": {
+        "crop": [
+          390,
+          0,
+          1024,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          184,
+          264
+        ],
+        "tail": [
+          245,
+          202
+        ]
+      },
+      "imageSha256": "1f5f59559780a993b864d2d90738add59e7028e4036e7f34cc85a42ab048d9f4",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-03",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sensory neuron",
+            "Gustatory cells",
+            "Filiform papilla",
+            "Gustatory hairs"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "filiform papilla",
+            "filiform papillae"
+          ],
+          "explanation": "Filiform papillae are the numerous pointed projections. They have a mechanical role and do not contain taste buds.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-04",
+      "name": "Supporting cell",
+      "expectedImageFile": "tongue-taste-buds/ttb-04.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "taste-bud",
+      "view": {
+        "crop": [
+          0,
+          0,
+          390,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          164,
+          265
+        ],
+        "tail": [
+          92,
+          227
+        ]
+      },
+      "imageSha256": "3360aa75bbb33077a2fa47d8260b237ba919132f61f4f06b81e8c5fe7f06073c",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-04",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fungiform papilla",
+            "Sensory nerves",
+            "Circumvallate papilla",
+            "Supporting cell"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "supporting cell",
+            "support cell",
+            "sustentacular cell",
+            "type i cell",
+            "type 1 cell"
+          ],
+          "explanation": "The indicated narrow Type I cell supports the other cells within the taste bud.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-05",
+      "name": "Sensory neuron",
+      "expectedImageFile": "tongue-taste-buds/ttb-05.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "taste-bud",
+      "view": {
+        "crop": [
+          0,
+          0,
+          390,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          212,
+          372
+        ],
+        "tail": [
+          130,
+          360
+        ]
+      },
+      "imageSha256": "583fc27cbcda0712f39cc9aca7501a198e6614aa0c60ddaabf3c50bd14de9acb",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-05",
+          "question": "The marked fibers belong to what type of neuron?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sensory neuron",
+            "Gustatory cells",
+            "Basal cell (stem cell)",
+            "Taste bud"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sensory neuron",
+            "sensory nerve cell",
+            "afferent neuron",
+            "gustatory sensory neuron"
+          ],
+          "explanation": "The yellow fibers are processes of sensory neurons that receive information from taste receptor cells; a neuronal cell body is not shown here.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-06",
+      "name": "Fungiform papilla",
+      "expectedImageFile": "tongue-taste-buds/ttb-06.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "papillae",
+      "view": {
+        "crop": [
+          390,
+          0,
+          1024,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          179,
+          150
+        ],
+        "tail": [
+          240,
+          107
+        ]
+      },
+      "imageSha256": "d5ef7bafb680af965a3ce9b908730e63af9c6bd9b10b326deb2189494ba6e7c7",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-06",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sensory nerves",
+            "Fungiform papilla",
+            "Gustatory hairs",
+            "Filiform papilla"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "fungiform papilla",
+            "fungiform papillae"
+          ],
+          "explanation": "The fungiform papilla is a rounded, mushroom-shaped projection among the pointed filiform papillae.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-07",
+      "name": "Gustatory cells",
+      "expectedImageFile": "tongue-taste-buds/ttb-07.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "taste-bud",
+      "view": {
+        "crop": [
+          0,
+          0,
+          390,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          247,
+          269
+        ],
+        "tail": [
+          328,
+          243
+        ]
+      },
+      "imageSha256": "1dbf6e88303164bf4bc23503fae114813165b3d9a90d60ca26cb04a04a4abf26",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-07",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Basal cell (stem cell)",
+            "Circumvallate papilla",
+            "Gustatory cells",
+            "Supporting cell"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "gustatory cells",
+            "gustatory cell",
+            "taste receptor cells",
+            "taste receptor cell",
+            "taste cells",
+            "taste cell",
+            "type ii cell",
+            "type 2 cell"
+          ],
+          "explanation": "Gustatory receptor cells detect dissolved chemicals through apical microvilli and communicate with sensory nerve fibers. The pointer marks a Type II receptor cell on this model.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-08",
+      "name": "Sensory nerves",
+      "expectedImageFile": "tongue-taste-buds/ttb-08.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "papillae",
+      "view": {
+        "crop": [
+          390,
+          0,
+          1024,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          302,
+          398
+        ],
+        "tail": [
+          227,
+          421
+        ]
+      },
+      "imageSha256": "a20ba7b0753332f03ab2183c8354e38b1e2bc74523de7d7161cd0d28bf5c6646",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-08",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Gustatory hairs",
+            "Taste bud",
+            "Sensory neuron",
+            "Sensory nerves"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "sensory nerves",
+            "sensory nerve",
+            "sensory nerve fibers",
+            "sensory nerve fibres",
+            "nerve fibers",
+            "nerve fibres"
+          ],
+          "explanation": "The yellow branching sensory nerves innervate the papillae and taste buds.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-09",
+      "name": "Basal cell (stem cell)",
+      "expectedImageFile": "tongue-taste-buds/ttb-09.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "taste-bud",
+      "view": {
+        "crop": [
+          0,
+          0,
+          390,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          270,
+          384
+        ],
+        "tail": [
+          333,
+          414
+        ]
+      },
+      "imageSha256": "cd79a02986754eb28c618f979f15bdb73dfe7ec73717f4607108c8ae93746089",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-09",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Basal cell (stem cell)",
+            "Circumvallate papilla",
+            "Filiform papilla",
+            "Fungiform papilla"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "basal cell",
+            "basal cells",
+            "stem cell",
+            "stem cells",
+            "basal cell stem cell",
+            "type iv cell",
+            "type 4 cell"
+          ],
+          "explanation": "The small basal cells near the base belong to the taste-bud renewal lineage; introductory model keys call these basal or stem cells.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "tongue-taste-buds-10",
+      "name": "Gustatory hairs",
+      "expectedImageFile": "tongue-taste-buds/ttb-10.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "sourceView": "taste-bud",
+      "view": {
+        "crop": [
+          0,
+          0,
+          390,
+          544
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          175,
+          106
+        ],
+        "tail": [
+          237,
+          62
+        ]
+      },
+      "imageSha256": "c92260e7df4849ea4e6d06685acd9afbd5402974323db94ba5165a96147c0655",
+      "questions": [
+        {
+          "id": "lab-tongue-taste-buds-10",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Taste bud",
+            "Gustatory hairs",
+            "Supporting cell",
+            "Gustatory cells"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "gustatory hairs",
+            "gustatory hair",
+            "taste hairs",
+            "taste hair",
+            "microvilli",
+            "gustatory microvilli"
+          ],
+          "explanation": "Gustatory hairs are microvilli at the apical ends of taste receptor cells, extending into the taste pore.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
