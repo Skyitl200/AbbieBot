@@ -44,6 +44,7 @@ export const LAB_SETS = [
     { id: 'meninge-protection', title: '3D Meninge Protection of the Brain', category: 'nervous', showStructureList: true, models: loadModels('meninge-protection.json') },
     { id: 'sheep-brain', title: "3D Sheep's Brain Structures", category: 'nervous', showStructureList: true, models: loadModels('sheep-brain.json') },
     { id: 'brain-left-sagittal', title: '3D Model of the Structures of the Brain - Left Sagittal View', category: 'nervous', showStructureList: true, models: loadModels('brain-left-sagittal.json') },
+    { id: 'head-bones-fetal-skull', title: 'Bones of the Head + Fetal Skull', category: 'bones', showStructureList: true, pendingStructures: ['Posterior fontanelle'], models: loadModels('head-bones-fetal-skull.json') },
     { id: 'olfactory-system', title: '3D Olfactory System Model', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('olfactory-system.json') },
     { id: 'tongue-taste-buds', title: '3D Tongue and Taste Buds Model', category: 'special-senses', showStructureList: true, models: loadModels('tongue-taste-buds.json') },
     { id: 'ear-model', title: '3D Model of the Ear', category: 'special-senses', showStructureList: true, models: loadModels('ear-model.json') },
@@ -56,6 +57,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'bones', title: 'Bones' },
     { id: 'reproductive', title: 'Reproductive System', chapter: 26 },
     { id: 'respiratory', title: 'Respiratory Tract', chapter: 22 },
     { id: 'urinary', title: 'Urinary System', chapter: 23 },
