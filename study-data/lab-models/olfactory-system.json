@@ -1,0 +1,292 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Special Senses",
+  "modelGroup": "3D Olfactory System Model",
+  "source": "Original OlfactorySenses.jpg from user upload; marker locations follow the supplied second screenshot. Quiz photos retain full native framing and orientation.",
+  "sourceImageFile": "olfactory-system/original.jpg",
+  "sourceImageSha256": "71995a05b692c64e13b98fdd96c99209c02ec49f64b6645377ea3cb975effd85",
+  "sourceImageSize": [
+    1024,
+    934
+  ],
+  "referenceNotes": [
+    "The classroom guide calls the inferior marked filament region olfactory hairs. True olfactory hairs are microscopic sensory cilia, not ordinary nasal hairs. This schematic model placement follows the user-provided guide."
+  ],
+  "models": [
+    {
+      "id": "olfactory-system-01",
+      "name": "Olfactory tract",
+      "expectedImageFile": "olfactory-system/os-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d30a22bef34580f204d51c75395d9cc5cbffe9c70928f2ca07f0778a4ccb04e1",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          336,
+          111
+        ],
+        "tail": [
+          233,
+          55
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          934
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-olfactory-system-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olfactory tract",
+            "Olfactory bulb",
+            "Olfactory nerves",
+            "Olfactory hairs"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "olfactory tract"
+          ],
+          "explanation": "The olfactory tract carries information from the olfactory bulb toward olfactory brain regions.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "olfactory-system-02",
+      "name": "Olfactory bulb",
+      "expectedImageFile": "olfactory-system/os-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b0c9e5b56def1a5ef9108149af4f3c4dc65ab546b3d433961a9647b652b23921",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          573,
+          126
+        ],
+        "tail": [
+          658,
+          68
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          934
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-olfactory-system-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olfactory bulb",
+            "Olfactory tract",
+            "Olfactory nerves",
+            "Olfactory hairs"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "olfactory bulb"
+          ],
+          "explanation": "The olfactory bulb receives input from olfactory receptor neurons and contains the first major synapses in this pathway.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "olfactory-system-03",
+      "name": "Olfactory nerves",
+      "expectedImageFile": "olfactory-system/os-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9984270888b09c97c8ac3569f410ec45c9f553820e8113f05cc84c29222cc2ce",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          548,
+          246
+        ],
+        "tail": [
+          677,
+          250
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          934
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-olfactory-system-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olfactory nerves",
+            "Olfactory tract",
+            "Olfactory bulb",
+            "Olfactory hairs"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "olfactory nerves",
+            "olfactory nerve",
+            "olfactory nerve fibers",
+            "fila olfactoria",
+            "cranial nerve I",
+            "cranial nerve 1",
+            "CN I",
+            "CN 1"
+          ],
+          "explanation": "Olfactory nerve bundles carry receptor-neuron axons through the cribriform plate to the olfactory bulb.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "olfactory-system-04",
+      "name": "Olfactory hairs",
+      "expectedImageFile": "olfactory-system/os-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "05ed7f2bee64391ee73584788cf41b3438a3c8467e56b6fc71cf481cf77b2237",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          581,
+          358
+        ],
+        "tail": [
+          688,
+          412
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          934
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-olfactory-system-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olfactory hairs",
+            "Olfactory tract",
+            "Olfactory bulb",
+            "Olfactory nerves"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "olfactory hairs",
+            "olfactory cilia",
+            "sensory olfactory cilia"
+          ],
+          "explanation": "Olfactory hairs are sensory cilia of olfactory receptor neurons that interact with odorants. This model target follows the supplied classroom labeling guide.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "olfactory-system-05",
+      "name": "Nostril",
+      "expectedImageFile": "olfactory-system/os-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f433e1cb93db10087acf17754a153b242c4372c4047101c18839f10abb648460",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          811,
+          681
+        ],
+        "tail": [
+          927,
+          613
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          934
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-olfactory-system-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nostril",
+            "Olfactory tract",
+            "Olfactory bulb",
+            "Olfactory nerves"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nostril",
+            "external naris",
+            "anterior naris",
+            "naris",
+            "external nares",
+            "nares",
+            "nostrils"
+          ],
+          "explanation": "The nostril, or external naris, is an external opening through which air enters the nasal cavity.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
