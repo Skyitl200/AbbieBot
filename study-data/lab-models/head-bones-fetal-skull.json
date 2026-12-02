@@ -1,0 +1,2565 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "Bones of the Head + Fetal Skull",
+  "source": "59 original user-provided marked images, preserved byte for byte with full framing.",
+  "referenceNotes": [
+    "Posterior fontanelle is pending: no matching marked image was supplied.",
+    "The supplied frontal (coronal) suture image depicts the coronal suture, not the metopic suture.",
+    "Carotid foramen and optic foramen are presented as carotid canal and optic canal, with original terms accepted."
+  ],
+  "models": [
+    {
+      "id": "head-bones-01",
+      "name": "Olfactory foramina",
+      "expectedImageFile": "head-bones-fetal-skull/FREE1.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "eb87c28d48a2dca223490285c38153af8139e0e3c7560afb7bd212fba98ecc20",
+      "sourceImageSize": [
+        640,
+        806
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          640,
+          806
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-01",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olfactory foramina",
+            "External occipital protuberance",
+            "Temporal bone",
+            "Squamous suture"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "olfactory foramina"
+          ],
+          "explanation": "The highlighted structure is the olfactory foramina.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-02",
+      "name": "External occipital protuberance",
+      "expectedImageFile": "head-bones-fetal-skull/FREE2.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "cd594789b0413531c253a84972ddda82b6505f005b5ae023a675afe7dc0cc7ba",
+      "sourceImageSize": [
+        500,
+        417
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          500,
+          417
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-02",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External occipital protuberance",
+            "Temporal bone",
+            "Squamous suture",
+            "Mastoid process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external occipital protuberance"
+          ],
+          "explanation": "The highlighted structure is the external occipital protuberance.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-03",
+      "name": "Temporal bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE3.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "71ffdf60875a76d7bca864024b28059363d8b9ffd9be52e52dd7cee2809fa5e1",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-03",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Temporal bone",
+            "Squamous suture",
+            "Mastoid process",
+            "External auditory (acoustic) meatus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "temporal bone"
+          ],
+          "explanation": "The highlighted structure is the temporal bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-04",
+      "name": "Squamous suture",
+      "expectedImageFile": "head-bones-fetal-skull/FREE4.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "11e730823cc70f450c3968b18efe49a4af0f0d63204d88d684c786966af62f78",
+      "sourceImageSize": [
+        1024,
+        874
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          874
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-04",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Squamous suture",
+            "Mastoid process",
+            "External auditory (acoustic) meatus",
+            "Styloid process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "squamous suture"
+          ],
+          "explanation": "The highlighted structure is the squamous suture.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-05",
+      "name": "Mastoid process",
+      "expectedImageFile": "head-bones-fetal-skull/FREE5.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "fcae1c2ab28d6adb87a89261f5c1b0cc04b5854472ae9bed23763cf58ae1d96f",
+      "sourceImageSize": [
+        1024,
+        874
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          874
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-05",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mastoid process",
+            "External auditory (acoustic) meatus",
+            "Styloid process",
+            "Mandibular condyle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mastoid process"
+          ],
+          "explanation": "The highlighted structure is the mastoid process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-06",
+      "name": "External auditory (acoustic) meatus",
+      "expectedImageFile": "head-bones-fetal-skull/FREE6.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "2c54e11326daaaa345ab103a6c09b07f779d3cfd525d20a18a6656d2d4880372",
+      "sourceImageSize": [
+        1024,
+        874
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          874
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-06",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External auditory (acoustic) meatus",
+            "Styloid process",
+            "Mandibular condyle",
+            "Zygomatic process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external auditory (acoustic) meatus",
+            "external auditory meatus",
+            "external acoustic meatus"
+          ],
+          "explanation": "The highlighted structure is the external auditory (acoustic) meatus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-07",
+      "name": "Styloid process",
+      "expectedImageFile": "head-bones-fetal-skull/FREE7.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "d2861bfb6022bec25573c3a1f7f45d7ecf8369e4cf0fb43f35adbd0af7ab1f82",
+      "sourceImageSize": [
+        1024,
+        874
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          874
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-07",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Styloid process",
+            "Mandibular condyle",
+            "Zygomatic process",
+            "Alveolar processes"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "styloid process"
+          ],
+          "explanation": "The highlighted structure is the styloid process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-08",
+      "name": "Mandibular condyle",
+      "expectedImageFile": "head-bones-fetal-skull/FREE8.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "833b094c9d0305870a68a023a017ae7a8876d8d136fa0b84c90dc04d7ec0c78d",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-08",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mandibular condyle",
+            "Zygomatic process",
+            "Alveolar processes",
+            "Infraorbital foramen"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mandibular condyle"
+          ],
+          "explanation": "The highlighted structure is the mandibular condyle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-09",
+      "name": "Zygomatic process",
+      "expectedImageFile": "head-bones-fetal-skull/FREE9.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "e5a2412eccfefd6916763195c0e849257bcc274da0c99203f5ad0d9e146aff0f",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-09",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Zygomatic process",
+            "Alveolar processes",
+            "Infraorbital foramen",
+            "Inferior nasal concha"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "zygomatic process"
+          ],
+          "explanation": "The highlighted structure is the zygomatic process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-10",
+      "name": "Alveolar processes",
+      "expectedImageFile": "head-bones-fetal-skull/FREE10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "013b119afb99da37719d8dbe2328c0708dcb8fbf2eeefeedb28f278da9522d95",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-10",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Alveolar processes",
+            "Infraorbital foramen",
+            "Inferior nasal concha",
+            "Carotid canal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "alveolar processes"
+          ],
+          "explanation": "The highlighted structure is the alveolar processes.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-11",
+      "name": "Infraorbital foramen",
+      "expectedImageFile": "head-bones-fetal-skull/FREE11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "6addae27f6f5ef9c0edecb948df5937d190f65fd1ffcf664d5cdd33bb2c569e1",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-11",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Infraorbital foramen",
+            "Inferior nasal concha",
+            "Carotid canal",
+            "Middle nasal concha (turbinate)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "infraorbital foramen"
+          ],
+          "explanation": "The highlighted structure is the infraorbital foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-12",
+      "name": "Inferior nasal concha",
+      "expectedImageFile": "head-bones-fetal-skull/FREE12.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "020c024086431bfd8df39d5d644db87cdb25eb3f69364c1339fc1bb695ae7dd2",
+      "sourceImageSize": [
+        462,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          462,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-12",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior nasal concha",
+            "Carotid canal",
+            "Middle nasal concha (turbinate)",
+            "Occipital condyles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior nasal concha"
+          ],
+          "explanation": "The highlighted structure is the inferior nasal concha.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-13",
+      "name": "Carotid canal",
+      "expectedImageFile": "head-bones-fetal-skull/FREE13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "cdd293aee4584352ec715d1ad6dcad3c433c066159a58510165b23898ff1f275",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-13",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Carotid canal",
+            "Middle nasal concha (turbinate)",
+            "Occipital condyles",
+            "Greater wing of sphenoid"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "carotid canal",
+            "carotid foramen"
+          ],
+          "explanation": "The highlighted structure is the carotid canal.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-14",
+      "name": "Middle nasal concha (turbinate)",
+      "expectedImageFile": "head-bones-fetal-skull/FREE13.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "b1f34519309f84c4a94ab261ba990ecfdc45bfdc114aa72df2d36e00c8d2a29e",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-14",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Middle nasal concha (turbinate)",
+            "Occipital condyles",
+            "Greater wing of sphenoid",
+            "Lesser wing of sphenoid"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "middle nasal concha (turbinate)",
+            "middle nasal concha",
+            "middle nasal turbinate"
+          ],
+          "explanation": "The highlighted structure is the middle nasal concha (turbinate).",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-15",
+      "name": "Occipital condyles",
+      "expectedImageFile": "head-bones-fetal-skull/FREE14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "0569d13eab435ac3e607926782150a4cc5519a4d8e66a5368c3b3208250d3183",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-15",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Occipital condyles",
+            "Greater wing of sphenoid",
+            "Lesser wing of sphenoid",
+            "Hypoglossal canal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "occipital condyles"
+          ],
+          "explanation": "The highlighted structure is the occipital condyles.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-16",
+      "name": "Greater wing of sphenoid",
+      "expectedImageFile": "head-bones-fetal-skull/FREE15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "ad9fd08ff9e84300d658e17dd871ff1d0435a21f6f5d6960b46f9ae809e2778e",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-16",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Greater wing of sphenoid",
+            "Lesser wing of sphenoid",
+            "Hypoglossal canal",
+            "Coronoid process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "greater wing of sphenoid",
+            "greater wing"
+          ],
+          "explanation": "The highlighted structure is the greater wing of sphenoid.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-17",
+      "name": "Lesser wing of sphenoid",
+      "expectedImageFile": "head-bones-fetal-skull/FREE16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "85a6b014537e201013c7b4867b7568b4b5ccb0db7cff0ee9bbc6cb14f117c466",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-17",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lesser wing of sphenoid",
+            "Hypoglossal canal",
+            "Coronoid process",
+            "Crista galli"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lesser wing of sphenoid",
+            "lesser wing"
+          ],
+          "explanation": "The highlighted structure is the lesser wing of sphenoid.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-18",
+      "name": "Hypoglossal canal",
+      "expectedImageFile": "head-bones-fetal-skull/FREE17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "076b906e122fa9353db808e8fa69ba62d4aade610d64731c4e7befbff0141ec0",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-18",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hypoglossal canal",
+            "Coronoid process",
+            "Crista galli",
+            "Superior orbital fissure"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hypoglossal canal"
+          ],
+          "explanation": "The highlighted structure is the hypoglossal canal.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-19",
+      "name": "Coronoid process",
+      "expectedImageFile": "head-bones-fetal-skull/FREE18.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "a6487df936a92edabfaabe11aea4845f8f1b760db31715187120769cd64d2276",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-19",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coronoid process",
+            "Crista galli",
+            "Superior orbital fissure",
+            "Anterior fontanelle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "coronoid process"
+          ],
+          "explanation": "The highlighted structure is the coronoid process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-20",
+      "name": "Crista galli",
+      "expectedImageFile": "head-bones-fetal-skull/FREE19.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "af43fc7572e255920e2ff96e932746fd27fc39ca139b27a4e560c102a011d64a",
+      "sourceImageSize": [
+        1024,
+        716
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          716
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-20",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Crista galli",
+            "Superior orbital fissure",
+            "Anterior fontanelle",
+            "Sphenoidal fontanelle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "crista galli"
+          ],
+          "explanation": "The highlighted structure is the crista galli.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-21",
+      "name": "Superior orbital fissure",
+      "expectedImageFile": "head-bones-fetal-skull/FREE20.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "e8b053973d1f80eee2f9bc927836c121cf20601755d2ec2a1a1659744daa1496",
+      "sourceImageSize": [
+        479,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          479,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-21",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior orbital fissure",
+            "Anterior fontanelle",
+            "Sphenoidal fontanelle",
+            "Mandibular fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superior orbital fissure"
+          ],
+          "explanation": "The highlighted structure is the superior orbital fissure.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-22",
+      "name": "Anterior fontanelle",
+      "expectedImageFile": "head-bones-fetal-skull/FREE21.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "67bf3371c64c2707959718df1ea02167ad8f10404da0eab823656d74de793dcf",
+      "sourceImageSize": [
+        1024,
+        716
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          716
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-22",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior fontanelle",
+            "Sphenoidal fontanelle",
+            "Mandibular fossa",
+            "Mastoid fontanelle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior fontanelle"
+          ],
+          "explanation": "The highlighted structure is the anterior fontanelle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-23",
+      "name": "Sphenoidal fontanelle",
+      "expectedImageFile": "head-bones-fetal-skull/FREE22.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "72f86acd8c21e7425c7b981127e96e6b715c1f6d82451cf60b08ab316e5aec84",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-23",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sphenoidal fontanelle",
+            "Mandibular fossa",
+            "Mastoid fontanelle",
+            "Frontal bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sphenoidal fontanelle"
+          ],
+          "explanation": "The highlighted structure is the sphenoidal fontanelle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-24",
+      "name": "Mandibular fossa",
+      "expectedImageFile": "head-bones-fetal-skull/FREEstar.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "983d3a7e7597f567ef615a9810e8617d983fd00887ec5aaa27e50238296267e5",
+      "sourceImageSize": [
+        1024,
+        853
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          853
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-24",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mandibular fossa",
+            "Mastoid fontanelle",
+            "Frontal bone",
+            "Coronal suture"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mandibular fossa"
+          ],
+          "explanation": "The highlighted structure is the mandibular fossa.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-25",
+      "name": "Mastoid fontanelle",
+      "expectedImageFile": "head-bones-fetal-skull/FREE24.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "622ddfcd46a6c14ab3152092a70fc7649e24723790a4dc04f5f568f35972ad33",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-25",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mastoid fontanelle",
+            "Frontal bone",
+            "Coronal suture",
+            "Sagittal suture"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mastoid fontanelle"
+          ],
+          "explanation": "The highlighted structure is the mastoid fontanelle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-26",
+      "name": "Frontal bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE25.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "5f6d778d356b591a88f50a51c75cb2d36ab3f2c2e1fc4f0e15bb108a1776f981",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-26",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Frontal bone",
+            "Coronal suture",
+            "Sagittal suture",
+            "Parietal bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "frontal bone"
+          ],
+          "explanation": "The highlighted structure is the frontal bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-27",
+      "name": "Coronal suture",
+      "expectedImageFile": "head-bones-fetal-skull/FREE26.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "b452d05513c70842cee1b45385281a4f4bd072cfc3e0798c73a84999033088f6",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-27",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coronal suture",
+            "Sagittal suture",
+            "Parietal bone",
+            "Lambdoid suture"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "coronal suture",
+            "frontal (coronal) suture"
+          ],
+          "explanation": "The highlighted structure is the coronal suture.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-28",
+      "name": "Sagittal suture",
+      "expectedImageFile": "head-bones-fetal-skull/FREE27.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "a02d00c2d415d4c418715b774cab90412f2addc9b2d789875ba7a8ad9594bb52",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-28",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sagittal suture",
+            "Parietal bone",
+            "Lambdoid suture",
+            "Occipital bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sagittal suture"
+          ],
+          "explanation": "The highlighted structure is the sagittal suture.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-29",
+      "name": "Parietal bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE28.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "5e11164b26d727b1f6b9e58d3b7b69b2d62407a1d1bcb1f905f036888fde79f9",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-29",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Parietal bone",
+            "Lambdoid suture",
+            "Occipital bone",
+            "Zygomatic bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "parietal bone"
+          ],
+          "explanation": "The highlighted structure is the parietal bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-30",
+      "name": "Lambdoid suture",
+      "expectedImageFile": "head-bones-fetal-skull/FREE29.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "bf105e94533c6c9e4fe1a917fca03cf2960dccd830eeb5117566c98bb4990abd",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-30",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lambdoid suture",
+            "Occipital bone",
+            "Zygomatic bone",
+            "Mental foramen"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lambdoid suture"
+          ],
+          "explanation": "The highlighted structure is the lambdoid suture.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-31",
+      "name": "Occipital bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE30.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "bce2c2fa07abd71e3ae86e3b9d760a5bfb3642ff98261ca3fdbd66221c1ef0e9",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-31",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Occipital bone",
+            "Zygomatic bone",
+            "Mental foramen",
+            "Mental protuberance"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "occipital bone",
+            "occipital bone (skull)"
+          ],
+          "explanation": "The highlighted structure is the occipital bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-32",
+      "name": "Zygomatic bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE31.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "ce3663c1b7be0a3e27038d245197a8460cd7cfdc15591a1bbe04db2845799660",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-32",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Zygomatic bone",
+            "Mental foramen",
+            "Mental protuberance",
+            "Mandible"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "zygomatic bone"
+          ],
+          "explanation": "The highlighted structure is the zygomatic bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-33",
+      "name": "Mental foramen",
+      "expectedImageFile": "head-bones-fetal-skull/FREE32.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "8cbb23e6faf31ecd839bbbd83d70406ba1104f098ed325d6b9e4e397ce695aa9",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-33",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mental foramen",
+            "Mental protuberance",
+            "Mandible",
+            "Maxilla"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mental foramen"
+          ],
+          "explanation": "The highlighted structure is the mental foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-34",
+      "name": "Mental protuberance",
+      "expectedImageFile": "head-bones-fetal-skull/FREE33.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "07a7e5ca9d5a42802d524cdf56dbd25ecd6a34b3b2b95d1c7ba66109b0c8659a",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-34",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mental protuberance",
+            "Mandible",
+            "Maxilla",
+            "Nasal bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mental protuberance"
+          ],
+          "explanation": "The highlighted structure is the mental protuberance.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-35",
+      "name": "Mandible",
+      "expectedImageFile": "head-bones-fetal-skull/FREE34.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "247acc3651427199614267468bbd2ea0db7fb207ed37c64e1a21b0321f56d33a",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-35",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mandible",
+            "Maxilla",
+            "Nasal bone",
+            "Lacrimal bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mandible"
+          ],
+          "explanation": "The highlighted structure is the mandible.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-36",
+      "name": "Maxilla",
+      "expectedImageFile": "head-bones-fetal-skull/FREE35.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "977afb676157eae2951cb1934c6ad7cbe13451e2e76932a1384e603b2ca45f88",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-36",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Maxilla",
+            "Nasal bone",
+            "Lacrimal bone",
+            "Ethmoid bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "maxilla"
+          ],
+          "explanation": "The highlighted structure is the maxilla.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-37",
+      "name": "Nasal bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE36.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "5c89a06ff3b9d2f191d55348579b7d960a5146f902f47ed580b73388cd02d811",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-37",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nasal bone",
+            "Lacrimal bone",
+            "Ethmoid bone",
+            "Sphenoid bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nasal bone"
+          ],
+          "explanation": "The highlighted structure is the nasal bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-38",
+      "name": "Lacrimal bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE37.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "a87eebf48c05852cdbb0c424bc4004084ffcc938f73e8d3cb942ba888ebca63c",
+      "sourceImageSize": [
+        500,
+        270
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          500,
+          270
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-38",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lacrimal bone",
+            "Ethmoid bone",
+            "Sphenoid bone",
+            "Perpendicular plate of ethmoid"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lacrimal bone"
+          ],
+          "explanation": "The highlighted structure is the lacrimal bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-39",
+      "name": "Ethmoid bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE38.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "66579f07e3352c476bbadb08fe2ea3684ce5b033d4eb66436af695f4d1281d2e",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-39",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ethmoid bone",
+            "Sphenoid bone",
+            "Perpendicular plate of ethmoid",
+            "Supraorbital foramen"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ethmoid bone"
+          ],
+          "explanation": "The highlighted structure is the ethmoid bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-40",
+      "name": "Sphenoid bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE39.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "54e65fa4c623cddc07a7d9d84341a805880931de9d2152c312ca44550fd42651",
+      "sourceImageSize": [
+        500,
+        333
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          500,
+          333
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-40",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sphenoid bone",
+            "Perpendicular plate of ethmoid",
+            "Supraorbital foramen",
+            "Vomer"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sphenoid bone"
+          ],
+          "explanation": "The highlighted structure is the sphenoid bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-41",
+      "name": "Perpendicular plate of ethmoid",
+      "expectedImageFile": "head-bones-fetal-skull/FREE40.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "12aafde82d1509ec89aa6141c3e48b02371027589cee02ce04dd1985fb23a55c",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-41",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Perpendicular plate of ethmoid",
+            "Supraorbital foramen",
+            "Vomer",
+            "Foramen magnum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "perpendicular plate of ethmoid"
+          ],
+          "explanation": "The highlighted structure is the perpendicular plate of ethmoid.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-42",
+      "name": "Supraorbital foramen",
+      "expectedImageFile": "head-bones-fetal-skull/FREE41.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "efbfdc485549bdf104031b31a67f26a1ecbedbf2fc355818208d628685987f7c",
+      "sourceImageSize": [
+        470,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          470,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-42",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Supraorbital foramen",
+            "Vomer",
+            "Foramen magnum",
+            "Jugular foramen"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "supraorbital foramen"
+          ],
+          "explanation": "The highlighted structure is the supraorbital foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-43",
+      "name": "Vomer",
+      "expectedImageFile": "head-bones-fetal-skull/FREE42.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "1e685e5c4c9c8b4092b2f390b5c55cedd766ad38e9c96e59f623ab0cb695fb60",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-43",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Vomer",
+            "Foramen magnum",
+            "Jugular foramen",
+            "Internal auditory (acoustic) meatus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "vomer"
+          ],
+          "explanation": "The highlighted structure is the vomer.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-44",
+      "name": "Foramen magnum",
+      "expectedImageFile": "head-bones-fetal-skull/FREE43.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "a00d5feae39a4aee03e51fcb7a23321f3a6001abe372bd4fc03b96fd7be8da2d",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-44",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Foramen magnum",
+            "Jugular foramen",
+            "Internal auditory (acoustic) meatus",
+            "Palatine bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "foramen magnum"
+          ],
+          "explanation": "The highlighted structure is the foramen magnum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-45",
+      "name": "Jugular foramen",
+      "expectedImageFile": "head-bones-fetal-skull/FREE44.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "26523bf1bf964707763b72df2d1287d98aa4d0b473fbfb27cbc0a740c5b07229",
+      "sourceImageSize": [
+        1024,
+        1024
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-45",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Jugular foramen",
+            "Internal auditory (acoustic) meatus",
+            "Palatine bone",
+            "Zygomatic arch"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "jugular foramen"
+          ],
+          "explanation": "The highlighted structure is the jugular foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-46",
+      "name": "Internal auditory (acoustic) meatus",
+      "expectedImageFile": "head-bones-fetal-skull/FREE45.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "685c4135199f3198bb77dbfba23755d73286e362e86fb037ae998c167c97049c",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-46",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal auditory (acoustic) meatus",
+            "Palatine bone",
+            "Zygomatic arch",
+            "Anterior cranial fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal auditory (acoustic) meatus",
+            "internal auditory meatus",
+            "internal acoustic meatus"
+          ],
+          "explanation": "The highlighted structure is the internal auditory (acoustic) meatus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-47",
+      "name": "Palatine bone",
+      "expectedImageFile": "head-bones-fetal-skull/FREE46.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "95380685de81d6fe42b285d5e5f953100545791d70cc0567837020b76cf04828",
+      "sourceImageSize": [
+        467,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          467,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-47",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Palatine bone",
+            "Zygomatic arch",
+            "Anterior cranial fossa",
+            "Middle cranial fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "palatine bone"
+          ],
+          "explanation": "The highlighted structure is the palatine bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-48",
+      "name": "Zygomatic arch",
+      "expectedImageFile": "head-bones-fetal-skull/FREE47.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "647bc204724a89cd9be42b9ab8953f15556e1a684523c75947d05a0cf5692b90",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-48",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Zygomatic arch",
+            "Anterior cranial fossa",
+            "Middle cranial fossa",
+            "Posterior cranial fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "zygomatic arch"
+          ],
+          "explanation": "The highlighted structure is the zygomatic arch.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-49",
+      "name": "Anterior cranial fossa",
+      "expectedImageFile": "head-bones-fetal-skull/FREE48.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "5466ae6f4a332c94a7cdb8b86b5afa74a4f79634057ddabda33562470d02b45d",
+      "sourceImageSize": [
+        230,
+        240
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          230,
+          240
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-49",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior cranial fossa",
+            "Middle cranial fossa",
+            "Posterior cranial fossa",
+            "Sella turcica"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior cranial fossa"
+          ],
+          "explanation": "The highlighted structure is the anterior cranial fossa.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-50",
+      "name": "Middle cranial fossa",
+      "expectedImageFile": "head-bones-fetal-skull/FREE49.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "f43f0d386ee5cdacc2e3311becb063e68d03c11e91283477faa5280b1ef833e3",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-50",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Middle cranial fossa",
+            "Posterior cranial fossa",
+            "Sella turcica",
+            "Mandibular notch"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "middle cranial fossa"
+          ],
+          "explanation": "The highlighted structure is the middle cranial fossa.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-51",
+      "name": "Posterior cranial fossa",
+      "expectedImageFile": "head-bones-fetal-skull/FREE50.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "c69024278a1b534ff80a823a99bdda0614852ab75f8141ed5e76d10acdfe8dc6",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-51",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior cranial fossa",
+            "Sella turcica",
+            "Mandibular notch",
+            "Condyloid process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior cranial fossa"
+          ],
+          "explanation": "The highlighted structure is the posterior cranial fossa.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-52",
+      "name": "Sella turcica",
+      "expectedImageFile": "head-bones-fetal-skull/FREE51.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "4182e0784426d22d32ba521814e8096d5339bc6cc612378a37d2dacb5dd0386a",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-52",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sella turcica",
+            "Mandibular notch",
+            "Condyloid process",
+            "Ramus of mandible"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sella turcica"
+          ],
+          "explanation": "The highlighted structure is the sella turcica.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-53",
+      "name": "Mandibular notch",
+      "expectedImageFile": "head-bones-fetal-skull/FREE52.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "8110b2cb38296e959af76690851fd654239bedba2314c7bab6b4a883a85a78d1",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-53",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mandibular notch",
+            "Condyloid process",
+            "Ramus of mandible",
+            "Angle of mandible"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mandibular notch"
+          ],
+          "explanation": "The highlighted structure is the mandibular notch.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-54",
+      "name": "Condyloid process",
+      "expectedImageFile": "head-bones-fetal-skull/FREE53.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "b355c28fb3bd895eab4541811b1511d62867ae19eb8edfb18f21f9d5d5fa1155",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-54",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Condyloid process",
+            "Ramus of mandible",
+            "Angle of mandible",
+            "Body of mandible"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "condyloid process"
+          ],
+          "explanation": "The highlighted structure is the condyloid process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-55",
+      "name": "Ramus of mandible",
+      "expectedImageFile": "head-bones-fetal-skull/FREE54.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "e9ad375156f4b5b858befb997882162c73b4b804a4cee3664dd4035ec2dff310",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-55",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ramus of mandible",
+            "Angle of mandible",
+            "Body of mandible",
+            "Cribriform plate"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ramus of mandible",
+            "ramus"
+          ],
+          "explanation": "The highlighted structure is the ramus of mandible.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-56",
+      "name": "Angle of mandible",
+      "expectedImageFile": "head-bones-fetal-skull/FREE55.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "3460155d88a98fe7f02486ab957b6e303ec8b534d37a3a5994eac0baca9c33e9",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-56",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Angle of mandible",
+            "Body of mandible",
+            "Cribriform plate",
+            "Optic canal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "angle of mandible",
+            "angle"
+          ],
+          "explanation": "The highlighted structure is the angle of mandible.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-57",
+      "name": "Body of mandible",
+      "expectedImageFile": "head-bones-fetal-skull/FREE56.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "45cefc5eef43da83129beef4e2031af25f09e153e59618121dd1c220da078d6b",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-57",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Body of mandible",
+            "Cribriform plate",
+            "Optic canal",
+            "Olfactory foramina"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "body of mandible",
+            "body"
+          ],
+          "explanation": "The highlighted structure is the body of mandible.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-58",
+      "name": "Cribriform plate",
+      "expectedImageFile": "head-bones-fetal-skull/FREE57.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "621600f8a4cfb518f0ea0c4019e7600553a52174366dde289dcd5c9c7b3c1485",
+      "sourceImageSize": [
+        500,
+        273
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          500,
+          273
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-58",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cribriform plate",
+            "Optic canal",
+            "Olfactory foramina",
+            "External occipital protuberance"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cribriform plate"
+          ],
+          "explanation": "The highlighted structure is the cribriform plate.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "head-bones-59",
+      "name": "Optic canal",
+      "expectedImageFile": "head-bones-fetal-skull/FREE58.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "imageSha256": "3067cfa87349ad89ed57ffc9a9573d5a641157bd6a07f66724ffd45c83dd6d6f",
+      "sourceImageSize": [
+        970,
+        494
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          970,
+          494
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-head-bones-59",
+          "question": "Which structure is highlighted or indicated by the pointers?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Optic canal",
+            "Olfactory foramina",
+            "External occipital protuberance",
+            "Temporal bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "optic canal",
+            "optic foramen"
+          ],
+          "explanation": "The highlighted structure is the optic canal.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
