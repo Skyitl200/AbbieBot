@@ -20,6 +20,7 @@ export function configureButton(ownerId, countId) {
   return new ButtonBuilder().setCustomId(id || `study:classes:${ownerId}`).setLabel('Choose questions').setStyle(ButtonStyle.Secondary);
 }
 export function selectionMessage(context, disabled, requestedPage = 0, notice = '') {
+  const itemLabel = context.scope.itemLabel || 'questions';
   const maxPage=Math.max(0,Math.ceil(context.questions.length/PAGE_SIZE)-1);
   const page=Math.max(0,Math.min(maxPage,Number.isInteger(requestedPage)?requestedPage:0));
   const shown=context.questions.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE);
@@ -27,19 +28,19 @@ export function selectionMessage(context, disabled, requestedPage = 0, notice = 
   const components=[];
   if(shown.length) components.push(new ActionRowBuilder().addComponents(new StringSelectMenuBuilder()
     .setCustomId(`study:configselect:${context.userId}:${context.id}:${page}`)
-    .setPlaceholder('Select questions to switch ON or OFF').setMinValues(1).setMaxValues(shown.length)
+    .setPlaceholder(`Select ${itemLabel} to switch ON or OFF`).setMinValues(1).setMaxValues(shown.length)
     .addOptions(shown.map(q=>{
       const off=Object.hasOwn(disabled,q.id);
       return {label:`${off?'OFF':'ON'} · ${q.modelName || q.question}`.replace(/\s+/g,' ').slice(0,100),
-        value:`${off?'on':'off'}|${q.id}`,emoji:off?'⬜':'✅',description:`Switch this question ${off?'on':'off'}`};
+        value:`${off?'on':'off'}|${q.id}`,emoji:off?'⬜':'✅',description:`Switch this ${itemLabel === 'bones' ? 'structure' : 'question'} ${off?'on':'off'}`};
     }))));
   const buttons=[];
   if(page) buttons.push(new ButtonBuilder().setCustomId(`study:configpage:${context.userId}:${context.id}:${page-1}`).setLabel('Previous').setStyle(ButtonStyle.Secondary));
   if(page<maxPage) buttons.push(new ButtonBuilder().setCustomId(`study:configpage:${context.userId}:${context.id}:${page+1}`).setLabel('Next').setStyle(ButtonStyle.Secondary));
   buttons.push(new ButtonBuilder().setCustomId(`study:configreturn:${context.userId}:${context.id}`).setLabel('Back to set').setStyle(ButtonStyle.Primary));
   components.push(new ActionRowBuilder().addComponents(buttons));
-  const embed=new EmbedBuilder().setTitle('Choose your questions')
-    .setDescription(`**${context.scope.title}**\n**${active} ON / ${context.questions.length} total** · Page ${page+1} of ${maxPage+1}\nSelect questions below to change their saved state. These settings apply only to you in this server, across future visits and both answer modes.`);
+  const embed=new EmbedBuilder().setTitle(`Choose your ${itemLabel}`)
+    .setDescription(`**${context.scope.title}**\n**${active} ON / ${context.questions.length} total** · Page ${page+1} of ${maxPage+1}\nSelect ${itemLabel} below to change their saved state. Select an OFF item again to turn it back ON. These settings apply only to you in this server, across future visits and both answer modes.`);
   if(shown.length)embed.addFields(shown.map((q,i)=>({name:`${page*PAGE_SIZE+i+1}. ${Object.hasOwn(disabled,q.id)?'OFF':'ON'} — ${q.modelName || 'Question'}`.slice(0,90),value:q.question.slice(0,450)})));
   return {content:notice,embeds:[embed],components,allowedMentions:{parse:[]}};
 }

@@ -244,7 +244,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             if (action === 'configurelab') {
                 const set = labSetForSelection(token);
                 questions = labQuestions(token, 'multiple_choice');
-                scope = { kind: 'lab', source: token, title: set.title, classId: 'ap_lab' };
+                scope = { kind: 'lab', source: token, title: set.title, classId: 'ap_lab', itemLabel: set.category === 'bones' ? 'bones' : 'questions' };
             } else if (action === 'configurelecture') {
                 if (token !== 'random' && !TOPIC_BY_ID.has(token)) throw new Error('Unknown study topic');
                 const banks = await loadQuestionBanks();
