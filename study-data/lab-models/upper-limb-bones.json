@@ -1,0 +1,1345 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "Clavicle, Scapula, Humerus, Radius and Ulna",
+  "source": "User-provided 42-entry term list and 43 archives. yessir37 and yessir37 2 contain byte-identical ulnar-notch images; one question is retained. All source photographs and highlights preserved byte-for-byte. Clavicle is the standard spelling, with clavical accepted as a typed alias. Bone-specific prompts distinguish radial and ulnar heads, notches and styloid processes.",
+  "models": [
+    {
+      "id": "upper-limb-bones-01",
+      "name": "Clavicle",
+      "expectedImageFile": "upper-limb-bones/ulb-01.jpg",
+      "sourceUpload": "yessir1.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c9c703440e581d05f4c5d4b44968bf4907d717704c5a66ebf0bcff5dfbdefddf",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-01",
+          "question": "What bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Clavicle",
+            "Scapula",
+            "Humerus",
+            "Radius"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "clavicle",
+            "clavical",
+            "collarbone",
+            "collar bone"
+          ],
+          "explanation": "The clavicle is the collarbone, connecting the sternum medially to the acromion laterally.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-02",
+      "name": "Acromial (lateral) end",
+      "expectedImageFile": "upper-limb-bones/ulb-02.jpg",
+      "sourceUpload": "yessir2.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "2c6f00ed23eaba1092a1d5b340a5b12ed649caf097f88ec7446b779049070756",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-02",
+          "question": "Name the highlighted part of the clavicle.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head of humerus",
+            "Acromial (lateral) end",
+            "Anatomical neck",
+            "Sternal (medial) end"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "acromial (lateral) end",
+            "acromial end",
+            "lateral end",
+            "acromial lateral end",
+            "lateral end of clavicle",
+            "acromial end of clavicle"
+          ],
+          "explanation": "The flattened lateral (acromial) end of the clavicle articulates with the acromion of the scapula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-03",
+      "name": "Sternal (medial) end",
+      "expectedImageFile": "upper-limb-bones/ulb-03.jpg",
+      "sourceUpload": "yessir3.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c724b8fceafd8b5f0c4cc31e30c208800151bfbd01d3873cc917b4864da7090b",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-03",
+          "question": "Name the highlighted part of the clavicle.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anatomical neck",
+            "Acromial (lateral) end",
+            "Sternal (medial) end",
+            "Head of humerus"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "sternal (medial) end",
+            "sternal end",
+            "medial end",
+            "sternal medial end",
+            "medial end of clavicle",
+            "sternal end of clavicle"
+          ],
+          "explanation": "The enlarged medial (sternal) end of the clavicle articulates with the manubrium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-04",
+      "name": "Scapula",
+      "expectedImageFile": "upper-limb-bones/ulb-04.jpg",
+      "sourceUpload": "yessir4.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "cdd01409e93caa1ddcfbe6ff6801843ed03c41e74d2af86c67fd5ad405ba6a9d",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-04",
+          "question": "What bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ulna",
+            "Clavicle",
+            "Humerus",
+            "Scapula"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "scapula",
+            "shoulder blade"
+          ],
+          "explanation": "The scapula is the shoulder blade, a flat triangular bone of the shoulder girdle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-05",
+      "name": "Acromion",
+      "expectedImageFile": "upper-limb-bones/ulb-05.jpg",
+      "sourceUpload": "yessir5.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "db0c0a540c31cb2c7f6efbd5a4f3993cbac80b469e2251e11470a2a5b9f6f600",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-05",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Acromion",
+            "Medial border",
+            "Lateral border",
+            "Inferior angle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "acromion",
+            "acromion process",
+            "acromial process"
+          ],
+          "explanation": "The acromion is the lateral extension of the scapular spine and articulates with the clavicle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-06",
+      "name": "Coracoid process",
+      "expectedImageFile": "upper-limb-bones/ulb-06.jpg",
+      "sourceUpload": "yessir6.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "602243e7e7d98568e60ec7d498c46c55fe5004154e3efa8e858f9185c7330fb0",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-06",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral border",
+            "Coracoid process",
+            "Inferior angle",
+            "Supraspinous fossa"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "coracoid process",
+            "coracoid"
+          ],
+          "explanation": "The coracoid process is the anterior hook-like projection of the scapula and serves as a muscle and ligament attachment.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-07",
+      "name": "Glenoid cavity",
+      "expectedImageFile": "upper-limb-bones/ulb-07.png",
+      "sourceUpload": "yessir7.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "f4f9eec274d0b429eadd6a085c1b7596860b629928a62661dd60df4475c3631e",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-07",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior angle",
+            "Supraspinous fossa",
+            "Glenoid cavity",
+            "Infraspinous fossa"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "glenoid cavity",
+            "glenoid fossa",
+            "glenoid"
+          ],
+          "explanation": "The glenoid cavity receives the head of the humerus at the shoulder joint.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-08",
+      "name": "Superior angle",
+      "expectedImageFile": "upper-limb-bones/ulb-08.jpg",
+      "sourceUpload": "yessir8.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "5a164a065b47c4a65bf391f1eaf7ae98d4e26f8ea8b9984746082a91a0db8996",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-08",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Supraspinous fossa",
+            "Infraspinous fossa",
+            "Spine of scapula",
+            "Superior angle"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "superior angle",
+            "superior angle of scapula"
+          ],
+          "explanation": "The superior angle is the junction of the superior and medial borders of the scapula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-09",
+      "name": "Subscapular fossa",
+      "expectedImageFile": "upper-limb-bones/ulb-09.jpg",
+      "sourceUpload": "yessir9.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "7acac23a093db0d7a3af8a2164c8a09f255eb6f428c13adffe52fda5f862776a",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-09",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subscapular fossa",
+            "Infraspinous fossa",
+            "Spine of scapula",
+            "Acromion"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subscapular fossa",
+            "subscapular"
+          ],
+          "explanation": "The subscapular fossa occupies the broad anterior (costal) surface of the scapula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-10",
+      "name": "Medial border",
+      "expectedImageFile": "upper-limb-bones/ulb-10.jpg",
+      "sourceUpload": "yessir10.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "7cd9fb60ff281b4e3c0ff16fa12107e16e32e977c568c22331fe9f34cd227408",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-10",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spine of scapula",
+            "Medial border",
+            "Acromion",
+            "Coracoid process"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "medial border",
+            "vertebral border",
+            "medial border of scapula"
+          ],
+          "explanation": "The medial or vertebral border of the scapula lies toward the vertebral column.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-11",
+      "name": "Lateral border",
+      "expectedImageFile": "upper-limb-bones/ulb-11.jpg",
+      "sourceUpload": "yessir11.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "8ecd9c1ccfc183940a937614b0a526a16003e9670624e645b9dbd3d708993b2f",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-11",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Acromion",
+            "Coracoid process",
+            "Lateral border",
+            "Glenoid cavity"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "lateral border",
+            "axillary border",
+            "lateral border of scapula"
+          ],
+          "explanation": "The lateral or axillary border extends from the inferior angle toward the glenoid cavity.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-12",
+      "name": "Inferior angle",
+      "expectedImageFile": "upper-limb-bones/ulb-12.jpg",
+      "sourceUpload": "yessir12.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "163db1831afa096d38508f59bd30e82663d263c6e2af6bba569fb8514aeaa5ab",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-12",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coracoid process",
+            "Glenoid cavity",
+            "Superior angle",
+            "Inferior angle"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "inferior angle",
+            "inferior angle of scapula"
+          ],
+          "explanation": "The inferior angle is the lowest point where the medial and lateral scapular borders meet.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-13",
+      "name": "Supraspinous fossa",
+      "expectedImageFile": "upper-limb-bones/ulb-13.jpg",
+      "sourceUpload": "yessir13.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "b62a2da30eb35d6ba0c65ff06d0f59433b481eeaa7cdc80dc4d0c2421f383715",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-13",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Supraspinous fossa",
+            "Glenoid cavity",
+            "Superior angle",
+            "Subscapular fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "supraspinous fossa",
+            "supraspinatus fossa"
+          ],
+          "explanation": "The supraspinous fossa lies above the spine on the posterior surface of the scapula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-14",
+      "name": "Infraspinous fossa",
+      "expectedImageFile": "upper-limb-bones/ulb-14.jpg",
+      "sourceUpload": "yessir14.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "88ec0eb341eac0d8336a72bebbdc4747db6cedc07d6b81b8190f59993b8d88f5",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-14",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior angle",
+            "Infraspinous fossa",
+            "Subscapular fossa",
+            "Medial border"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "infraspinous fossa",
+            "infraspinatus fossa"
+          ],
+          "explanation": "The infraspinous fossa lies below the scapular spine on the posterior surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-15",
+      "name": "Spine of scapula",
+      "expectedImageFile": "upper-limb-bones/ulb-15.jpg",
+      "sourceUpload": "yessir15.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "bcaf5ab721bb47fc6a806fa66cb1bf644c9c6bb071790e5a3e850e6f365cf6fa",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-15",
+          "question": "Name the highlighted feature of the scapula.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subscapular fossa",
+            "Medial border",
+            "Spine of scapula",
+            "Lateral border"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "spine of scapula",
+            "scapular spine",
+            "spine"
+          ],
+          "explanation": "The spine of the scapula is the prominent posterior ridge separating the supraspinous and infraspinous fossae.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-16",
+      "name": "Humerus",
+      "expectedImageFile": "upper-limb-bones/ulb-16.jpg",
+      "sourceUpload": "yessir16.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "b99ba1f3fcd8faa39809eac7f2c6e70a6513ead22510b6209360228443a67b74",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-16",
+          "question": "What bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ulna",
+            "Clavicle",
+            "Scapula",
+            "Humerus"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "humerus"
+          ],
+          "explanation": "The humerus is the long bone of the arm, between shoulder and elbow.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-17",
+      "name": "Anatomical neck",
+      "expectedImageFile": "upper-limb-bones/ulb-17.jpg",
+      "sourceUpload": "yessir17.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "4dab5405af03296776e8d9b3cf65c1dd0793e93cd370024395f5760968af56e7",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-17",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anatomical neck",
+            "Lesser tubercle",
+            "Surgical neck",
+            "Deltoid tuberosity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anatomical neck",
+            "anatomic neck",
+            "anatomical neck of humerus",
+            "anatomic neck of humerus"
+          ],
+          "explanation": "The anatomical neck is the narrow groove immediately bordering the articular head of the humerus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-18",
+      "name": "Greater tubercle",
+      "expectedImageFile": "upper-limb-bones/ulb-18.jpg",
+      "sourceUpload": "yessir18.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "58a5080604d53087ac14d1fd53abacd5a1feb6fb9bd089ec19d78a53fcea1626",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-18",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Surgical neck",
+            "Greater tubercle",
+            "Deltoid tuberosity",
+            "Lateral epicondyle"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "greater tubercle",
+            "greater tubercle of humerus",
+            "greater tuberosity"
+          ],
+          "explanation": "The greater tubercle is the large lateral proximal humeral prominence for rotator-cuff tendon attachment.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-19",
+      "name": "Bicipital groove",
+      "expectedImageFile": "upper-limb-bones/ulb-19.jpg",
+      "sourceUpload": "yessir19.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "302fdaccdab11411a0c1a16ea9dfb66a994cfb0ada8ce6c1412347b953c4aec6",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-19",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deltoid tuberosity",
+            "Lateral epicondyle",
+            "Bicipital groove",
+            "Capitulum"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "bicipital groove",
+            "intertubercular groove",
+            "intertubercular sulcus",
+            "bicipital sulcus"
+          ],
+          "explanation": "The bicipital (intertubercular) groove lies between the greater and lesser tubercles and transmits the tendon of the long head of biceps brachii.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-20",
+      "name": "Head of humerus",
+      "expectedImageFile": "upper-limb-bones/ulb-20.jpg",
+      "sourceUpload": "yessir20.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "78dd1dbd9e8c998ea5bec8f1c7d95f7611d6dc1bd8b0f98bbcddc4e5f01628f9",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-20",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral epicondyle",
+            "Capitulum",
+            "Radial fossa",
+            "Head of humerus"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "head of humerus",
+            "humeral head",
+            "head"
+          ],
+          "explanation": "The head of the humerus is its rounded proximal articular surface and fits into the glenoid cavity.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-21",
+      "name": "Lesser tubercle",
+      "expectedImageFile": "upper-limb-bones/ulb-21.jpg",
+      "sourceUpload": "yessir21.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "63fe83320d10e1e8c0d2a09b8694b4859067e034f07acffa7ec1856d14001780",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-21",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lesser tubercle",
+            "Capitulum",
+            "Radial fossa",
+            "Coronoid fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lesser tubercle",
+            "lesser tubercle of humerus",
+            "lesser tuberosity"
+          ],
+          "explanation": "The lesser tubercle is the anterior proximal humeral projection where subscapularis attaches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-22",
+      "name": "Surgical neck",
+      "expectedImageFile": "upper-limb-bones/ulb-22.jpg",
+      "sourceUpload": "yessir22.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "0d520ad7eebff8b546f46e87df07186c2f4797974b8f844fe2c419b64495396c",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-22",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Radial fossa",
+            "Surgical neck",
+            "Coronoid fossa",
+            "Medial epicondyle"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "surgical neck",
+            "surgical neck of humerus"
+          ],
+          "explanation": "The surgical neck is the narrowed region distal to the proximal humeral tubercles and is a common fracture site.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-23",
+      "name": "Deltoid tuberosity",
+      "expectedImageFile": "upper-limb-bones/ulb-23.jpg",
+      "sourceUpload": "yessir23.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "150504e92c00574194bb35cf3c296e7b56a730e3b800578e879b3787e6847147",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-23",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coronoid fossa",
+            "Medial epicondyle",
+            "Deltoid tuberosity",
+            "Trochlea"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "deltoid tuberosity",
+            "deltoid tuberosity of humerus"
+          ],
+          "explanation": "The deltoid tuberosity is the roughened lateral shaft region where the deltoid inserts.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-24",
+      "name": "Lateral epicondyle",
+      "expectedImageFile": "upper-limb-bones/ulb-24.jpg",
+      "sourceUpload": "yessir24.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "b38ce6a315031a0cfe05bf39c30a75ea98c19440e47806948e01d475015a3600",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-24",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial epicondyle",
+            "Trochlea",
+            "Olecranon fossa",
+            "Lateral epicondyle"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "lateral epicondyle",
+            "lateral epicondyle of humerus"
+          ],
+          "explanation": "The lateral epicondyle is the distal lateral humeral prominence providing tendon and ligament attachments.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-25",
+      "name": "Capitulum",
+      "expectedImageFile": "upper-limb-bones/ulb-25.jpg",
+      "sourceUpload": "yessir25.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "a1cd8978f174bf41bbcc4d4c2d159e5cfba31d92e963e8483d9639b67f42d4f1",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-25",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Capitulum",
+            "Trochlea",
+            "Olecranon fossa",
+            "Anatomical neck"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "capitulum",
+            "capitellum",
+            "capitulum of humerus"
+          ],
+          "explanation": "The capitulum is the rounded lateral distal humeral articular surface that articulates with the radial head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-26",
+      "name": "Radial fossa",
+      "expectedImageFile": "upper-limb-bones/ulb-26.jpg",
+      "sourceUpload": "yessir26.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "479cd59862f7155ee7580cc8439cc41eb34a9c5093edaa20960a63b9dfe02212",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-26",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olecranon fossa",
+            "Radial fossa",
+            "Anatomical neck",
+            "Greater tubercle"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "radial fossa",
+            "radial fossa of humerus"
+          ],
+          "explanation": "The radial fossa is the anterior depression above the capitulum that accommodates the radial head during elbow flexion.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-27",
+      "name": "Coronoid fossa",
+      "expectedImageFile": "upper-limb-bones/ulb-27.jpg",
+      "sourceUpload": "yessir27.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c0783498ed5744263543de1a5fe72159eb7c1a4ac7ade768f82501c3af886a43",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-27",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anatomical neck",
+            "Greater tubercle",
+            "Coronoid fossa",
+            "Bicipital groove"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "coronoid fossa",
+            "coronoid fossa of humerus"
+          ],
+          "explanation": "The coronoid fossa is the anterior depression above the trochlea that receives the ulnar coronoid process during elbow flexion.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-28",
+      "name": "Medial epicondyle",
+      "expectedImageFile": "upper-limb-bones/ulb-28.jpg",
+      "sourceUpload": "yessir28.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "37bdcc760bfa589fded9ef0cef93f96651b673666c37af36a2e558cca2ff488c",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-28",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Greater tubercle",
+            "Bicipital groove",
+            "Head of humerus",
+            "Medial epicondyle"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "medial epicondyle",
+            "medial epicondyle of humerus"
+          ],
+          "explanation": "The medial epicondyle is the prominent distal medial projection of the humerus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-29",
+      "name": "Trochlea",
+      "expectedImageFile": "upper-limb-bones/ulb-29.jpg",
+      "sourceUpload": "yessir29.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "ee81b6ff6a4ece0ffe5b1e39f9152abb06b457774e48e116a166b14a811c651d",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-29",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Trochlea",
+            "Bicipital groove",
+            "Head of humerus",
+            "Lesser tubercle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "trochlea",
+            "trochlea of humerus",
+            "humeral trochlea"
+          ],
+          "explanation": "The trochlea is the pulley-shaped medial distal humeral articular surface that articulates with the ulna.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-30",
+      "name": "Olecranon fossa",
+      "expectedImageFile": "upper-limb-bones/ulb-30.jpg",
+      "sourceUpload": "yessir30.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "eb7eb3e5eaa79635bf92a0df948c73434de9554360a590aa144896b7b18095a8",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-30",
+          "question": "Name the highlighted feature of the humerus.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head of humerus",
+            "Olecranon fossa",
+            "Lesser tubercle",
+            "Surgical neck"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "olecranon fossa",
+            "olecranon fossa of humerus"
+          ],
+          "explanation": "The olecranon fossa is the large posterior distal humeral depression receiving the olecranon during elbow extension.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-31",
+      "name": "Radius",
+      "expectedImageFile": "upper-limb-bones/ulb-31.jpg",
+      "sourceUpload": "yessir31.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "71ff2b781ede8d46c8c54ccb70c64c11feda20c370b69af138c8401c52baac5c",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-31",
+          "question": "What bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Humerus",
+            "Ulna",
+            "Radius",
+            "Clavicle"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "radius",
+            "radial bone"
+          ],
+          "explanation": "The radius is the lateral forearm bone on the thumb side in anatomical position, with a disc-shaped proximal head and broad distal end.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-32",
+      "name": "Ulna",
+      "expectedImageFile": "upper-limb-bones/ulb-32.jpg",
+      "sourceUpload": "yessir32.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "655ce138a0752ade48fb1cbc98be6d671aa2b278c6ff2a26d51e82183ad4707d",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-32",
+          "question": "What bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Radius",
+            "Clavicle",
+            "Scapula",
+            "Ulna"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "ulna",
+            "ulnar bone"
+          ],
+          "explanation": "The ulna is the medial forearm bone in anatomical position and has a prominent proximal olecranon.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-33",
+      "name": "Radial notch of the ulna",
+      "expectedImageFile": "upper-limb-bones/ulb-33.png",
+      "sourceUpload": "yessir33.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "85bcc78dce19dabef26a4f11416531f97d445f12ce7ddc4168151ab94bb074be",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-33",
+          "question": "Name the highlighted part of the ulna.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Radial notch of the ulna",
+            "Olecranon process",
+            "Coronoid process",
+            "Head of ulna"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "radial notch of the ulna",
+            "radial notch of ulna",
+            "radial notch",
+            "ulnar radial notch"
+          ],
+          "explanation": "The radial notch is on the proximal ulna and articulates with the circumference of the radial head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-34",
+      "name": "Head of the radius",
+      "expectedImageFile": "upper-limb-bones/ulb-34.jpg",
+      "sourceUpload": "yessir34.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c67cd49873cb7e4502a07fb2181658d9d175408397b66e79e1ad9e9ab037efe8",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-34",
+          "question": "Name the highlighted part of the radius.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Radial tuberosity",
+            "Head of the radius",
+            "Ulnar notch of radius",
+            "Styloid process of radius"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "head of the radius",
+            "head of radius",
+            "radial head"
+          ],
+          "explanation": "The head of the radius is its disc-shaped proximal end, articulating with the capitulum and radial notch of the ulna.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-35",
+      "name": "Neck of radius",
+      "expectedImageFile": "upper-limb-bones/ulb-35.jpg",
+      "sourceUpload": "yessir35.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "bf6d13aef8c72fb5fc4bd57cbba9772bd7aa387f1b4a31810e1dcc0e18f6a38c",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-35",
+          "question": "Name the highlighted part of the radius.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ulnar notch of radius",
+            "Styloid process of radius",
+            "Neck of radius",
+            "Head of the radius"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "neck of radius",
+            "neck of the radius",
+            "radial neck"
+          ],
+          "explanation": "The neck of the radius is the constricted region immediately distal to its head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-36",
+      "name": "Radial tuberosity",
+      "expectedImageFile": "upper-limb-bones/ulb-36.jpg",
+      "sourceUpload": "yessir36.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "98fe0da2d1621e670996d8024a795ae8fa90b0a507c1175236d5faecc319576a",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-36",
+          "question": "Name the highlighted part of the radius.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Styloid process of radius",
+            "Head of the radius",
+            "Neck of radius",
+            "Radial tuberosity"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "radial tuberosity",
+            "tuberosity of radius",
+            "bicipital tuberosity of radius"
+          ],
+          "explanation": "The radial tuberosity is the proximal medial prominence where the biceps brachii tendon inserts.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-37",
+      "name": "Ulnar notch of radius",
+      "expectedImageFile": "upper-limb-bones/ulb-37.png",
+      "sourceUpload": "yessir37.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "8e9a65e17ae5103e88862619c140e509aeda7099ce97c13e9042c6cc7274fb63",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-37",
+          "question": "Name the highlighted part of the radius.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ulnar notch of radius",
+            "Head of the radius",
+            "Neck of radius",
+            "Radial tuberosity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ulnar notch of radius",
+            "ulnar notch of the radius",
+            "ulnar notch"
+          ],
+          "explanation": "The ulnar notch is on the medial distal radius and articulates with the ulnar head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-38",
+      "name": "Styloid process of radius",
+      "expectedImageFile": "upper-limb-bones/ulb-38.jpg",
+      "sourceUpload": "yessir38.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "57637ab52985ea9830d3717661a8ac768780e76353826f40acd3326bd4aeb804",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-38",
+          "question": "Name the highlighted part of the radius.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Neck of radius",
+            "Styloid process of radius",
+            "Radial tuberosity",
+            "Ulnar notch of radius"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "styloid process of radius",
+            "styloid process of the radius",
+            "radial styloid",
+            "radial styloid process"
+          ],
+          "explanation": "The radial styloid process projects distally from the lateral side of the radius.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-39",
+      "name": "Olecranon process",
+      "expectedImageFile": "upper-limb-bones/ulb-39.jpg",
+      "sourceUpload": "yessir39.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c2924e6e12c20baf646806c003d2f49e211b29e628eccfa61fd5db4ab5561b58",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-39",
+          "question": "Name the highlighted part of the ulna.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head of ulna",
+            "Styloid process of ulna",
+            "Olecranon process",
+            "Radial notch of the ulna"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "olecranon process",
+            "olecranon"
+          ],
+          "explanation": "The olecranon is the large proximal posterior ulnar projection forming the point of the elbow.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-40",
+      "name": "Coronoid process",
+      "expectedImageFile": "upper-limb-bones/ulb-40.jpg",
+      "sourceUpload": "yessir40.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "1ee7e91c0d2c61bbd95d54dbd8ea3ffc9b05e48545d13bc70dac247e663bcc0a",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-40",
+          "question": "Name the highlighted part of the ulna.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Styloid process of ulna",
+            "Radial notch of the ulna",
+            "Olecranon process",
+            "Coronoid process"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "coronoid process",
+            "coronoid process of ulna",
+            "ulnar coronoid process"
+          ],
+          "explanation": "The coronoid process is the anterior proximal ulnar projection forming the inferior part of the trochlear notch.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-41",
+      "name": "Head of ulna",
+      "expectedImageFile": "upper-limb-bones/ulb-41.png",
+      "sourceUpload": "yessir41.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "0976dc32ae1dea368a59558fe4451c0954d4e48959ab3fbfacfab0cb55f729c8",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-41",
+          "question": "Name the highlighted part of the ulna.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head of ulna",
+            "Radial notch of the ulna",
+            "Olecranon process",
+            "Coronoid process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "head of ulna",
+            "head of the ulna",
+            "ulnar head"
+          ],
+          "explanation": "The head of the ulna is at its distal end and articulates with the ulnar notch of the radius.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "upper-limb-bones-42",
+      "name": "Styloid process of ulna",
+      "expectedImageFile": "upper-limb-bones/ulb-42.jpg",
+      "sourceUpload": "yessir42.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "9b0dd30fc473ffcddae15ba999ea660e48e8fc9f4182f91deba8e09c75342a20",
+      "questions": [
+        {
+          "id": "lab-upper-limb-bones-42",
+          "question": "Name the highlighted part of the ulna.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olecranon process",
+            "Styloid process of ulna",
+            "Coronoid process",
+            "Head of ulna"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "styloid process of ulna",
+            "styloid process of the ulna",
+            "ulnar styloid",
+            "ulnar styloid process"
+          ],
+          "explanation": "The ulnar styloid process is the pointed distal projection adjacent to the ulnar head.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}

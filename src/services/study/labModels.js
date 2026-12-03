@@ -44,6 +44,7 @@ export const LAB_SETS = [
     { id: 'meninge-protection', title: '3D Meninge Protection of the Brain', category: 'nervous', showStructureList: true, models: loadModels('meninge-protection.json') },
     { id: 'sheep-brain', title: "3D Sheep's Brain Structures", category: 'nervous', showStructureList: true, models: loadModels('sheep-brain.json') },
     { id: 'brain-left-sagittal', title: '3D Model of the Structures of the Brain - Left Sagittal View', category: 'nervous', showStructureList: true, models: loadModels('brain-left-sagittal.json') },
+    { id: 'upper-limb-bones', title: 'Clavicle, Scapula, Humerus, Radius and Ulna', category: 'bones', showStructureList: true, models: loadModels('upper-limb-bones.json') },
     { id: 'vertebrae-spine', title: 'Vertebrae, and Spine', category: 'bones', showStructureList: true, models: loadModels('vertebrae-spine.json') },
     { id: 'head-bones-fetal-skull', title: 'Bones of the Head + Fetal Skull', category: 'bones', showStructureList: true, pendingStructures: ['Posterior fontanelle'], models: loadModels('head-bones-fetal-skull.json') },
     { id: 'olfactory-system', title: '3D Olfactory System Model', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('olfactory-system.json') },
