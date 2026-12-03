@@ -1,0 +1,908 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "Carpals, and Pelvic girdle",
+  "source": "User-provided 29-item term list and 29 highlighted images. Original image bytes retained. 23.jpg and 27.jpg correspond to obturator foramen and superior pubic ramus. Mnemonic words are explanatory cues, not required answers. Singular/plural phalanx aliases accepted. The thumb has no middle phalanx; hand bones are distinguished from wrist carpals; pelvic girdle is distinguished from the entire bony pelvis.",
+  "models": [
+    {
+      "id": "carpals-pelvic-girdle-01",
+      "name": "Distal phalanges",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-01.jpg",
+      "sourceUpload": "jj1.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "d93c867cf6468e8eb4c0432b65561e0c6bf821581bf3938b49b41fbb268eade3",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-01",
+          "question": "What group of hand bones is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal phalanges",
+            "Middle phalanges",
+            "Proximal phalanges",
+            "Metacarpals"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "distal phalanges",
+            "distal phalanx"
+          ],
+          "explanation": "Distal phalanges are the terminal finger bones. Digits are numbered I\u2013V from thumb to little finger.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-02",
+      "name": "Middle phalanges",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-02.jpg",
+      "sourceUpload": "jj2 copy.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "924b00becb4af8a159dce03e7f9b88b332aee4bead72e20ea4ba91a52c1e3c98",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-02",
+          "question": "What group of hand bones is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Proximal phalanges",
+            "Middle phalanges",
+            "Metacarpals",
+            "Distal phalanges"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "middle phalanges",
+            "middle phalanx",
+            "intermediate phalanges",
+            "intermediate phalanx"
+          ],
+          "explanation": "Middle phalanges occur in digits II\u2013V. The thumb has no middle phalanx.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-03",
+      "name": "Proximal phalanges",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-03.jpg",
+      "sourceUpload": "jj3.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c0a5019fa882f91121e37ce85a6effdb9538808f04a9d0ce3b571b8364620ece",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-03",
+          "question": "What group of hand bones is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Metacarpals",
+            "Distal phalanges",
+            "Proximal phalanges",
+            "Middle phalanges"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "proximal phalanges",
+            "proximal phalanx"
+          ],
+          "explanation": "Proximal phalanges are the finger bones nearest the metacarpals; digits are numbered I\u2013V from thumb to little finger.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-04",
+      "name": "Metacarpals",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-04.jpg",
+      "sourceUpload": "jj4.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "d2b39343d2e775372579d57fdb233f96dcdb2e6c938fe49d6779026507c05881",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-04",
+          "question": "What group of hand bones is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal phalanges",
+            "Middle phalanges",
+            "Proximal phalanges",
+            "Metacarpals"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "metacarpals",
+            "metacarpal",
+            "metacarpal bones"
+          ],
+          "explanation": "Metacarpals form the palm and are numbered I\u2013V from thumb to little finger. They are distinct from wrist carpals.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-05",
+      "name": "Scaphoid",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-05.jpg",
+      "sourceUpload": "jj5.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "06323f4d85099513bf633fb96941cb16bd5afda6bf9dc7b4b1b35f7442872f25",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-05",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Scaphoid",
+            "Trapezoid",
+            "Capitate",
+            "Hamate"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "scaphoid",
+            "scaphoid bone"
+          ],
+          "explanation": "The scaphoid is the thumb-side bone in the proximal carpal row. Mnemonic cue: Sarah.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-06",
+      "name": "Lunate",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-06.jpg",
+      "sourceUpload": "jj6.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "92dfec31f8f93630d9ba8b55904806466813771c09038c395e642212873fd9fe",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-06",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Capitate",
+            "Lunate",
+            "Hamate",
+            "Scaphoid"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "lunate",
+            "lunate bone"
+          ],
+          "explanation": "The lunate lies between the scaphoid and triquetrum in the proximal carpal row. Mnemonic cue: left.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-07",
+      "name": "Triquetrum",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-07.jpg",
+      "sourceUpload": "jj7.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "758540c2e01333b9cf0f36882ede01731ff07fdb49a8156e40f3f275377b2d26",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-07",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hamate",
+            "Scaphoid",
+            "Triquetrum",
+            "Lunate"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "triquetrum",
+            "triquetral",
+            "triquetral bone"
+          ],
+          "explanation": "The triquetrum is on the ulnar side of the proximal carpal row, with the pisiform on its palmar surface. Mnemonic cue: the.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-08",
+      "name": "Pisiform",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-08.jpg",
+      "sourceUpload": "jj8.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "28c080fe6eb193c15866599eeb5a55321d1c4922baa9492d463233fcf9ae2926",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-08",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Scaphoid",
+            "Lunate",
+            "Triquetrum",
+            "Pisiform"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "pisiform",
+            "pisiform bone"
+          ],
+          "explanation": "The pisiform is a small sesamoid carpal on the palmar surface of the triquetrum. Mnemonic cue: party.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-09",
+      "name": "Trapezium",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-09.jpg",
+      "sourceUpload": "jj9.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "729e1b648c74761e2270ee17da8c99550fee8dc6e89a870e54a20dd91d37088d",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-09",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Trapezium",
+            "Lunate",
+            "Triquetrum",
+            "Pisiform"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "trapezium",
+            "trapezium bone"
+          ],
+          "explanation": "The trapezium is in the distal carpal row at the base of the thumb metacarpal. Mnemonic cue: to.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-10",
+      "name": "Trapezoid",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-10.jpg",
+      "sourceUpload": "jj10.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "92bf6681cb3be87bf491e5934c32f190c705256b4148d90997f9132ce4c5c4bb",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-10",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Triquetrum",
+            "Trapezoid",
+            "Pisiform",
+            "Trapezium"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "trapezoid",
+            "trapezoid bone"
+          ],
+          "explanation": "The trapezoid lies in the distal carpal row at the base of the index metacarpal. Mnemonic cue: take.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-11",
+      "name": "Capitate",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-11.jpg",
+      "sourceUpload": "jj11.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "f0a05adfdb2140b4008410f99fa2e5eda6054a1612fe510a02150b8b464def21",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-11",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pisiform",
+            "Trapezium",
+            "Capitate",
+            "Trapezoid"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "capitate",
+            "capitate bone"
+          ],
+          "explanation": "The capitate is the large central distal-row carpal, associated with the third metacarpal. Mnemonic cue: crystal.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-12",
+      "name": "Hamate",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-12.jpg",
+      "sourceUpload": "jj12.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "42f0e637945e78979defd91d0bc2b397f80f6414e58e282ee9074ced3956d39b",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-12",
+          "question": "Which carpal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Trapezium",
+            "Trapezoid",
+            "Capitate",
+            "Hamate"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "hamate",
+            "hamate bone"
+          ],
+          "explanation": "The hamate lies on the ulnar side of the distal carpal row and has a palmar hook. Mnemonic cue: home.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-13",
+      "name": "Pelvic girdle",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-13.jpg",
+      "sourceUpload": "jj13.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "63cba146d8c4bba54777cc43221882daa02b08303bbbef5579bc952c30168d69",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-13",
+          "question": "What girdle is formed by the two highlighted hip bones?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pelvic girdle",
+            "Pectoral girdle",
+            "Thoracic cage",
+            "Vertebral column"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pelvic girdle",
+            "pelvic girdles",
+            "hip bones",
+            "coxal bones",
+            "ossa coxae",
+            "innominate bones"
+          ],
+          "explanation": "The highlighted paired hip bones form the pelvic girdle. Each hip bone consists of fused ilium, ischium and pubis; the bony pelvis additionally includes the sacrum and coccyx.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-14",
+      "name": "Iliac crest",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-14.jpg",
+      "sourceUpload": "jj14.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c870d01934b13855192f3af31001427860f635bae92668bd191d0411307bc926",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-14",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Acetabulum",
+            "Iliac crest",
+            "Iliac fossa",
+            "Ilium"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "iliac crest"
+          ],
+          "explanation": "The iliac crest is the curved superior border of the ilium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-15",
+      "name": "Ilium",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-15.jpg",
+      "sourceUpload": "jj15.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "7840e2d0954dc386d9888fee197c6943363ae8632f138358bc5732fe01e6d3cf",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-15",
+          "question": "Which region of the hip bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Acetabulum",
+            "Ischium",
+            "Ilium",
+            "Pubis"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "ilium"
+          ],
+          "explanation": "The ilium is the broad superior region of the hip bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-16",
+      "name": "Posterior superior iliac spine",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-16.jpg",
+      "sourceUpload": "jj16.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "3d420e05e2d96baf9a281be0f861b14262385cbe7a610b60c9c99dbac32b17b0",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-16",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Iliac crest",
+            "Ilium",
+            "Posterior inferior iliac spine",
+            "Posterior superior iliac spine"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "posterior superior iliac spine",
+            "psis"
+          ],
+          "explanation": "The posterior superior iliac spine is the posterior endpoint of the iliac crest, above the posterior inferior iliac spine.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-17",
+      "name": "Posterior inferior iliac spine",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-17.jpg",
+      "sourceUpload": "jj17.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "0a607f00a8b0909c2cf48118a9db4216a62fdde097bb9d5a6dda367c41684c94",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-17",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior inferior iliac spine",
+            "Ilium",
+            "Posterior superior iliac spine",
+            "Greater sciatic notch"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior inferior iliac spine",
+            "piis"
+          ],
+          "explanation": "The posterior inferior iliac spine lies below the posterior superior iliac spine and above the greater sciatic notch.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-18",
+      "name": "Greater sciatic notch",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-18.jpg",
+      "sourceUpload": "jj18.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "d929aac689a30392e76858c3654f5e140a61625fbc719a598c59d7e2d518982b",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-18",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior superior iliac spine",
+            "Greater sciatic notch",
+            "Posterior inferior iliac spine",
+            "Ischial spine"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "greater sciatic notch"
+          ],
+          "explanation": "The greater sciatic notch lies posteriorly above the ischial spine.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-19",
+      "name": "Ischial spine",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-19.jpg",
+      "sourceUpload": "jj19.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "8640e2316af4bc7e5b720d292fe35457d35706d45dd02a515b9fe1e523ca7e5f",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-19",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior inferior iliac spine",
+            "Greater sciatic notch",
+            "Ischial spine",
+            "Lesser sciatic notch"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "ischial spine"
+          ],
+          "explanation": "The ischial spine is the pointed projection separating the greater and lesser sciatic notches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-20",
+      "name": "Lesser sciatic notch",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-20.jpg",
+      "sourceUpload": "jj20.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "8a95de04c67551d559309bd28edf005160c01f59576886fc86b8784ae51e7fea",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-20",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Greater sciatic notch",
+            "Ischial spine",
+            "Ischium",
+            "Lesser sciatic notch"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "lesser sciatic notch"
+          ],
+          "explanation": "The lesser sciatic notch lies below the ischial spine and above the ischial tuberosity.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-21",
+      "name": "Ischium",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-21.jpg",
+      "sourceUpload": "jj21.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "7817b79472a9a54d86bb040e77258ff48ebdce53bb8ba9dc0ebac98b044b0eb9",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-21",
+          "question": "Which region of the hip bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ischium",
+            "Acetabulum",
+            "Ilium",
+            "Pubis"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ischium"
+          ],
+          "explanation": "The ischium forms the posteroinferior region of the hip bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-22",
+      "name": "Ischial tuberosity",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-22.jpg",
+      "sourceUpload": "jj22.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "58809dfe44914e4835df52aab4b942944070b737288e608b2df15935a46eb922",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-22",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lesser sciatic notch",
+            "Ischial tuberosity",
+            "Ischium",
+            "Obturator foramen"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "ischial tuberosity"
+          ],
+          "explanation": "The ischial tuberosity is the large roughened inferior prominence that bears body weight when sitting.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-23",
+      "name": "Obturator foramen",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-23.jpg",
+      "sourceUpload": "23.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "edba37b9f0d6cdb9ca139e15deed3e8729618caa33314d6b29526d60885bdee3",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-23",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ischium",
+            "Ischial tuberosity",
+            "Obturator foramen",
+            "Ischial ramus"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "obturator foramen",
+            "obturator foramina"
+          ],
+          "explanation": "The obturator foramen is the large opening bounded by the pubis and ischium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-24",
+      "name": "Ischial ramus",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-24.jpg",
+      "sourceUpload": "jj24.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "3d236a7a0ed03cd21e6f4cfefd772aeef112abda5840b3117cb99c5ddcc435d5",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-24",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ischial tuberosity",
+            "Obturator foramen",
+            "Inferior pubic ramus",
+            "Ischial ramus"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "ischial ramus",
+            "ramus of ischium"
+          ],
+          "explanation": "The ischial ramus extends toward the inferior pubic ramus, forming part of the border of the obturator foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-25",
+      "name": "Inferior pubic ramus",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-25.jpg",
+      "sourceUpload": "jj25.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "e02d4f4039cc1873e173378667496bf63eff48a143256bb7c5f3eb15f2a127d0",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-25",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior pubic ramus",
+            "Obturator foramen",
+            "Ischial ramus",
+            "Pubis"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior pubic ramus",
+            "inferior ramus of pubis"
+          ],
+          "explanation": "The inferior pubic ramus joins the ischial ramus below the obturator foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-26",
+      "name": "Pubis",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-26.jpg",
+      "sourceUpload": "jj26.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "4eda4d30eb8cf270bed5ad6684910457d0b24e6b66d6b7eed1c3ddef2b3d7257",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-26",
+          "question": "Which region of the hip bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ischium",
+            "Pubis",
+            "Acetabulum",
+            "Ilium"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "pubis",
+            "pubic bone"
+          ],
+          "explanation": "The pubis forms the anterior region of the hip bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-27",
+      "name": "Superior pubic ramus",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-27.jpg",
+      "sourceUpload": "27.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "b035e38c66da9a7bcf923b9848ca54637db349a412cd3587dae1114d571d7d50",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-27",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior pubic ramus",
+            "Pubis",
+            "Superior pubic ramus",
+            "Acetabulum"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "superior pubic ramus",
+            "superior ramus of pubis"
+          ],
+          "explanation": "The superior pubic ramus forms the superior border of the obturator foramen and extends toward the acetabulum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-28",
+      "name": "Acetabulum",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-28.jpg",
+      "sourceUpload": "jj28.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "5f6b75b7c149a730497feb6f4b3ebaae55df67ca5bec4607ad3c36c7768991d1",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-28",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pubis",
+            "Superior pubic ramus",
+            "Iliac fossa",
+            "Acetabulum"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "acetabulum",
+            "acetabular socket",
+            "hip socket"
+          ],
+          "explanation": "The acetabulum is the lateral hip socket that receives the femoral head; all three hip-bone regions contribute to it.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "carpals-pelvic-girdle-29",
+      "name": "Iliac fossa",
+      "expectedImageFile": "carpals-pelvic-girdle/cpg-29.jpg",
+      "sourceUpload": "jj29.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "ea4a2549c82044887c624a15e293cf4ca73ea66683efed36cafa665289a8a641",
+      "questions": [
+        {
+          "id": "lab-carpals-pelvic-girdle-29",
+          "question": "Name the highlighted feature of the hip bone.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Iliac fossa",
+            "Superior pubic ramus",
+            "Acetabulum",
+            "Iliac crest"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "iliac fossa"
+          ],
+          "explanation": "The iliac fossa is the broad smooth concavity on the medial surface of the ilium.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
