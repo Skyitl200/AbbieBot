@@ -1055,7 +1055,8 @@ test('Anatomy Lab opens category → grouped model set → answer mode without a
     await handleStudyInteraction(course, {}, ['class', 'u']);
     const category = course.calls.at(-1)[1].components[0].toJSON().components[0];
     assert.equal(category.custom_id, 'study:labcategory:u');
-    assert.equal(category.options[0].label, 'Reproductive System');
+    assert.ok(category.options.some(option => option.label === 'Reproductive System'));
+    assert.ok(category.options.some(option => option.label === 'Bones'));
     const models = fakeInteraction('', { values: ['reproductive'] });
     await handleStudyInteraction(models, {}, ['labcategory', 'u']);
     const picker = models.calls.at(-1)[1].components[0].toJSON().components[0];

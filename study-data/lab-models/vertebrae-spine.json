@@ -1,0 +1,1689 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "Vertebrae, and Spine",
+  "source": "User-provided 52-entry answer list and 53 highlighted images. Original bytes retained. Add1.png supplies the cervical vertebra image (there is no Add11). Add24, Add42 and Add43 are byte-identical inferior-articular images; the inferior costal facet is taught with an explicit location-comparison prompt using the superior-costal orientation image rather than mislabeling the duplicate. Atlas/axis, vertebral joint, sternal angle and curve explanations use standard anatomy. Median sacral crest accepts the user spelling medial sacral crest.",
+  "models": [
+    {
+      "id": "vertebrae-spine-01",
+      "name": "Cervical vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-01.jpg",
+      "sourceUpload": "Add1.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "9acb618fa3e105dd589dbcdbd80c3ebff371d19ec3e26f15fca8d34357371eb6",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-01",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cervical vertebrae",
+            "Thoracic vertebrae",
+            "Lumbar vertebrae",
+            "Sacrum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cervical vertebrae",
+            "cervical vertebra",
+            "cervical"
+          ],
+          "explanation": "The cervical region contains seven vertebrae, C1\u2013C7.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-02",
+      "name": "Thoracic vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-02.jpg",
+      "sourceUpload": "Add2.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "05a4412bf8ef4a5dc78a746b457e23a892bd353161db44e4c4dd8ffe3e69e3f9",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-02",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cervical vertebrae",
+            "Thoracic vertebrae",
+            "Lumbar vertebrae",
+            "Sacrum"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "thoracic vertebrae",
+            "thoracic vertebra",
+            "thoracic"
+          ],
+          "explanation": "The thoracic region contains twelve vertebrae, T1\u2013T12, which articulate with the ribs.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-03",
+      "name": "Lumbar vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-03.jpg",
+      "sourceUpload": "Add3.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "685fdcad6099933995e5601e68240897fae0d965eb6404da076034a80003353b",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-03",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum",
+            "Coccyx",
+            "Lumbar vertebrae",
+            "Rib"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "lumbar vertebrae",
+            "lumbar vertebra",
+            "lumbar"
+          ],
+          "explanation": "The lumbar region contains five vertebrae, L1\u2013L5, with large weight-bearing bodies.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-04",
+      "name": "Sacrum",
+      "expectedImageFile": "vertebrae-spine/vs-04.jpg",
+      "sourceUpload": "Add4.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "94b03fd452da69ab3b466c345003bf8a24703e941ebf5cd70ec8b41a2100fac6",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-04",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coccyx",
+            "Lumbar vertebrae",
+            "Rib",
+            "Sacrum"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "sacrum"
+          ],
+          "explanation": "The sacrum is formed by five fused sacral vertebrae and forms the posterior wall of the pelvis.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-05",
+      "name": "Atlas",
+      "expectedImageFile": "vertebrae-spine/vs-05.jpg",
+      "sourceUpload": "Add5.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "0bd5c7e46a9934fb98bf5c8e52b685acb81c37af8d0e573f3b907a26fdcf373d",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-05",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Atlas",
+            "Axis",
+            "Cervical vertebrae",
+            "Lumbar vertebrae"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "atlas",
+            "c1",
+            "c 1",
+            "first cervical vertebra"
+          ],
+          "explanation": "The atlas is C1. Its articulation with the occipital condyles permits much of the nodding flexion and extension of the head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-06",
+      "name": "Axis",
+      "expectedImageFile": "vertebrae-spine/vs-06.jpg",
+      "sourceUpload": "Add6.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "d571c1600d6594b69342a490cae34b592a22eaf6983372ebe5bb5c82f784af31",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-06",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Atlas",
+            "Axis",
+            "Thoracic vertebrae",
+            "Lumbar vertebrae"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "axis",
+            "c2",
+            "c 2",
+            "second cervical vertebra"
+          ],
+          "explanation": "The axis is C2. Its dens provides a pivot for rotation at the atlantoaxial joint, as when turning the head to say no.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-07",
+      "name": "Coccyx",
+      "expectedImageFile": "vertebrae-spine/vs-07.jpg",
+      "sourceUpload": "Add7.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "60d5c5f3c020d01a1e4dbfe37525f772f5d90f4dc852b0123d3be08d653235e2",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-07",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum",
+            "Lumbar vertebrae",
+            "Coccyx",
+            "Rib"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "coccyx",
+            "tailbone",
+            "tail bone"
+          ],
+          "explanation": "The coccyx is the tailbone, inferior to the sacrum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-08",
+      "name": "Atlas",
+      "expectedImageFile": "vertebrae-spine/vs-08.png",
+      "sourceUpload": "Add8.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "5739504b494ff2e2b63947b39e1a24e6bd8f373abdf182dd628fc2b042d21f4b",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-08",
+          "question": "What type or named vertebra is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axis",
+            "Cervical vertebrae",
+            "Lumbar vertebrae",
+            "Atlas"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "atlas",
+            "c1",
+            "c 1",
+            "first cervical vertebra"
+          ],
+          "explanation": "The atlas (C1) is ring-shaped, lacks a vertebral body and typical spinous process, and has anterior and posterior arches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-09",
+      "name": "Axis",
+      "expectedImageFile": "vertebrae-spine/vs-09.png",
+      "sourceUpload": "Add9.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "968f991a8b9ee5e0d2369abd8f8a657f27e2c965355ba4ccb04d728ebc0017e7",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-09",
+          "question": "What type or named vertebra is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axis",
+            "Atlas",
+            "Thoracic vertebrae",
+            "Lumbar vertebrae"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axis",
+            "c2",
+            "c 2",
+            "second cervical vertebra"
+          ],
+          "explanation": "The axis (C2) is identified by the superiorly projecting dens.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-10",
+      "name": "Thoracic vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-10.png",
+      "sourceUpload": "Add10.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "fbb4a35932d03f9fcd3bab9f49e78e2aeb7eff72796b5b526a4dea49dde668c7",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-10",
+          "question": "What type or named vertebra is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cervical vertebrae",
+            "Thoracic vertebrae",
+            "Lumbar vertebrae",
+            "Sacrum"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "thoracic vertebrae",
+            "thoracic vertebra",
+            "thoracic"
+          ],
+          "explanation": "Thoracic vertebrae have costal facets for articulation with ribs and typically a relatively circular vertebral foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-11",
+      "name": "Cervical vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-11.png",
+      "sourceUpload": "Add1.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "b4061dae5e0ca369990127b289bc5a11b815ca3589e3718b5dc5e4bb0a58a37f",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-11",
+          "question": "What type or named vertebra is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thoracic vertebrae",
+            "Lumbar vertebrae",
+            "Cervical vertebrae",
+            "Sacrum"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "cervical vertebrae",
+            "cervical vertebra",
+            "cervical"
+          ],
+          "explanation": "Typical cervical vertebrae have transverse foramina and a relatively large triangular vertebral foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-12",
+      "name": "Lumbar vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-12.png",
+      "sourceUpload": "Add12.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "11348961705335292a1c197276fe77cf06650d565289b2edd8480d6b450ec383",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-12",
+          "question": "What type or named vertebra is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum",
+            "Coccyx",
+            "Rib",
+            "Lumbar vertebrae"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "lumbar vertebrae",
+            "lumbar vertebra",
+            "lumbar"
+          ],
+          "explanation": "Lumbar vertebrae have a large body and a robust, broad spinous process suited to bearing weight.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-13",
+      "name": "Thoracic vertebrae",
+      "expectedImageFile": "vertebrae-spine/vs-13.png",
+      "sourceUpload": "Add13.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "b36a3aabc84f687c00230d4e8ebba0840b3aaa39ed90536f472bab7cde4c8b8e",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-13",
+          "question": "What type or named vertebra is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thoracic vertebrae",
+            "Cervical vertebrae",
+            "Lumbar vertebrae",
+            "Sacrum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "thoracic vertebrae",
+            "thoracic vertebra",
+            "thoracic"
+          ],
+          "explanation": "This superior view shows a thoracic vertebra; its costal articular surfaces distinguish it from cervical and lumbar vertebrae.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-14",
+      "name": "Posterior arch",
+      "expectedImageFile": "vertebrae-spine/vs-14.jpg",
+      "sourceUpload": "Add14.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "6fd701ce71298fcd78441690c8a681e64bfe44a42c88b277891432fd74a233cc",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-14",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior arch",
+            "Posterior arch",
+            "Lamina",
+            "Pedicles"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "posterior arch"
+          ],
+          "explanation": "The posterior arch forms the posterior part of the atlas ring. C1 has a posterior tubercle rather than a typical spinous process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-15",
+      "name": "Anterior arch",
+      "expectedImageFile": "vertebrae-spine/vs-15.jpg",
+      "sourceUpload": "Add15.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "2873bd544e719c614a80f16ca49f85bf9188e2dce67b2528729a4b21bbe2c49c",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-15",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior arch",
+            "Lamina",
+            "Anterior arch",
+            "Pedicles"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "anterior arch"
+          ],
+          "explanation": "The anterior arch forms the short anterior part of the atlas ring and has a posterior facet for the dens.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-16",
+      "name": "Transverse foramen",
+      "expectedImageFile": "vertebrae-spine/vs-16.jpg",
+      "sourceUpload": "Add16.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "2215e37f6ba4c01f0da149ad9600bbabdf1b20baef3be93532018d81fe27fc7e",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-16",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vertebral notch",
+            "Intervertebral foramen",
+            "Vertebral foramen",
+            "Transverse foramen"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "transverse foramen",
+            "transverse foramina"
+          ],
+          "explanation": "Transverse foramina occur in cervical vertebrae, including atlas and axis. The vertebral artery usually passes through C6\u2013C1, not C7.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-17",
+      "name": "Body",
+      "expectedImageFile": "vertebrae-spine/vs-17.jpg",
+      "sourceUpload": "Add17.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "6408bf79847f0e3761f533b345c71c9933d959e445af4ed76971e6c9d392def3",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-17",
+          "question": "What part of the vertebra is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Body",
+            "Pedicles",
+            "Lamina",
+            "Spinous process"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "body",
+            "vertebral body",
+            "body of vertebra"
+          ],
+          "explanation": "The vertebral body is the large anterior weight-bearing portion of a typical vertebra.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-18",
+      "name": "Pedicles",
+      "expectedImageFile": "vertebrae-spine/vs-18.jpg",
+      "sourceUpload": "Add18.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "99d969bfaeccde59eccf87c357bda5f1d84a3ffcab6d67cd706108f14d6c149d",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-18",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior arch",
+            "Pedicles",
+            "Anterior arch",
+            "Lamina"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "pedicles",
+            "pedicle"
+          ],
+          "explanation": "The pedicles connect the vertebral body to the posterior vertebral arch.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-19",
+      "name": "Lamina",
+      "expectedImageFile": "vertebrae-spine/vs-19.jpg",
+      "sourceUpload": "Add19.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "e491cbbebb36291808c20e4a1820a8cb5814c1173950863eb9f9971092e7394f",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-19",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior arch",
+            "Anterior arch",
+            "Lamina",
+            "Pedicles"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "lamina",
+            "laminae"
+          ],
+          "explanation": "The laminae form the posterior portion of the vertebral arch, between the transverse/articular regions and spinous process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-20",
+      "name": "Vertebral foramen",
+      "expectedImageFile": "vertebrae-spine/vs-20.jpg",
+      "sourceUpload": "Add20.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "d979a3c2935a35a7b13750cf3acd8c7471622ea06fd26ab659bff366869556b3",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-20",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vertebral notch",
+            "Intervertebral foramen",
+            "Transverse foramen",
+            "Vertebral foramen"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "vertebral foramen",
+            "vertebral foramina"
+          ],
+          "explanation": "The vertebral foramen is the opening enclosed by the body and vertebral arch. Successive foramina form the vertebral canal.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-21",
+      "name": "Spinous process",
+      "expectedImageFile": "vertebrae-spine/vs-21.jpg",
+      "sourceUpload": "Add21.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "1b48371aa2a0a548b463de5efb666078297fc4d4488563004bf462799c6bca89",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-21",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spinous process",
+            "Body",
+            "Pedicles",
+            "Lamina"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "spinous process",
+            "spinous processes"
+          ],
+          "explanation": "The spinous process projects posteriorly from the vertebral arch and provides muscle and ligament attachment.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-22",
+      "name": "Transverse process",
+      "expectedImageFile": "vertebrae-spine/vs-22.png",
+      "sourceUpload": "Add22.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "ffd19bc3089c28cb9b1146383b6dcc61e54364cc541962d986400b9337c75faa",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-22",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Body",
+            "Transverse process",
+            "Pedicles",
+            "Lamina"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "transverse process",
+            "transverse processes"
+          ],
+          "explanation": "Transverse processes project laterally from a vertebra and provide attachment and, in the thoracic region, rib articulation.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-23",
+      "name": "Superior articular facet",
+      "expectedImageFile": "vertebrae-spine/vs-23.png",
+      "sourceUpload": "Add23.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "db56f2b1eb7b48b38401d03ec4a76df1f43fac4fe34c60f88e6fa1226ad414de",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-23",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior articular facet",
+            "Superior costal facet",
+            "Superior articular facet",
+            "Transverse costal facet"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "superior articular facet"
+          ],
+          "explanation": "A superior articular facet articulates with the inferior articular facet of the vertebra above.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-24",
+      "name": "Inferior articular facet",
+      "expectedImageFile": "vertebrae-spine/vs-24.jpg",
+      "sourceUpload": "Add24.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "d83f7243f2965d217040b1be68ffd7aac6f9f28a5a23111f5672b00ed8a58211",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-24",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior articular facet",
+            "Inferior costal facet",
+            "Transverse costal facet",
+            "Inferior articular facet"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "inferior articular facet"
+          ],
+          "explanation": "An inferior articular facet articulates with the superior articular facet of the vertebra below.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-25",
+      "name": "Intervertebral foramen",
+      "expectedImageFile": "vertebrae-spine/vs-25.png",
+      "sourceUpload": "Add25.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "5322e9e182a6b28cb4b5e27b363cebf5f369e1b3f20753a922e3e090b82877b2",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-25",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Intervertebral foramen",
+            "Inferior vertebral notch",
+            "Vertebral foramen",
+            "Transverse foramen"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "intervertebral foramen",
+            "intervertebral foramina"
+          ],
+          "explanation": "An intervertebral foramen is the lateral opening between adjacent vertebrae through which a spinal nerve exits.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-26",
+      "name": "Dens",
+      "expectedImageFile": "vertebrae-spine/vs-26.jpg",
+      "sourceUpload": "Add26.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "803c551fb23f08d3ff8cf43262d70fa3e18d7202e68e3bc84ca40849a70bb692",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-26",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior arch",
+            "Dens",
+            "Anterior arch",
+            "Lamina"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "dens",
+            "odontoid process"
+          ],
+          "explanation": "The dens (odontoid process) projects superiorly from the axis and acts as a pivot in the atlas ring.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-27",
+      "name": "Primary curves",
+      "expectedImageFile": "vertebrae-spine/vs-27.png",
+      "sourceUpload": "Add27.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "3e8ba567f4dfdf8629447234c50c95693c18efffa61acf1871d0f6ee14334c8b",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-27",
+          "question": "Which group of spinal curves is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Secondary curves",
+            "Cervical curve only",
+            "Primary curves",
+            "Lumbar curve only"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "primary curves",
+            "primary curve",
+            "primary curvatures"
+          ],
+          "explanation": "The thoracic and sacral curves are primary curves, present before birth.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-28",
+      "name": "Secondary curves",
+      "expectedImageFile": "vertebrae-spine/vs-28.png",
+      "sourceUpload": "Add28.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "6e5d4d7175af43819fa59439e5a066d9de1b27c96c766b67557d15616931368e",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-28",
+          "question": "Which group of spinal curves is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Primary curves",
+            "Thoracic curve only",
+            "Sacral curve only",
+            "Secondary curves"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "secondary curves",
+            "secondary curve",
+            "secondary curvatures"
+          ],
+          "explanation": "The cervical and lumbar curves develop after birth as the infant gains head control and later stands and walks.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-29",
+      "name": "True ribs",
+      "expectedImageFile": "vertebrae-spine/vs-29.jpg",
+      "sourceUpload": "Add29.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "ba48a6679a5421dea086feed82f413d5f0b02e76bfbd398bfc1aea2700cf6c9c",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-29",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "True ribs",
+            "False ribs",
+            "Floating ribs",
+            "Costal cartilage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "true ribs",
+            "true rib",
+            "vertebrosternal ribs"
+          ],
+          "explanation": "Ribs 1\u20137 are true ribs, attaching directly to the sternum through their own costal cartilages.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-30",
+      "name": "False ribs",
+      "expectedImageFile": "vertebrae-spine/vs-30.jpg",
+      "sourceUpload": "Add30.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "8a9398302fc7e6a77f6c6cf8d217f5b9499ad8b106f227a02346e3b2794107c3",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-30",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "True ribs",
+            "False ribs",
+            "Floating ribs",
+            "Costal cartilage"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "false ribs",
+            "false rib"
+          ],
+          "explanation": "Ribs 8\u201312 are false ribs because they do not attach directly to the sternum. Ribs 11\u201312 are also classified as floating ribs.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-31",
+      "name": "Floating ribs",
+      "expectedImageFile": "vertebrae-spine/vs-31.jpg",
+      "sourceUpload": "Add31.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "69dca5588d86a57af7bf8e01fb97a25d0b5bea7b69bab0d46788e5479f12fb4a",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-31",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "True ribs",
+            "False ribs",
+            "Floating ribs",
+            "Costal cartilage"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "floating ribs",
+            "floating rib",
+            "vertebral ribs"
+          ],
+          "explanation": "Ribs 11\u201312 are floating ribs and have no anterior attachment to the sternum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-32",
+      "name": "Costal cartilage",
+      "expectedImageFile": "vertebrae-spine/vs-32.jpg",
+      "sourceUpload": "Add32.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "f2496213113853c1a9fdf58e5ae80ed2317241ad7c917883226e555e1727a196",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-32",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Rib",
+            "Sternum",
+            "Hyoid",
+            "Costal cartilage"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "costal cartilage"
+          ],
+          "explanation": "Costal cartilage connects ribs to the sternum directly or indirectly and contributes elasticity to the thoracic cage.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-33",
+      "name": "Hyoid",
+      "expectedImageFile": "vertebrae-spine/vs-33.png",
+      "sourceUpload": "Add33.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "afb6e728f50aebada26e6c456bd08b8e425d7b31e47122bce51fb7074500adcd",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-33",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hyoid",
+            "Costal cartilage",
+            "Rib",
+            "Sternum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hyoid",
+            "hyoid bone"
+          ],
+          "explanation": "The hyoid is a U-shaped bone in the neck that supports the tongue and provides muscle attachment. It does not articulate directly with another bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-34",
+      "name": "Sternum",
+      "expectedImageFile": "vertebrae-spine/vs-34.jpg",
+      "sourceUpload": "Add34.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "c2e95910def91544754df3f8f7edeb51c3055398e2dbd4cfb31c162ac8697e2c",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-34",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Costal cartilage",
+            "Sternum",
+            "Rib",
+            "Hyoid"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "sternum"
+          ],
+          "explanation": "The sternum is the entire breastbone, comprising the manubrium, body and xiphoid process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-35",
+      "name": "Jugular notch",
+      "expectedImageFile": "vertebrae-spine/vs-35.jpg",
+      "sourceUpload": "Add35.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "8e3e96e1bf82dbaad64fb37442f4e052eaa5715e2b3e148d812e8dbcb6db15dc",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-35",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sternum",
+            "Manubrium",
+            "Jugular notch",
+            "Body"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "jugular notch",
+            "suprasternal notch"
+          ],
+          "explanation": "The jugular (suprasternal) notch lies in the superior midline border of the manubrium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-36",
+      "name": "Manubrium",
+      "expectedImageFile": "vertebrae-spine/vs-36.jpg",
+      "sourceUpload": "Add36.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "4b43f1d04d9fadd2397590d55883b45bd1e3ca2380b5e37cb803f94a31402a45",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-36",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sternum",
+            "Body",
+            "Xiphoid process",
+            "Manubrium"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "manubrium"
+          ],
+          "explanation": "The manubrium is the superior portion of the sternum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-37",
+      "name": "Sternal angle",
+      "expectedImageFile": "vertebrae-spine/vs-37.jpg",
+      "sourceUpload": "Add37.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "886daf9274161c3745503f209f736cce89738b6daa8772224e9b4da1086bcaec",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-37",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sternal angle",
+            "Sternum",
+            "Manubrium",
+            "Body"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sternal angle"
+          ],
+          "explanation": "The sternal angle is the palpable angle at the manubriosternal joint, not an empty gap; it marks the level of the second costal cartilage.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-38",
+      "name": "Body",
+      "expectedImageFile": "vertebrae-spine/vs-38.jpg",
+      "sourceUpload": "Add38.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "7f0e858cd0b9ad2a5601c1f9eb3d2510e20b0afc7dad35638a7c6ae2ac6f55a2",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-38",
+          "question": "What part of the sternum is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sternum",
+            "Body",
+            "Manubrium",
+            "Xiphoid process"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "body",
+            "sternal body",
+            "body of sternum",
+            "body of the sternum"
+          ],
+          "explanation": "The body is the elongated middle portion of the sternum, between the manubrium and xiphoid process.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-39",
+      "name": "Xiphoid process",
+      "expectedImageFile": "vertebrae-spine/vs-39.jpg",
+      "sourceUpload": "Add39.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "33a9c0cc040366807f58b6ece39dbd565568b439e836d14f1b2bfa6bcad5bac4",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-39",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sternum",
+            "Manubrium",
+            "Xiphoid process",
+            "Body"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "xiphoid process",
+            "xiphoid processes"
+          ],
+          "explanation": "The xiphoid process is the inferior portion of the sternum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-40",
+      "name": "Superior costal facet",
+      "expectedImageFile": "vertebrae-spine/vs-40.jpg",
+      "sourceUpload": "Add40.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "56f9288b39f3b002650d9fa104bb3945be818e2e1e2aaac6a78252c491778b7d",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-40",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior costal facet",
+            "Superior articular facet",
+            "Transverse costal facet",
+            "Superior costal facet"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "superior costal facet",
+            "superior demifacet"
+          ],
+          "explanation": "The superior costal facet (superior demifacet) is on the superior lateral part of a typical thoracic vertebral body and articulates with a rib head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-41",
+      "name": "Transverse costal facet",
+      "expectedImageFile": "vertebrae-spine/vs-41.jpg",
+      "sourceUpload": "Add41.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "f2eeb9001e5ac5acec0a5620f25058551550017a9153d7a8e1d4d6103fc3a21e",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-41",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Transverse costal facet",
+            "Superior costal facet",
+            "Inferior costal facet",
+            "Inferior articular facet"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "transverse costal facet",
+            "costal facet of transverse process"
+          ],
+          "explanation": "The transverse costal facet articulates with the tubercle of a rib. It is present on the transverse processes of T1\u2013T10; T11\u2013T12 lack it.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-42",
+      "name": "Inferior costal facet",
+      "expectedImageFile": "vertebrae-spine/vs-42.jpg",
+      "sourceUpload": "Add40.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "56f9288b39f3b002650d9fa104bb3945be818e2e1e2aaac6a78252c491778b7d",
+      "targetType": "location-comparison",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-42",
+          "question": "The highlight marks the superior costal facet. What is its counterpart on the INFERIOR border of a typical thoracic vertebral body called?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior costal facet",
+            "Inferior costal facet",
+            "Inferior articular facet",
+            "Transverse costal facet"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "inferior costal facet",
+            "inferior demifacet"
+          ],
+          "explanation": "The inferior costal facet is the inferior demifacet on the side of a typical thoracic vertebral body. The supplied orientation image highlights the superior facet, not the answer. Add42 and Add43 duplicate the inferior articular image, so they are not used to label a costal facet.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-43",
+      "name": "Inferior vertebral notch",
+      "expectedImageFile": "vertebrae-spine/vs-43.jpg",
+      "sourceUpload": "Add44.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "a7b6b0faef9a92fc27406ce192af0309b4f0c93f66deb29a7f80a0057f94cca3",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-43",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Intervertebral foramen",
+            "Vertebral foramen",
+            "Inferior vertebral notch",
+            "Transverse foramen"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "inferior vertebral notch"
+          ],
+          "explanation": "The inferior vertebral notch lies below the pedicle. Together with the superior notch of the vertebra below it contributes to an intervertebral foramen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-44",
+      "name": "Median sacral crest",
+      "expectedImageFile": "vertebrae-spine/vs-44.jpg",
+      "sourceUpload": "Add45.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "4bf004b75d1f1d16ea85159e1a7b73de465ce52a321040e90e5476bdee6ab704",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-44",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral sacral crests",
+            "Sacral foramina",
+            "Sacral hiatus",
+            "Median sacral crest"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "median sacral crest",
+            "medial sacral crest"
+          ],
+          "explanation": "The median sacral crest is the posterior midline ridge formed by fused sacral spinous processes. Median is the standard anatomical term.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-45",
+      "name": "Lateral sacral crests",
+      "expectedImageFile": "vertebrae-spine/vs-45.png",
+      "sourceUpload": "Add46.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "f10ae39f3cb9f70f730087126dcff20c04a68bc4e2949e087fd585a259837295",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-45",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral sacral crests",
+            "Median sacral crest",
+            "Sacral foramina",
+            "Sacral hiatus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral sacral crests",
+            "lateral sacral crest"
+          ],
+          "explanation": "The lateral sacral crests lie lateral to the posterior sacral foramina and are formed by fused transverse processes.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-46",
+      "name": "Sacral foramina",
+      "expectedImageFile": "vertebrae-spine/vs-46.jpg",
+      "sourceUpload": "Add47.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "3c671293a09bbb2d669b422c1847ae93716c754a85e345620caba87270c1731e",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-46",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Median sacral crest",
+            "Sacral foramina",
+            "Lateral sacral crests",
+            "Sacral hiatus"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "sacral foramina",
+            "sacral foramen",
+            "posterior sacral foramina",
+            "dorsal sacral foramina"
+          ],
+          "explanation": "The sacral foramina are openings in the sacrum for passage of sacral nerve branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-47",
+      "name": "Sacral hiatus",
+      "expectedImageFile": "vertebrae-spine/vs-47.jpg",
+      "sourceUpload": "Add48.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "5a49dc581ca19fb16904d7c481e25f60a9af91ded246b0332b5a3750cd031ad4",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-47",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Median sacral crest",
+            "Lateral sacral crests",
+            "Sacral hiatus",
+            "Sacral foramina"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "sacral hiatus"
+          ],
+          "explanation": "The sacral hiatus is the inferior opening of the sacral canal, usually resulting from incomplete fusion of the S5 laminae.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-48",
+      "name": "Coccyx",
+      "expectedImageFile": "vertebrae-spine/vs-48.jpg",
+      "sourceUpload": "Add49.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "100067c46629e6644b4e68005c45442a510ecdd316d4c705e8122266559239c7",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-48",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum",
+            "Lumbar vertebrae",
+            "Rib",
+            "Coccyx"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "coccyx",
+            "tailbone",
+            "tail bone"
+          ],
+          "explanation": "The coccyx is the small tailbone inferior to the sacrum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-49",
+      "name": "First sacral vertebra",
+      "expectedImageFile": "vertebrae-spine/vs-49.jpg",
+      "sourceUpload": "Add50.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "08958f004b51597a80d66eaaed8e506649948cb9d03ba6c2563e1b78ce22b1b4",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-49",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "First sacral vertebra",
+            "Third sacral vertebra",
+            "Fifth sacral vertebra",
+            "Coccyx"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "first sacral vertebra",
+            "s1",
+            "s 1"
+          ],
+          "explanation": "S1 is the first and most superior sacral vertebra.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-50",
+      "name": "Third sacral vertebra",
+      "expectedImageFile": "vertebrae-spine/vs-50.jpg",
+      "sourceUpload": "Add51.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "76e79ec742bc649c8c7ceef8801c763b72fdbe166aee042edb091416b8c5b188",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-50",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "First sacral vertebra",
+            "Third sacral vertebra",
+            "Fifth sacral vertebra",
+            "Coccyx"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "third sacral vertebra",
+            "s3",
+            "s 3"
+          ],
+          "explanation": "S3 is the third sacral vertebral segment.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-51",
+      "name": "Fifth sacral vertebra",
+      "expectedImageFile": "vertebrae-spine/vs-51.jpg",
+      "sourceUpload": "Add52.jpg",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "debd2163280ef3a1e732e14c30996a618a7683ff54e1f1798f62ecf4465ca6f8",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-51",
+          "question": "What bone, region, or feature is indicated by the highlight?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "First sacral vertebra",
+            "Third sacral vertebra",
+            "Fifth sacral vertebra",
+            "Coccyx"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "fifth sacral vertebra",
+            "s5",
+            "s 5"
+          ],
+          "explanation": "S5 is the fifth and most inferior sacral vertebral segment, superior to the coccyx.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vertebrae-spine-52",
+      "name": "Rib",
+      "expectedImageFile": "vertebrae-spine/vs-52.png",
+      "sourceUpload": "Add53.png",
+      "renderMethod": "user-provided-highlighted-image-unmodified",
+      "imageSha256": "0037b4f35fda8f8ac93f6fed89da8f884901d21e0dc15b16eca290eb84edf8d3",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-vertebrae-spine-52",
+          "question": "What bone is shown in the main image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum",
+            "Coccyx",
+            "Lumbar vertebrae",
+            "Rib"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "rib"
+          ],
+          "explanation": "This curved bone is a rib, part of the thoracic cage.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
