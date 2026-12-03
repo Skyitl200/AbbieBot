@@ -161,3 +161,23 @@ test('saved-bank SQL excludes disabled IDs before random LIMIT; picker loads ful
   assert.equal(questions[0].id,'saved-42');
   assert.doesNotMatch(calls.at(-1)[0],/LIMIT|NOT/);
 });
+
+test('bone picker spans all structures, saves OFF privately, and restores ON in both modes',async()=>{
+ const s=storage(), id='head-bones-fetal-skull';
+ assert.ok(labModeMessage('u',id).components.flatMap(r=>r.toJSON().components).some(b=>b.label==='Choose bones'));
+ const open=interaction();await handleStudyInteraction(open,s.client,['configurelab','u',id]);
+ const payload=open.calls.at(-1)[1];assert.equal(payload.embeds[0].toJSON().title,'Choose your bones');
+ const menu=payload.components[0].toJSON().components[0], token=menu.custom_id.split(':')[3];
+ assert.match(menu.placeholder,/bones/);assert.equal(getQuestionSelection(token,'g','u').questions.length,59);
+ const value=menu.options[0].value,qid=value.split('|')[1];
+ await handleStudyInteraction(interaction({values:[value]}),s.client,['configselect','u',token,'0']);
+ const disabled=await getQuestionPreferences(s.fresh(),'g','u');
+ for(const mode of ['typed','multiple_choice']){const filtered=enabledQuestions(labQuestions(id,mode),disabled);assert.equal(filtered.length,58);assert.ok(!filtered.some(q=>q.id===qid));}
+ assert.deepEqual(await getQuestionPreferences(s.client,'g','other'),{});
+ const reopen=interaction();await handleStudyInteraction(reopen,s.fresh(),['configurelab','u',id]);
+ const restoredContext=getQuestionSelection(reopen.calls.at(-1)[1].components[0].toJSON().components[0].custom_id.split(':')[3],'g','u');
+ const pages=Array.from({length:6},(_,page)=>selectionMessage(restoredContext,disabled,page).components[0].toJSON().components[0].options).flat();
+ assert.equal(pages.length,59);assert.ok(pages.some(o=>o.value===`on|${qid}`));
+ await handleStudyInteraction(interaction({values:[`on|${qid}`]}),s.client,['configselect','u',restoredContext.id,'0']);
+ for(const mode of ['typed','multiple_choice'])assert.equal(enabledQuestions(labQuestions(id,mode),await getQuestionPreferences(s.fresh(),'g','u')).length,59);
+});
