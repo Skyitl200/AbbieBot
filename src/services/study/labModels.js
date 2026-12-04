@@ -47,6 +47,7 @@ export const LAB_SETS = [
     { id: 'carpals-pelvic-girdle', title: 'Carpals, and Pelvic girdle', category: 'bones', showStructureList: true, models: loadModels('carpals-pelvic-girdle.json') },
     { id: 'upper-limb-bones', title: 'Clavicle, Scapula, Humerus, Radius and Ulna', category: 'bones', showStructureList: true, models: loadModels('upper-limb-bones.json') },
     { id: 'vertebrae-spine', title: 'Vertebrae, and Spine', category: 'bones', showStructureList: true, models: loadModels('vertebrae-spine.json') },
+    { id: 'femur-tibia-fibula-foot', title: 'Femur, Tibia & Fibula, and Foot', category: 'bones', showStructureList: true, models: loadModels('femur-tibia-fibula-foot.json') },
     { id: 'head-bones-fetal-skull', title: 'Bones of the Head + Fetal Skull', category: 'bones', showStructureList: true, pendingStructures: ['Posterior fontanelle'], models: loadModels('head-bones-fetal-skull.json') },
     { id: 'olfactory-system', title: '3D Olfactory System Model', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('olfactory-system.json') },
     { id: 'tongue-taste-buds', title: '3D Tongue and Taste Buds Model', category: 'special-senses', showStructureList: true, models: loadModels('tongue-taste-buds.json') },
@@ -126,6 +127,6 @@ export function labQuestions(selection, mode) {
             if (question.pairedMuscle) return configureMuscleFunctions({ ...base, type: mode === 'typed' ? 'fill_blank' : 'multiple_choice', answers: question.typedAnswers || question.pairedMuscle.names });
             if (mode === 'multiple_choice') return base;
             const { options, correct, ...typed } = base;
-            return { ...typed, type: 'fill_blank', question: question.typedQuestion || question.question, answers: [...new Set(question.typedAnswers)], competingAnswers: [...models.filter(other => other.id !== model.id && other.name !== model.name).flatMap(other => other.questions.flatMap(q => q.typedAnswers)), ...(question.targetType === 'action' ? question.incorrectAnswers || [] : [])].filter(answer => question.targetType !== 'action' || !question.typedAnswers.includes(answer)) };
+            return { ...typed, type: 'fill_blank', question: question.typedQuestion || question.question, answers: [...new Set(question.typedAnswers)], competingAnswers: [...models.filter(other => other.id !== model.id && other.name !== model.name).flatMap(other => other.questions.flatMap(q => q.typedAnswers)), ...(question.targetType === 'action' ? question.incorrectAnswers || [] : [])].filter(answer => !question.typedAnswers.includes(answer)) };
         })));
 }
