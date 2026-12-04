@@ -1,0 +1,592 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Joints",
+  "modelGroup": "3D Knee Joint Anatomy (Synovial Joints)",
+  "source": "User-provided merged knee model photograph and matching Quizlet reference screenshot. Eleven requested locations across eight distinct structures. Seven questions use the large posterior view and four use the small anterior view; duplicate named structures retained for distinct views. Original photo pixels preserved outside marker overlays, with no enlargement. Condyle questions explicitly identify femoral condyles.",
+  "sourceImageFile": "knee-joint-original.png",
+  "sourceImageSha256": "03f6d4aa59cd997c1343b2747f30b714b0fcb48dad50ec68ff417cac5e860523",
+  "referenceUrl": "https://quizlet.com/1213279898/3d-knee-joint-anatomy-synovial-joints-diagram/",
+  "models": [
+    {
+      "id": "knee-joint-01",
+      "name": "Anterior cruciate ligament (ACL)",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-01.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "fddcc6dd56edfacf5a359ea11bd0d04676a2175be6f49233c5ef97868fca7a6f",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          326,
+          235
+        ],
+        "tail": [
+          375,
+          160
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-01",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior cruciate ligament (ACL)",
+            "Tibial collateral ligament",
+            "Posterior cruciate ligament (PCL)",
+            "Fibular collateral ligament"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior cruciate ligament",
+            "anterior cruciate ligament acl",
+            "acl"
+          ],
+          "explanation": "The ACL is the deeper cruciate ligament visible in the intercondylar region; it chiefly resists anterior translation of the tibia relative to the femur.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-02",
+      "name": "Tibial collateral ligament",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-02.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "feff93e148159a2a074fe805cd7b19fc23261c6815b7360296ccfcd0a7b87eae",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          73,
+          263
+        ],
+        "tail": [
+          24,
+          329
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-02",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior cruciate ligament (PCL)",
+            "Tibial collateral ligament",
+            "Fibular collateral ligament",
+            "Lateral meniscus"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "tibial collateral ligament",
+            "medial collateral ligament",
+            "mcl",
+            "tcl"
+          ],
+          "explanation": "The tibial (medial) collateral ligament is on the medial side of the knee and resists valgus stress.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-03",
+      "name": "Posterior cruciate ligament (PCL)",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-03.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "804507fbc9aef0444cd39bd4d71b3723dc71ca2b3a503e6fbd0ee30ccc4703bb",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          301,
+          398
+        ],
+        "tail": [
+          235,
+          451
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-03",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fibular collateral ligament",
+            "Lateral meniscus",
+            "Posterior cruciate ligament (PCL)",
+            "Medial meniscus"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "posterior cruciate ligament",
+            "posterior cruciate ligament pcl",
+            "pcl"
+          ],
+          "explanation": "The PCL attaches to the posterior intercondylar tibia and chiefly resists posterior translation of the tibia relative to the femur.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-04",
+      "name": "Fibular collateral ligament",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-04.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "4b93fbf708b9ec8082120c2b92740d1af8e376aea3bd9d54514aff0c46a7af51",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          529,
+          190
+        ],
+        "tail": [
+          588,
+          139
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-04",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral meniscus",
+            "Medial meniscus",
+            "Medial condyle",
+            "Fibular collateral ligament"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "fibular collateral ligament",
+            "lateral collateral ligament",
+            "lcl",
+            "fcl"
+          ],
+          "explanation": "The fibular (lateral) collateral ligament runs from the lateral femoral epicondyle to the fibular head and resists varus stress.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-05",
+      "name": "Lateral meniscus",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-05.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "e8392f807bc43c49ee982837e925d09008017a25637eb19774afc8e83d0ed775",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          465,
+          339
+        ],
+        "tail": [
+          564,
+          338
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-05",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral meniscus",
+            "Medial meniscus",
+            "Medial condyle",
+            "Lateral condyle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral meniscus"
+          ],
+          "explanation": "The lateral meniscus is the fibrocartilage pad between the lateral femoral and tibial condyles, on the fibular side of the knee.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-06",
+      "name": "Tibial collateral ligament",
+      "viewLabel": "anterior view",
+      "sourceView": "anterior",
+      "view": {
+        "crop": [
+          680,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-06.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "59b19475fcbb6cfea62a8e6bcd8432269d0a3d7de0ca8a3e79b7327ab4565645",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          248,
+          316
+        ],
+        "tail": [
+          310,
+          298
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-06",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial condyle",
+            "Tibial collateral ligament",
+            "Lateral condyle",
+            "Anterior cruciate ligament (ACL)"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "tibial collateral ligament",
+            "medial collateral ligament",
+            "mcl",
+            "tcl"
+          ],
+          "explanation": "The tibial (medial) collateral ligament is on the medial side of the knee and resists valgus stress.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-07",
+      "name": "Medial meniscus",
+      "viewLabel": "anterior view",
+      "sourceView": "anterior",
+      "view": {
+        "crop": [
+          680,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-07.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "2192e7a6b7c9abc0f56b24d2c87b7cc1e1ab6f976f538e936c579cb7581d5d62",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          214,
+          328
+        ],
+        "tail": [
+          289,
+          361
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-07",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral condyle",
+            "Anterior cruciate ligament (ACL)",
+            "Medial meniscus",
+            "Tibial collateral ligament"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "medial meniscus"
+          ],
+          "explanation": "The medial meniscus is the fibrocartilage pad on the medial side of the knee, opposite the fibula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-08",
+      "name": "Lateral meniscus",
+      "viewLabel": "anterior view",
+      "sourceView": "anterior",
+      "view": {
+        "crop": [
+          680,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-08.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "e8f67733f2fee91e06d96bf22a15058f3ca27b8fcf7eab97bffe90162920b76a",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          91,
+          323
+        ],
+        "tail": [
+          24,
+          347
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-08",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior cruciate ligament (ACL)",
+            "Tibial collateral ligament",
+            "Posterior cruciate ligament (PCL)",
+            "Lateral meniscus"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "lateral meniscus"
+          ],
+          "explanation": "The lateral meniscus is the fibrocartilage pad between the lateral femoral and tibial condyles, on the fibular side of the knee.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-09",
+      "name": "Fibular collateral ligament",
+      "viewLabel": "anterior view",
+      "sourceView": "anterior",
+      "view": {
+        "crop": [
+          680,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-09.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "f9267f796f4506a53b79e6b7ca0f7445a765a0baae6d9f8c06df9cf4165b022c",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          70,
+          257
+        ],
+        "tail": [
+          17,
+          228
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-09",
+          "question": "What structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fibular collateral ligament",
+            "Tibial collateral ligament",
+            "Posterior cruciate ligament (PCL)",
+            "Lateral meniscus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "fibular collateral ligament",
+            "lateral collateral ligament",
+            "lcl",
+            "fcl"
+          ],
+          "explanation": "The fibular (lateral) collateral ligament runs from the lateral femoral epicondyle to the fibular head and resists varus stress.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-10",
+      "name": "Medial condyle",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-10.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "a78684c24f0718ebda862a4d88358e4e6d1de5458beb5d3cc5a71d346fddc414",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          185,
+          254
+        ],
+        "tail": [
+          130,
+          193
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-10",
+          "question": "Which femoral condyle is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior cruciate ligament (PCL)",
+            "Medial condyle",
+            "Fibular collateral ligament",
+            "Lateral meniscus"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "medial condyle",
+            "medial femoral condyle",
+            "medial condyle of femur"
+          ],
+          "explanation": "The pointer marks the medial FEMORAL condyle, the rounded distal femoral surface on the side opposite the fibula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "knee-joint-11",
+      "name": "Lateral condyle",
+      "viewLabel": "posterior view",
+      "sourceView": "posterior",
+      "view": {
+        "crop": [
+          0,
+          0,
+          630,
+          683
+        ],
+        "scale": 1
+      },
+      "expectedImageFile": "knee-joint/kj-11.png",
+      "renderMethod": "original-photo-split-marker-overlay",
+      "imageSha256": "5abe59ddf958cd2fb0f4ba343f9d031c323522936f4038242dc1786fab61083f",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          446,
+          235
+        ],
+        "tail": [
+          531,
+          255
+        ]
+      },
+      "questions": [
+        {
+          "id": "lab-knee-joint-11",
+          "question": "Which femoral condyle is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fibular collateral ligament",
+            "Lateral meniscus",
+            "Lateral condyle",
+            "Medial meniscus"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "lateral condyle",
+            "lateral femoral condyle",
+            "lateral condyle of femur"
+          ],
+          "explanation": "The pointer marks the lateral FEMORAL condyle, the rounded distal femoral surface on the fibular side.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}

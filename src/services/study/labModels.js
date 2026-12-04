@@ -44,6 +44,7 @@ export const LAB_SETS = [
     { id: 'meninge-protection', title: '3D Meninge Protection of the Brain', category: 'nervous', showStructureList: true, models: loadModels('meninge-protection.json') },
     { id: 'sheep-brain', title: "3D Sheep's Brain Structures", category: 'nervous', showStructureList: true, models: loadModels('sheep-brain.json') },
     { id: 'brain-left-sagittal', title: '3D Model of the Structures of the Brain - Left Sagittal View', category: 'nervous', showStructureList: true, models: loadModels('brain-left-sagittal.json') },
+    { id: 'knee-joint', title: '3D Knee Joint Anatomy (Synovial Joints)', category: 'joints', showStructureList: true, models: loadModels('knee-joint.json') },
     { id: 'carpals-pelvic-girdle', title: 'Carpals, and Pelvic girdle', category: 'bones', showStructureList: true, models: loadModels('carpals-pelvic-girdle.json') },
     { id: 'upper-limb-bones', title: 'Clavicle, Scapula, Humerus, Radius and Ulna', category: 'bones', showStructureList: true, models: loadModels('upper-limb-bones.json') },
     { id: 'vertebrae-spine', title: 'Vertebrae, and Spine', category: 'bones', showStructureList: true, models: loadModels('vertebrae-spine.json') },
@@ -61,6 +62,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'joints', title: 'Joints' },
     { id: 'bones', title: 'Bones' },
     { id: 'reproductive', title: 'Reproductive System', chapter: 26 },
     { id: 'respiratory', title: 'Respiratory Tract', chapter: 22 },
