@@ -99,7 +99,7 @@
       "questions": [
         {
           "id": "lab-osteo-bone-03",
-          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "question": "What fine branching channels are indicated by the cyan pointer and small circle?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -115,24 +115,30 @@
             "canaliculi",
             "canaliculus"
           ],
-          "explanation": "Canaliculi are tiny channels connecting lacunae and allowing osteocyte processes to communicate.",
+          "explanation": "Canaliculi are the fine channels radiating from a lacuna and carrying osteocyte processes. The small circle marks the branches; the larger dark oval nearby represents the lacuna, not the canaliculi.",
           "requiresModelImage": true
         }
       ],
       "expectedImageFile": "osteo-bone/ob-03.png",
       "renderMethod": "original-photo-marker-overlay",
       "annotation": {
-        "kind": "arrow",
+        "kind": "arrow-and-open-circle",
         "tip": [
-          682,
-          499
+          827,
+          853
         ],
         "tail": [
-          789,
-          536
+          948,
+          788
+        ],
+        "circleBounds": [
+          816,
+          842,
+          838,
+          864
         ]
       },
-      "imageSha256": "a56808699672e9e8edf5a76b569dcbc37b227a66870c00c970c0a37594eeb6b8",
+      "imageSha256": "75e6f5d18b1bc703d1ea48cda45e09851988ab79d8db43f5f73d2f291ead205e",
       "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
