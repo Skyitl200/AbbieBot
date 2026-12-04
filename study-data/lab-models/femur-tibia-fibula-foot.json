@@ -1,0 +1,1538 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "Femur, Tibia & Fibula, and Foot",
+  "source": "User-provided uk1\u2013uk34 marked images preserved unchanged. Duplicate uk10 upload included once. Toe phalanges and metatarsals are distinguished from tarsal bones.",
+  "models": [
+    {
+      "id": "femur-foot-01",
+      "name": "Femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk1.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "f09e56a70a6d9f550e5c5c3a8f2f9ebc30e235b042144e463a45e54d47faca38",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-01",
+          "question": "Which bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femur",
+            "Neck of femur",
+            "Greater trochanter",
+            "Lesser trochanter"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femur"
+          ],
+          "explanation": "The femur is the thigh bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-02",
+      "name": "Neck of femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk2.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "010a0c079757fe998911a20011eac77b011dccbacec44268ff1cdbd89cb1daa7",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-02",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Neck of femur",
+            "Greater trochanter",
+            "Lesser trochanter",
+            "Fovea capitis"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "neck of femur",
+            "neck",
+            "neck of the femur",
+            "femoral neck",
+            "neck"
+          ],
+          "explanation": "The femoral neck joins the head to the shaft.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-03",
+      "name": "Greater trochanter",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk3.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "7dfb124a627006e586e94f2f074ee011fd8ef520d7556c19500f9df056848f17",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-03",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Greater trochanter",
+            "Lesser trochanter",
+            "Fovea capitis",
+            "Head of femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "greater trochanter"
+          ],
+          "explanation": "The greater trochanter is the large lateral projection of the proximal femur.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-04",
+      "name": "Lesser trochanter",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk4.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "a0d2631dd21242a6829edbcab61bea2be3a8369657df082fd432b0fe892fea4c",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-04",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lesser trochanter",
+            "Fovea capitis",
+            "Head of femur",
+            "Linea aspera"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lesser trochanter"
+          ],
+          "explanation": "The lesser trochanter projects posteromedially from the proximal femur.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-05",
+      "name": "Fovea capitis",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk5.jpg",
+      "sourceImageSize": [
+        316,
+        500
+      ],
+      "imageSha256": "716ee820414e7682ee9bf1e1898e9eaf02fc4f404628b31173ffa7efffe83d94",
+      "view": {
+        "crop": [
+          0,
+          0,
+          316,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-05",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fovea capitis",
+            "Head of femur",
+            "Linea aspera",
+            "Gluteal tuberosity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "fovea capitis"
+          ],
+          "explanation": "The fovea capitis is the small pit on the femoral head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-06",
+      "name": "Head of femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk6.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "b7d099be6f9321cfa7fcab533a51473f15a2d2c9c7bafb8815b4fcdc9bde1bd6",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-06",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head of femur",
+            "Linea aspera",
+            "Gluteal tuberosity",
+            "Lateral epicondyle of femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "head of femur",
+            "head",
+            "head of the femur",
+            "femoral head",
+            "head"
+          ],
+          "explanation": "The femoral head articulates with the acetabulum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-07",
+      "name": "Linea aspera",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk7.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "dff1fef585cbfd7cc4ed1494efcb42174860a701458950b5fd5a366470ee9241",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-07",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Linea aspera",
+            "Gluteal tuberosity",
+            "Lateral epicondyle of femur",
+            "Lateral condyle of femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "linea aspera"
+          ],
+          "explanation": "The linea aspera is a longitudinal ridge on the posterior femoral shaft.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-08",
+      "name": "Gluteal tuberosity",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk8.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "31e31d022f1aa973695b4200525b2bbc31fbe20e9bd2271ebe28392de34b2774",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-08",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Gluteal tuberosity",
+            "Lateral epicondyle of femur",
+            "Lateral condyle of femur",
+            "Medial epicondyle of femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "gluteal tuberosity"
+          ],
+          "explanation": "The gluteal tuberosity is a roughened region on the proximal posterior femur.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-09",
+      "name": "Lateral epicondyle of femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk9.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "8d005e6391280a864f5abab55e9359c1935ac86b6631879a6235a4a69a2f7710",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-09",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral epicondyle of femur",
+            "Lateral condyle of femur",
+            "Medial epicondyle of femur",
+            "Medial condyle of femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral epicondyle of femur",
+            "lateral epicondyle",
+            "lateral epicondyle of the femur"
+          ],
+          "explanation": "The lateral epicondyle lies superior to the lateral femoral condyle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-10",
+      "name": "Lateral condyle of femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk10.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "0dbe8894237fb3d7c263e5c62f26342b917bd5b90879f4c59ed958e28ae65ca4",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-10",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral condyle of femur",
+            "Medial epicondyle of femur",
+            "Medial condyle of femur",
+            "Intercondylar fossa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral condyle of femur",
+            "lateral condyle",
+            "lateral condyle of the femur"
+          ],
+          "explanation": "The lateral femoral condyle is the lateral distal articular surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-11",
+      "name": "Medial epicondyle of femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk11.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "39e124e3fa9bc10088bef87a33bb6449f69e86fc01b25bc5608f39f3173bc7f1",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-11",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial epicondyle of femur",
+            "Medial condyle of femur",
+            "Intercondylar fossa",
+            "Patellar surface"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial epicondyle of femur",
+            "medial epicondyle",
+            "medial epicondyle of the femur"
+          ],
+          "explanation": "The medial epicondyle lies superior to the medial femoral condyle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-12",
+      "name": "Medial condyle of femur",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-12.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk12.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "9ad1dc5283d2e06156f5e5d6572cdec0a841fa6123e63401e4adaf9e0122d919",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-12",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial condyle of femur",
+            "Intercondylar fossa",
+            "Patellar surface",
+            "Femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial condyle of femur",
+            "medial condyle",
+            "medial condyle of the femur"
+          ],
+          "explanation": "The medial femoral condyle is the medial distal articular surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-13",
+      "name": "Intercondylar fossa",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk13.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "97b63cd704aa85adc0ea065727fd15fd5ce17721ef0546e6c3f4a7bf14abd96b",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-13",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Intercondylar fossa",
+            "Patellar surface",
+            "Femur",
+            "Neck of femur"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "intercondylar fossa"
+          ],
+          "explanation": "The intercondylar fossa separates the femoral condyles posteriorly.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-14",
+      "name": "Patellar surface",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk14.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "709b5188b7d67dbd8960fc68b78a6d8cc45dfb08d32cc79a2e0ca572f567ea92",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-14",
+          "question": "Which part of the femur is highlighted or indicated?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Patellar surface",
+            "Femur",
+            "Neck of femur",
+            "Greater trochanter"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "patellar surface"
+          ],
+          "explanation": "The patellar surface is the anterior distal femoral surface that articulates with the patella.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-15",
+      "name": "Tibia",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk15.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "6e77782544bf53494709165426657459ba737a24833199c53963a9358bdf62d9",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-15",
+          "question": "Which bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tibia",
+            "Anterior crest of tibia",
+            "Lateral malleolus",
+            "Fibula"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tibia"
+          ],
+          "explanation": "The tibia is the large medial bone of the lower leg.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-16",
+      "name": "Fibula",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk16.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "4e9031451b9cd22e51c878a967f3a30de8a2523e7e903b086d15f793a380bed6",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-16",
+          "question": "Which bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fibula",
+            "Lateral malleolus",
+            "Tibia",
+            "Lateral condyle of tibia"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "fibula"
+          ],
+          "explanation": "The fibula is the slender lateral bone of the lower leg.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-17",
+      "name": "Lateral condyle of tibia",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk17.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "5b6aa1a796f7527a9b9299a933c283e57c162d11770c1d9666541befc6ada20e",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-17",
+          "question": "Which part of the tibia is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral condyle of tibia",
+            "Tibia",
+            "Fibula",
+            "Medial condyle of tibia"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral condyle of tibia",
+            "lateral condyle",
+            "lateral condyle of the tibia"
+          ],
+          "explanation": "The lateral tibial condyle is the lateral part of the proximal tibia.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-18",
+      "name": "Medial condyle of tibia",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-18.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk18.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "c9501c5e647db23c71dc54e2ac94267112856ed366cfd1a2f2886768d6d92a33",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-18",
+          "question": "Which part of the tibia is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial condyle of tibia",
+            "Fibula",
+            "Lateral condyle of tibia",
+            "Intercondylar eminence"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial condyle of tibia",
+            "medial condyle",
+            "medial condyle of the tibia"
+          ],
+          "explanation": "The medial tibial condyle is the medial part of the proximal tibia.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-19",
+      "name": "Intercondylar eminence",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-19.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk19.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "5f82c630e996d014d95f8711402399b3cfeae647b63613d80bfc851b55782804",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-19",
+          "question": "Which part of the tibia is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Intercondylar eminence",
+            "Lateral condyle of tibia",
+            "Medial condyle of tibia",
+            "Tibial tuberosity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "intercondylar eminence"
+          ],
+          "explanation": "The intercondylar eminence rises between the tibial condyles.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-20",
+      "name": "Tibial tuberosity",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-20.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk20.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "533f5b680eda982f45f5b0459c50ce0351cfe5c3b9eb52ce154f89f694063e8b",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-20",
+          "question": "Which part of the tibia is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tibial tuberosity",
+            "Medial condyle of tibia",
+            "Intercondylar eminence",
+            "Head of fibula"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tibial tuberosity"
+          ],
+          "explanation": "The tibial tuberosity is the anterior proximal tibial prominence where the patellar ligament attaches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-21",
+      "name": "Head of fibula",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-21.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk21.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "907df5a6a5b18f7d2f8586bf6a5ac4d941912381a44ed2f2a415c323a54cc468",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-21",
+          "question": "Which part of the fibula is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head of fibula",
+            "Intercondylar eminence",
+            "Tibial tuberosity",
+            "Anterior crest of tibia"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "head of fibula",
+            "fibular head"
+          ],
+          "explanation": "The head is the proximal end of the fibula.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-22",
+      "name": "Anterior crest of tibia",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-22.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk22.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "1f845ab55183a4b21014ecd625588263233986e9ff74645181d23630c992ddbe",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-22",
+          "question": "Which part of the tibia is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior crest of tibia",
+            "Tibial tuberosity",
+            "Head of fibula",
+            "Lateral malleolus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior crest of tibia",
+            "anterior crest",
+            "anterior crest of the tibia",
+            "anterior border of tibia",
+            "tibial crest"
+          ],
+          "explanation": "The anterior crest is the sharp anterior border of the tibia.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-23",
+      "name": "Lateral malleolus",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-23.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk23.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "d9ff7a343bd1ced1d5f6eb830ba4d707be5bf2d0319174c0bbbd00b22ec65b95",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-23",
+          "question": "Which part of the fibula is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral malleolus",
+            "Head of fibula",
+            "Anterior crest of tibia",
+            "Tibia"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral malleolus"
+          ],
+          "explanation": "The lateral malleolus is the distal end of the fibula at the lateral ankle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-24",
+      "name": "Distal phalanges",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-24.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk24.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "5a5d21a2aec5b068a38000345322fa84b692856abbd5e7989190bafed38b843e",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-24",
+          "question": "Which foot bones are highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal phalanges",
+            "Calcaneus",
+            "Talus",
+            "Navicular"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "distal phalanges",
+            "distal phalanx"
+          ],
+          "explanation": "Distal phalanges form the tips of the toes. Digits are numbered 1 at the big toe through 5 at the little toe.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-25",
+      "name": "Middle phalanges",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-25.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk25.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "4ee7a90e432283b6a578a58ace49fe987523352fa214654e8c4c4ed51bb5a14e",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-25",
+          "question": "Which foot bones are highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Middle phalanges",
+            "Talus",
+            "Navicular",
+            "Cuboid"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "middle phalanges",
+            "middle phalanx"
+          ],
+          "explanation": "Middle phalanges occur in toes 2\u20135; the big toe has no middle phalanx.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-26",
+      "name": "Proximal phalanges",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-26.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk26.jpg",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "7e905d8f9d09835cb6e2faeca64059735b0c597280ba7bad63eca25a7c2d9ed0",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-26",
+          "question": "Which foot bones are highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Proximal phalanges",
+            "Navicular",
+            "Cuboid",
+            "Lateral cuneiform"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "proximal phalanges",
+            "proximal phalanx"
+          ],
+          "explanation": "Proximal phalanges are the toe bones nearest the metatarsals. Digits are numbered 1 at the big toe through 5 at the little toe.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-27",
+      "name": "Metatarsals",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-27.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk27.jpg",
+      "sourceImageSize": [
+        480,
+        500
+      ],
+      "imageSha256": "1b800891016237c3289eb8763ae50c786f856315abaeb3e1074d98c469dc6d2f",
+      "view": {
+        "crop": [
+          0,
+          0,
+          480,
+          500
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-27",
+          "question": "Which foot bones are highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Metatarsals",
+            "Cuboid",
+            "Lateral cuneiform",
+            "Intermediate cuneiform"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "metatarsals",
+            "metatarsal bones",
+            "metatarsal"
+          ],
+          "explanation": "The five metatarsals are numbered 1 on the big-toe side through 5 on the little-toe side.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-28",
+      "name": "Calcaneus",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-28.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk28.jpg",
+      "sourceImageSize": [
+        445,
+        747
+      ],
+      "imageSha256": "a2bf575730186c4ace7aaa98bdcdf077a314843af60bb9f639b959e52de9486c",
+      "view": {
+        "crop": [
+          0,
+          0,
+          445,
+          747
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-28",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Calcaneus",
+            "Lateral cuneiform",
+            "Intermediate cuneiform",
+            "Medial cuneiform"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "calcaneus"
+          ],
+          "explanation": "The calcaneus is the heel bone.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-29",
+      "name": "Talus",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-29.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk29.jpg",
+      "sourceImageSize": [
+        445,
+        747
+      ],
+      "imageSha256": "934f7760bb4ca13531657fab849dfb4b0b1f63fe49939052467b6aae82f80d51",
+      "view": {
+        "crop": [
+          0,
+          0,
+          445,
+          747
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-29",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Talus",
+            "Intermediate cuneiform",
+            "Medial cuneiform",
+            "Distal phalanges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "talus"
+          ],
+          "explanation": "The talus articulates with the tibia and fibula at the ankle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-30",
+      "name": "Navicular",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-30.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk30.jpg",
+      "sourceImageSize": [
+        429,
+        747
+      ],
+      "imageSha256": "0f9842e7d0fd3d94bc1cfc73cfb63b311500335cc60a4056a190f2d853730b59",
+      "view": {
+        "crop": [
+          0,
+          0,
+          429,
+          747
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-30",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Navicular",
+            "Medial cuneiform",
+            "Distal phalanges",
+            "Middle phalanges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "navicular"
+          ],
+          "explanation": "The navicular lies anterior to the talus and posterior to the cuneiforms.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-31",
+      "name": "Cuboid",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-31.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk31.jpg",
+      "sourceImageSize": [
+        438,
+        745
+      ],
+      "imageSha256": "16fb87a661e761def34ffd1f876d5b8f78e2acdd449fe60fe1689470caa696cf",
+      "view": {
+        "crop": [
+          0,
+          0,
+          438,
+          745
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-31",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cuboid",
+            "Distal phalanges",
+            "Middle phalanges",
+            "Proximal phalanges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cuboid"
+          ],
+          "explanation": "The cuboid is the lateral tarsal bone anterior to the calcaneus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-32",
+      "name": "Lateral cuneiform",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-32.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk32.jpg",
+      "sourceImageSize": [
+        432,
+        744
+      ],
+      "imageSha256": "e077f530b7a5515f86473dd133453ddc76354fd493a888bc7682befd18c0625f",
+      "view": {
+        "crop": [
+          0,
+          0,
+          432,
+          744
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-32",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral cuneiform",
+            "Middle phalanges",
+            "Proximal phalanges",
+            "Metatarsals"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral cuneiform",
+            "third cuneiform"
+          ],
+          "explanation": "The lateral cuneiform is the third cuneiform, proximal to the third metatarsal.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-33",
+      "name": "Intermediate cuneiform",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-33.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk33.jpg",
+      "sourceImageSize": [
+        436,
+        747
+      ],
+      "imageSha256": "32785f365208a33be5f2cab20e56117ea80f1cf18541a19f1d3d05c4dca5ef51",
+      "view": {
+        "crop": [
+          0,
+          0,
+          436,
+          747
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-33",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Intermediate cuneiform",
+            "Proximal phalanges",
+            "Metatarsals",
+            "Calcaneus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "intermediate cuneiform",
+            "middle cuneiform",
+            "second cuneiform"
+          ],
+          "explanation": "The intermediate cuneiform is the second cuneiform, proximal to the second metatarsal.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "femur-foot-34",
+      "name": "Medial cuneiform",
+      "expectedImageFile": "femur-tibia-fibula-foot/ltf-34.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "uk34.jpg",
+      "sourceImageSize": [
+        438,
+        750
+      ],
+      "imageSha256": "45887c3e452e068480d90848fed2f7e35047b4ffc77171c89f54bf665a701ab1",
+      "view": {
+        "crop": [
+          0,
+          0,
+          438,
+          750
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-femur-foot-34",
+          "question": "Which tarsal bone is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial cuneiform",
+            "Metatarsals",
+            "Calcaneus",
+            "Talus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial cuneiform",
+            "first cuneiform"
+          ],
+          "explanation": "The medial cuneiform is the first cuneiform, proximal to the first metatarsal.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
