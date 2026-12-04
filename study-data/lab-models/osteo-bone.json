@@ -1,0 +1,559 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "3D Osteo Bone Diagram",
+  "models": [
+    {
+      "id": "osteo-bone-01",
+      "name": "Central (Haversian) canal",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-01",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Central (Haversian) canal",
+            "Lacuna (with osteocyte)",
+            "Canaliculi",
+            "Concentric lamellae"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "central canal",
+            "haversian canal",
+            "central haversian canal"
+          ],
+          "explanation": "The central canal runs along the center of an osteon and carries blood vessels and nerves.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-01.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          807,
+          453
+        ],
+        "tail": [
+          744,
+          361
+        ]
+      },
+      "imageSha256": "139bac28659f2d2e1780fe7ff2e1c6f17fbebbb0de29448cb0e83084b635c089"
+    },
+    {
+      "id": "osteo-bone-02",
+      "name": "Lacuna (with osteocyte)",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-02",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Canaliculi",
+            "Lacuna (with osteocyte)",
+            "Concentric lamellae",
+            "Nerve and artery"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "lacuna",
+            "lacuna with osteocyte",
+            "lacunae",
+            "osteocyte in lacuna"
+          ],
+          "explanation": "A lacuna is a small space in mineralized bone matrix that contains an osteocyte.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-02.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          600,
+          441
+        ],
+        "tail": [
+          699,
+          422
+        ]
+      },
+      "imageSha256": "8688dcc895216ba05f689e710b7cb8686b0419622051ef524a72071cc2484f24"
+    },
+    {
+      "id": "osteo-bone-03",
+      "name": "Canaliculi",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-03",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Concentric lamellae",
+            "Nerve and artery",
+            "Canaliculi",
+            "Periosteum"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "canaliculi",
+            "canaliculus"
+          ],
+          "explanation": "Canaliculi are tiny channels connecting lacunae and allowing osteocyte processes to communicate.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-03.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          548,
+          481
+        ],
+        "tail": [
+          677,
+          521
+        ]
+      },
+      "imageSha256": "1d687011c57dfa247e840f978edf1db1ac6a21087ee281339bfe2cbfd69d40cf"
+    },
+    {
+      "id": "osteo-bone-04",
+      "name": "Concentric lamellae",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-04",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nerve and artery",
+            "Periosteum",
+            "Compact bone",
+            "Concentric lamellae"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "concentric lamellae",
+            "concentric lamella"
+          ],
+          "explanation": "Concentric lamellae are rings of bone matrix around an osteon\u2019s central canal.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-04.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          648,
+          528
+        ],
+        "tail": [
+          716,
+          589
+        ]
+      },
+      "imageSha256": "26324111f3ffd2c6b003a3be3f9f2d7a0c3f3918d78b91ae1513b71af6428655"
+    },
+    {
+      "id": "osteo-bone-05",
+      "name": "Nerve and artery",
+      "targetType": "contents-comparison",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-05",
+          "question": "Which two structures normally travel through the canal indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nerve and artery",
+            "Periosteum",
+            "Compact bone",
+            "Spongy bone"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nerve and artery",
+            "artery and nerve",
+            "nerves and arteries"
+          ],
+          "explanation": "A central canal normally contains blood vessels and nerves. This model clearly represents a red vessel, but a separate nerve is not distinguishable in the photo.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-05.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          923,
+          692
+        ],
+        "tail": [
+          1023,
+          729
+        ]
+      },
+      "imageSha256": "2e6ebdd6744b1829b2cf574c3be4c0c77e754f72998715bb1bc274b1291ab734"
+    },
+    {
+      "id": "osteo-bone-06",
+      "name": "Periosteum",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-06",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Compact bone",
+            "Periosteum",
+            "Spongy bone",
+            "Osteon (Haversian system)"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "periosteum"
+          ],
+          "explanation": "Periosteum is the outer connective-tissue covering represented by the blue-gray surface layer at the right edge. The pale strands anchoring it are perforating (Sharpey) fibers.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-06.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          1319,
+          668
+        ],
+        "tail": [
+          1435,
+          616
+        ]
+      },
+      "imageSha256": "ec493bef894d68241055bcae5bc0add75cba8f6664457dd358c67617fb183c36"
+    },
+    {
+      "id": "osteo-bone-07",
+      "name": "Compact bone",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-07",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spongy bone",
+            "Osteon (Haversian system)",
+            "Compact bone",
+            "Circumferential lamellae"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "compact bone",
+            "cortical bone"
+          ],
+          "explanation": "Compact bone is dense cortical bone organized into osteons in this model.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-07.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          879,
+          676
+        ],
+        "tail": [
+          803,
+          708
+        ]
+      },
+      "imageSha256": "141f64a82139d2d8a602b87a087a0cd58268a5c017bea1b4d4e14ed6515e6621"
+    },
+    {
+      "id": "osteo-bone-08",
+      "name": "Spongy bone",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-08",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Osteon (Haversian system)",
+            "Circumferential lamellae",
+            "Interstitial lamellae",
+            "Spongy bone"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "spongy bone",
+            "cancellous bone",
+            "trabecular bone"
+          ],
+          "explanation": "Spongy bone is the trabecular tissue visible at the exposed left end of this model, with spaces between its bony trabeculae.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-08.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          446,
+          797
+        ],
+        "tail": [
+          308,
+          789
+        ]
+      },
+      "imageSha256": "66a885134d7bb4305f8737b963d55f00fa73d6fd65a9d01282d37b804480b5c1"
+    },
+    {
+      "id": "osteo-bone-09",
+      "name": "Concentric lamellae",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-09",
+          "question": "What complete structural unit is outlined in cyan?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Concentric lamellae",
+            "Circumferential lamellae",
+            "Interstitial lamellae",
+            "Central (Haversian) canal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "concentric lamellae",
+            "concentric lamella"
+          ],
+          "explanation": "The stepped cylindrical layers demonstrate the concentric arrangement of lamellae within an osteon.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-09.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "ellipse",
+        "bounds": [
+          709,
+          406,
+          907,
+          493
+        ]
+      },
+      "imageSha256": "13855707e2f75a51e53e617488cb57fc40ea2cd2e30698629640849780380878"
+    },
+    {
+      "id": "osteo-bone-10",
+      "name": "Osteon (Haversian system)",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-10",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Interstitial lamellae",
+            "Osteon (Haversian system)",
+            "Central (Haversian) canal",
+            "Lacuna (with osteocyte)"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "osteon",
+            "haversian system",
+            "osteon haversian system"
+          ],
+          "explanation": "An osteon is the cylindrical unit comprising a central canal and surrounding concentric lamellae.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-10.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          904,
+          281
+        ],
+        "tail": [
+          1007,
+          238
+        ]
+      },
+      "imageSha256": "d455a9a880a593b4cf118586ac18d7b0f485c3c29c1ae3ab39caa59aae7921a6"
+    },
+    {
+      "id": "osteo-bone-11",
+      "name": "Circumferential lamellae",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-11",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Central (Haversian) canal",
+            "Lacuna (with osteocyte)",
+            "Circumferential lamellae",
+            "Canaliculi"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "circumferential lamellae",
+            "circumferential lamella"
+          ],
+          "explanation": "Circumferential lamellae run around the circumference of the bone rather than around an individual osteon.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-11.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          1086,
+          297
+        ],
+        "tail": [
+          1199,
+          240
+        ]
+      },
+      "imageSha256": "1c59d9cd3398a90d44c248590949b66b8b3dbcd4514e0689964bde8977a27ea7"
+    },
+    {
+      "id": "osteo-bone-12",
+      "name": "Concentric lamellae",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-12",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lacuna (with osteocyte)",
+            "Canaliculi",
+            "Nerve and artery",
+            "Concentric lamellae"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "concentric lamellae",
+            "concentric lamella"
+          ],
+          "explanation": "Each concentric lamella is a layer of mineralized bone matrix encircling a central canal.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-12.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          537,
+          295
+        ],
+        "tail": [
+          414,
+          272
+        ]
+      },
+      "imageSha256": "89a058686234ae14faf5712047df8e34bdf26c98ae936d627506bd1188c2dfde"
+    },
+    {
+      "id": "osteo-bone-13",
+      "name": "Interstitial lamellae",
+      "targetType": "identification",
+      "questions": [
+        {
+          "id": "lab-osteo-bone-13",
+          "question": "What structure or tissue is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Interstitial lamellae",
+            "Canaliculi",
+            "Concentric lamellae",
+            "Nerve and artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "interstitial lamellae",
+            "interstitial lamella"
+          ],
+          "explanation": "Interstitial lamellae are remnants of older osteons filling spaces between complete osteons.",
+          "requiresModelImage": true
+        }
+      ],
+      "expectedImageFile": "osteo-bone/ob-13.png",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          743,
+          525
+        ],
+        "tail": [
+          822,
+          577
+        ]
+      },
+      "imageSha256": "68d2b6da5a21e2e94ed5aa171823d524e31264c5bbec88716eede8c700900fa7"
+    }
+  ],
+  "sourceImageFile": "osteo-bone-original.png",
+  "sourceImageSha256": "3226c0c8bb281ca1818015fd7e4f5fd3a61f5f7159140f0776a0417c0a16af8c",
+  "source": "User-provided third view (ok11.png) of the bone microstructure model. All thirteen supplied entries retained, including three concentric-lamella practice locations. Full original photo maintained outside cyan marker overlays. Spongy bone shown directly at exposed left end. Nerve-and-artery question asks normal canal contents because a separate nerve is not visibly distinguishable."
+}
