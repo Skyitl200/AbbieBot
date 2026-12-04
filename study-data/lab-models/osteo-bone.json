@@ -36,15 +36,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          807,
-          453
+          650,
+          664
         ],
         "tail": [
-          744,
-          361
+          730,
+          601
         ]
       },
-      "imageSha256": "139bac28659f2d2e1780fe7ff2e1c6f17fbebbb0de29448cb0e83084b635c089"
+      "imageSha256": "9b6de30ccc692a2fba683122d0f8262e03607a593304cb9feb9b03be06cc3efe",
+      "sourceImageFile": "osteo-bone-omg1.png"
     },
     {
       "id": "osteo-bone-02",
@@ -80,15 +81,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          600,
-          441
+          669,
+          487
         ],
         "tail": [
-          699,
-          422
+          764,
+          458
         ]
       },
-      "imageSha256": "8688dcc895216ba05f689e710b7cb8686b0419622051ef524a72071cc2484f24"
+      "imageSha256": "5d92d4b8ca4faefe37cc24c92ead7f96d231448566a8386aa12ec31674f4fb82",
+      "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
       "id": "osteo-bone-03",
@@ -122,15 +124,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          548,
-          481
+          682,
+          499
         ],
         "tail": [
-          677,
-          521
+          789,
+          536
         ]
       },
-      "imageSha256": "1d687011c57dfa247e840f978edf1db1ac6a21087ee281339bfe2cbfd69d40cf"
+      "imageSha256": "a56808699672e9e8edf5a76b569dcbc37b227a66870c00c970c0a37594eeb6b8",
+      "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
       "id": "osteo-bone-04",
@@ -164,15 +167,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          648,
-          528
+          485,
+          680
         ],
         "tail": [
-          716,
-          589
+          530,
+          737
         ]
       },
-      "imageSha256": "26324111f3ffd2c6b003a3be3f9f2d7a0c3f3918d78b91ae1513b71af6428655"
+      "imageSha256": "38b7e1fce5d539906cb0ba6c24edb90b47405e75b0156b9672087272d2648431",
+      "sourceImageFile": "osteo-bone-omg1.png"
     },
     {
       "id": "osteo-bone-05",
@@ -207,15 +211,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          923,
-          692
+          621,
+          850
         ],
         "tail": [
-          1023,
-          729
+          552,
+          803
         ]
       },
-      "imageSha256": "2e6ebdd6744b1829b2cf574c3be4c0c77e754f72998715bb1bc274b1291ab734"
+      "imageSha256": "33a419bebc78f0bfa260588e167db9ed930f8b498e115667ee620c3b25d2d044",
+      "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
       "id": "osteo-bone-06",
@@ -248,15 +253,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          1319,
-          668
+          1300,
+          880
         ],
         "tail": [
-          1435,
-          616
+          1395,
+          851
         ]
       },
-      "imageSha256": "ec493bef894d68241055bcae5bc0add75cba8f6664457dd358c67617fb183c36"
+      "imageSha256": "4f88eec84a0f3fe579bbc51a01a08e06fd9f1628f8f57383120d62309a0580ae",
+      "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
       "id": "osteo-bone-07",
@@ -290,15 +296,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          879,
-          676
+          370,
+          845
         ],
         "tail": [
-          803,
-          708
+          314,
+          786
         ]
       },
-      "imageSha256": "141f64a82139d2d8a602b87a087a0cd58268a5c017bea1b4d4e14ed6515e6621"
+      "imageSha256": "0075190301b417ce1e0155c96c081cd5c40c2114b7a61035703ecebc03e47578",
+      "sourceImageFile": "osteo-bone-omg1.png"
     },
     {
       "id": "osteo-bone-08",
@@ -341,7 +348,8 @@
           789
         ]
       },
-      "imageSha256": "66a885134d7bb4305f8737b963d55f00fa73d6fd65a9d01282d37b804480b5c1"
+      "imageSha256": "66a885134d7bb4305f8737b963d55f00fa73d6fd65a9d01282d37b804480b5c1",
+      "sourceImageFile": "osteo-bone-original.png"
     },
     {
       "id": "osteo-bone-09",
@@ -375,13 +383,14 @@
       "annotation": {
         "kind": "ellipse",
         "bounds": [
-          709,
-          406,
-          907,
-          493
+          550,
+          574,
+          772,
+          675
         ]
       },
-      "imageSha256": "13855707e2f75a51e53e617488cb57fc40ea2cd2e30698629640849780380878"
+      "imageSha256": "db739bde323b71297cbfdd61da951a57b46c540d342834ea504d66aa06d91b43",
+      "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
       "id": "osteo-bone-10",
@@ -416,15 +425,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          904,
-          281
+          966,
+          414
         ],
         "tail": [
-          1007,
-          238
+          1083,
+          394
         ]
       },
-      "imageSha256": "d455a9a880a593b4cf118586ac18d7b0f485c3c29c1ae3ab39caa59aae7921a6"
+      "imageSha256": "d0a15ad7f76b21555972a867a09781c35c95d8176fb85b6e40d85c608934d5d3",
+      "sourceImageFile": "osteo-bone-omg2.png"
     },
     {
       "id": "osteo-bone-11",
@@ -458,15 +468,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          1086,
-          297
+          1229,
+          694
         ],
         "tail": [
-          1199,
-          240
+          1148,
+          761
         ]
       },
-      "imageSha256": "1c59d9cd3398a90d44c248590949b66b8b3dbcd4514e0689964bde8977a27ea7"
+      "imageSha256": "b7ffea9e50cc264a10f8ee23cd22d720b41e20af1ee8422aeb977b1da8a3b28c",
+      "sourceImageFile": "osteo-bone-omg1.png"
     },
     {
       "id": "osteo-bone-12",
@@ -500,15 +511,16 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          537,
-          295
+          610,
+          339
         ],
         "tail": [
-          414,
-          272
+          454,
+          348
         ]
       },
-      "imageSha256": "89a058686234ae14faf5712047df8e34bdf26c98ae936d627506bd1188c2dfde"
+      "imageSha256": "ebbff930740829ea0ae26a54d3b71ed855d9aa9e6136c337863e98e8e7ca3950",
+      "sourceImageFile": "osteo-bone-omg1.png"
     },
     {
       "id": "osteo-bone-13",
@@ -542,18 +554,33 @@
       "annotation": {
         "kind": "arrow",
         "tip": [
-          743,
-          525
+          715,
+          688
         ],
         "tail": [
-          822,
-          577
+          797,
+          737
         ]
       },
-      "imageSha256": "68d2b6da5a21e2e94ed5aa171823d524e31264c5bbec88716eede8c700900fa7"
+      "imageSha256": "6de2efe002729ac8c919396900f74b29f4b64281d08dc472d3fcdc27fe479efb",
+      "sourceImageFile": "osteo-bone-omg2.png"
     }
   ],
   "sourceImageFile": "osteo-bone-original.png",
   "sourceImageSha256": "3226c0c8bb281ca1818015fd7e4f5fd3a61f5f7159140f0776a0417c0a16af8c",
-  "source": "User-provided third view (ok11.png) of the bone microstructure model. All thirteen supplied entries retained, including three concentric-lamella practice locations. Full original photo maintained outside cyan marker overlays. Spongy bone shown directly at exposed left end. Nerve-and-artery question asks normal canal contents because a separate nerve is not visibly distinguishable."
+  "source": "User-requested revision: omg1.png and omg2.png used for all non-spongy locations; the third photograph ok11.png is used exclusively for spongy bone. Full original framing retained with cyan markers. Thirteen requested entries retained. Nerve-and-artery prompt asks normal canal contents because a separate nerve is not clearly distinguishable.",
+  "sourceImages": [
+    {
+      "file": "osteo-bone-omg1.png",
+      "imageSha256": "a22d726af224a4dbb31b75713f4f93e1ad4b700cbd0f9b8e7e401dbddab8ad2e"
+    },
+    {
+      "file": "osteo-bone-omg2.png",
+      "imageSha256": "f07d0f3d5cb09d739ff9dba55671a2b6b96f3fe89848dd5e39cf6c4336c1a0bc"
+    },
+    {
+      "file": "osteo-bone-original.png",
+      "imageSha256": "3226c0c8bb281ca1818015fd7e4f5fd3a61f5f7159140f0776a0417c0a16af8c"
+    }
+  ]
 }

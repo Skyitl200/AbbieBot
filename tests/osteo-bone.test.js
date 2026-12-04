@@ -21,3 +21,12 @@ test('spongy bone is directly marked and invisible nerve is taught as canal cont
  const s=data.models.find(m=>m.name==='Spongy bone');assert.equal(s.targetType,'identification');assert.ok(s.annotation.tip[0]<600);
  const n=data.models.find(m=>m.name==='Nerve and artery');assert.match(n.questions[0].question,/normally travel/);assert.match(n.questions[0].explanation,/separate nerve is not distinguishable/);
 });
+
+test('third photo is exclusive to spongy bone and every other location uses one of the two new angles',()=>{
+ for(const m of data.models){
+  if(m.name==='Spongy bone')assert.equal(m.sourceImageFile,'osteo-bone-original.png');
+  else assert.ok(['osteo-bone-omg1.png','osteo-bone-omg2.png'].includes(m.sourceImageFile),m.name);
+ }
+ assert.ok(data.models.some(m=>m.sourceImageFile==='osteo-bone-omg1.png'));
+ assert.ok(data.models.some(m=>m.sourceImageFile==='osteo-bone-omg2.png'));
+});
