@@ -10,6 +10,7 @@ const nerveModels = loadModels('nerves.json');
 const eyeAnatomyModels = loadModels('eye-anatomy.json');
 const headNeckMuscles = loadModels('head-neck-muscles.json');
 export const LAB_SETS = [
+    { id: 'mitosis', title: 'Mitosis', category: 'histology', showStructureList: true, models: loadModels('mitosis.json') },
     { id: 'early-development', title: 'Early Development Models', category: 'reproductive', models: LAB_MODELS },
     { id: 'one-month-embryo', title: '3D Model of 1 Month Embryo Parts', category: 'reproductive', showStructureList: true, models: loadModels('one-month-embryo.json') },
     { id: 'developing-baby', title: '3D Models of Developing Baby Stages (READ QUESTIONS)', category: 'reproductive', showStructureList: true, models: loadModels('developing-baby.json') },
@@ -63,6 +64,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'histology', title: 'Histology' },
     { id: 'joints', title: 'Joints' },
     { id: 'bones', title: 'Bones' },
     { id: 'reproductive', title: 'Reproductive System', chapter: 26 },

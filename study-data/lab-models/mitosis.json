@@ -1,0 +1,130 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Histology",
+  "modelGroup": "Mitosis",
+  "source": "Four user-provided microscope photographs from Archive.zip; full images preserved.",
+  "models": [
+    {
+      "id": "mitosis-01",
+      "name": "Prophase",
+      "expectedImageFile": "mitosis/mi-01.png",
+      "sourceUpload": "hk2.png",
+      "renderMethod": "user-provided-photo-unmodified",
+      "imageSha256": "7ee70b2ae6a40ae46617691076ad6eac1ce92b5504ef2e8852d9811359643487",
+      "questions": [
+        {
+          "id": "lab-mitosis-01",
+          "question": "Which stage of mitosis is shown by the central dividing cell?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Prophase",
+            "Metaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "prophase"
+          ],
+          "explanation": "Chromosomes condense as the spindle begins forming; they are not yet aligned at the cell equator.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "mitosis-02",
+      "name": "Metaphase",
+      "expectedImageFile": "mitosis/mi-02.png",
+      "sourceUpload": "hk3.png",
+      "renderMethod": "user-provided-photo-unmodified",
+      "imageSha256": "46beb286051bedd9fb5bcb5d98ac345081d4697d2a7d552cfbda06444673042d",
+      "questions": [
+        {
+          "id": "lab-mitosis-02",
+          "question": "Which stage of mitosis is shown by the central dividing cell?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Prophase",
+            "Metaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "correct": [
+            1
+          ],
+          "typedAnswers": [
+            "metaphase"
+          ],
+          "explanation": "Condensed chromosomes align at the equator of the spindle, forming the metaphase plate.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "mitosis-03",
+      "name": "Anaphase",
+      "expectedImageFile": "mitosis/mi-03.png",
+      "sourceUpload": "jk4.png",
+      "renderMethod": "user-provided-photo-unmodified",
+      "imageSha256": "e8083343220500d373a7e1259482fabea5468727d28a93e700cd3c83bcd0cc27",
+      "questions": [
+        {
+          "id": "lab-mitosis-03",
+          "question": "Which stage of mitosis is shown by the central dividing cell?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Prophase",
+            "Metaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "correct": [
+            2
+          ],
+          "typedAnswers": [
+            "anaphase"
+          ],
+          "explanation": "Sister chromatids separate into two groups moving toward opposite spindle poles.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "mitosis-04",
+      "name": "Telophase",
+      "expectedImageFile": "mitosis/mi-04.png",
+      "sourceUpload": "hk1.png",
+      "renderMethod": "user-provided-photo-unmodified",
+      "imageSha256": "a06d733c85e4549308140c16c0f3fe17129eae4e485d1ce26d113e8e01948f4b",
+      "questions": [
+        {
+          "id": "lab-mitosis-04",
+          "question": "Which stage of mitosis is shown by the central dividing cell?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Prophase",
+            "Metaphase",
+            "Anaphase",
+            "Telophase"
+          ],
+          "correct": [
+            3
+          ],
+          "typedAnswers": [
+            "telophase",
+            "telophase and cytokinesis",
+            "telophase with cytokinesis"
+          ],
+          "explanation": "The chromosome groups have reached opposite ends and a cleavage furrow is dividing the cell as cytokinesis begins.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
