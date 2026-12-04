@@ -16,15 +16,15 @@
           540
         ],
         "tail": [
-          365,
-          475
+          390,
+          450
         ]
       },
-      "imageSha256": "862c4f6f5359b573059c0fa26e6284218f0bdc7fb79b96b0cd9c33f6063c5e55",
+      "imageSha256": "43c7ff02410fca46a5a5037575c087f138ac4ebf2a7da9968c763bf18916e14d",
       "questions": [
         {
           "id": "lab-cell-anatomy-01",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -59,11 +59,11 @@
           660
         ]
       },
-      "imageSha256": "4457d72cf81eae7980614e98285661b64966c44bfc3bc502f00460d30ddb3045",
+      "imageSha256": "42d27271c0c0e91c1338063a40dea8f4b02806a2ef04e96398c06b63c591b440",
       "questions": [
         {
           "id": "lab-cell-anatomy-02",
-          "question": "Identify the structure outlined in red.",
+          "question": "Identify the structure outlined in black.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -96,15 +96,15 @@
           345
         ],
         "tail": [
-          212,
-          280
+          237,
+          255
         ]
       },
-      "imageSha256": "27f4aa1541a7fef0a7f05a8b1bbd96e3f5c171fe3e118426b64a6add9843e67b",
+      "imageSha256": "9ffc9184bd0d39aa32f003cf3edd10da7c8ba045e8670766e10850dceb5080ba",
       "questions": [
         {
           "id": "lab-cell-anatomy-03",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -139,15 +139,15 @@
           454
         ],
         "tail": [
-          314,
-          389
+          339,
+          364
         ]
       },
-      "imageSha256": "cc95f00a929c313358a1c0eb93e8accd9838fea752dc27ddc7d7890da4f679c8",
+      "imageSha256": "62896e9f2edca8f09042c3cf2b6fd1a8069ef93d13aedc8ca56f7588197be4b4",
       "questions": [
         {
           "id": "lab-cell-anatomy-04",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -182,15 +182,15 @@
           227
         ],
         "tail": [
-          372,
-          162
+          397,
+          137
         ]
       },
-      "imageSha256": "3a085bbf223e362181a10b598188bdbea12759a37b2563d6cce06fd5221447e2",
+      "imageSha256": "463c917294bbf0a3817bedb59c1f30e1ffd3ee21e66c7d2710a2a4364f1bcce4",
       "questions": [
         {
           "id": "lab-cell-anatomy-05",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -226,15 +226,15 @@
           320
         ],
         "tail": [
-          502,
-          255
+          527,
+          230
         ]
       },
-      "imageSha256": "1483306bae27d423aac770239dfa2721e1810ab82b0964b521594c2825fff282",
+      "imageSha256": "910f621f3d8f309536c378a3900eed2b30608cd23a6fff60f5cc0169866e9da1",
       "questions": [
         {
           "id": "lab-cell-anatomy-06",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -268,15 +268,15 @@
           254
         ],
         "tail": [
-          524,
-          189
+          549,
+          164
         ]
       },
-      "imageSha256": "9a19469b1292e66418da7260819d81638124e578cffe00684edf8196cb5f0d94",
+      "imageSha256": "66e66a00dfc9b7dd1be125d48c5ed9b567c4fef267a8e6fc6e58b15a05b7453e",
       "questions": [
         {
           "id": "lab-cell-anatomy-07",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -310,15 +310,15 @@
           390
         ],
         "tail": [
-          698,
-          325
+          678,
+          300
         ]
       },
-      "imageSha256": "c9ee41539bc42a106464799fba71efe5ee2dcc5a90ffc548454c89cb6cce3b85",
+      "imageSha256": "e1cfd0b8e1ed5f7dc5e2e02a03c2f7c3d126c798ac6e4442963ea646d779bda2",
       "questions": [
         {
           "id": "lab-cell-anatomy-08",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -353,15 +353,15 @@
           111
         ],
         "tail": [
-          407,
-          46
+          432,
+          21
         ]
       },
-      "imageSha256": "35c5e3f97b8e8a2017b662b1aac1e48fe9d90f96f3e9f925b2bdad5ba900f9c1",
+      "imageSha256": "5ff59c0358287d4a57a845b5f5bcd632d4457fa2027d49e229a1a16153e9245a",
       "questions": [
         {
           "id": "lab-cell-anatomy-09",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -395,15 +395,15 @@
           505
         ],
         "tail": [
-          428,
-          440
+          453,
+          415
         ]
       },
-      "imageSha256": "e97d2b5ae0b03a9187fc5e221c107175f904f53c0483f7d8ff52cf3b2c336ce4",
+      "imageSha256": "afc5603c03a226a7a30fba02b3546a75f785bee0c5036771c4a0a39db186fdcd",
       "questions": [
         {
           "id": "lab-cell-anatomy-10",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -436,15 +436,15 @@
           633
         ],
         "tail": [
-          359,
-          568
+          384,
+          543
         ]
       },
-      "imageSha256": "9ab86a29886de1725bdcbcb0f5bf1ca186d003c1bcbe92d3ff2756bec9f7575a",
+      "imageSha256": "4edb192111e0caf5b4a4e6a17f6f181a5f8f54ce7ff50dfa0382f098e1a5aaa7",
       "questions": [
         {
           "id": "lab-cell-anatomy-11",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -478,15 +478,15 @@
           433
         ],
         "tail": [
-          451,
-          368
+          476,
+          343
         ]
       },
-      "imageSha256": "1259a0055b77c234be5b714293045c6b344d9d0962895ea0780efdcf317a2daf",
+      "imageSha256": "0bf81cf7bf9952a49c79586dd5747e1817c57bd660a9bbac0710a8c2b727813f",
       "questions": [
         {
           "id": "lab-cell-anatomy-12",
-          "question": "Identify the structure indicated by the red arrow.",
+          "question": "Identify the structure indicated by the large black arrow.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
