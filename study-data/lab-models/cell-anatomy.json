@@ -1,0 +1,512 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Cells",
+  "modelGroup": "3D Anatomy of the Cell Model",
+  "models": [
+    {
+      "id": "cell-anatomy-01",
+      "name": "Chromatin",
+      "expectedImageFile": "cell-anatomy/ca-01.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          300,
+          540
+        ],
+        "tail": [
+          365,
+          475
+        ]
+      },
+      "imageSha256": "1f33df5f01940b22cd9ffb3398d6379559f9cf391aa87cf9055935d1562988d4",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-01",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum",
+            "Rough endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "chromatin"
+          ],
+          "explanation": "DNA and proteins that make up chromosomes.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-02",
+      "name": "Nucleus",
+      "expectedImageFile": "cell-anatomy/ca-02.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "ellipse",
+        "bounds": [
+          233,
+          421,
+          478,
+          660
+        ]
+      },
+      "imageSha256": "7f73ff86917d71d14380db6ffbb0c65c166baa3d6810ea446b7ddd53b8687624",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-02",
+          "question": "Identify the structure outlined in cyan.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nucleus",
+            "Chromatin",
+            "Smooth endoplasmic reticulum",
+            "Rough endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nucleus"
+          ],
+          "explanation": "The nucleus contains DNA and regulates gene expression and cell activities.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-03",
+      "name": "Smooth endoplasmic reticulum",
+      "expectedImageFile": "cell-anatomy/ca-03.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          147,
+          345
+        ],
+        "tail": [
+          212,
+          280
+        ]
+      },
+      "imageSha256": "520c777521cec1ae35f2dd0c9130ffadb82d77173b2200e508640e20b613548f",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-03",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Smooth endoplasmic reticulum",
+            "Chromatin",
+            "Nucleus",
+            "Rough endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "smooth endoplasmic reticulum",
+            "smooth er",
+            "ser"
+          ],
+          "explanation": "Smooth endoplasmic reticulum synthesizes lipids, helps detoxify substances, and stores calcium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-04",
+      "name": "Rough endoplasmic reticulum",
+      "expectedImageFile": "cell-anatomy/ca-04.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          249,
+          454
+        ],
+        "tail": [
+          314,
+          389
+        ]
+      },
+      "imageSha256": "abb39be82d60baa3193110707b8472ea2a722575935c28dff60350e9ba6461d8",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-04",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Rough endoplasmic reticulum",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "rough endoplasmic reticulum",
+            "rough er",
+            "rer"
+          ],
+          "explanation": "Ribosomes on rough endoplasmic reticulum synthesize proteins; the ER helps fold and process proteins for secretion or membranes.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-05",
+      "name": "Golgi apparatus",
+      "expectedImageFile": "cell-anatomy/ca-05.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          307,
+          227
+        ],
+        "tail": [
+          372,
+          162
+        ]
+      },
+      "imageSha256": "cc16a27cc8984c23ad81ab86377c2d72328f90f42d92813896b9e48b7acd41a8",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-05",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Golgi apparatus",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "golgi apparatus",
+            "golgi body",
+            "golgi complex",
+            "golgi"
+          ],
+          "explanation": "The Golgi apparatus modifies, sorts, and packages proteins and lipids for transport.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-06",
+      "name": "Centrioles",
+      "expectedImageFile": "cell-anatomy/ca-06.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          437,
+          320
+        ],
+        "tail": [
+          502,
+          255
+        ]
+      },
+      "imageSha256": "63c389931e8a78b52ff5c7d13e3a2469a57c961011483d50e5e6c7c201b55846",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-06",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Centrioles",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "centrioles",
+            "centriole"
+          ],
+          "explanation": "Centrioles are microtubule structures within the centrosome, which helps organize the spindle during cell division.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-07",
+      "name": "Lysosome",
+      "expectedImageFile": "cell-anatomy/ca-07.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          459,
+          254
+        ],
+        "tail": [
+          524,
+          189
+        ]
+      },
+      "imageSha256": "bef1ba66f6dbb31edb51ebc80ed38e55a6c2d0e6643d9a38cfba9d6ec6865260",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-07",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lysosome",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lysosome",
+            "lysosomes"
+          ],
+          "explanation": "Lysosomes break down waste, damaged cell components, and foreign material.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-08",
+      "name": "Plasma membrane",
+      "expectedImageFile": "cell-anatomy/ca-08.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          773,
+          390
+        ],
+        "tail": [
+          698,
+          325
+        ]
+      },
+      "imageSha256": "2af4ccf9154f80f677f6cdff317ca992bdd4f7be40296938467ac206cd4b293e",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-08",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Plasma membrane",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "plasma membrane",
+            "cell membrane",
+            "plasmalemma"
+          ],
+          "explanation": "The plasma membrane selectively controls what enters and leaves the cell.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-09",
+      "name": "Mitochondria",
+      "expectedImageFile": "cell-anatomy/ca-09.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          342,
+          111
+        ],
+        "tail": [
+          407,
+          46
+        ]
+      },
+      "imageSha256": "ca339c06b9e7ac1c9be58b3960596fdd9cd3dc5f307ff60374d7c8ff3d792be0",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-09",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mitochondria",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mitochondria",
+            "mitochondrion"
+          ],
+          "explanation": "Mitochondria generate most cellular ATP through aerobic respiration.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-10",
+      "name": "Nucleolus",
+      "expectedImageFile": "cell-anatomy/ca-10.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          363,
+          505
+        ],
+        "tail": [
+          428,
+          440
+        ]
+      },
+      "imageSha256": "affd03efb4ea007cf2d06099f3b812d16554f199124ef740214cf972494f8e3f",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-10",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nucleolus",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nucleolus"
+          ],
+          "explanation": "The nucleolus produces rRNA and assembles ribosomal subunits.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-11",
+      "name": "Nuclear envelope",
+      "expectedImageFile": "cell-anatomy/ca-11.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          294,
+          633
+        ],
+        "tail": [
+          359,
+          568
+        ]
+      },
+      "imageSha256": "4cc196b507302af9f14fa02456841164b79200fef4536329cf7195fd3c0da5f3",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-11",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nuclear envelope",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nuclear envelope",
+            "nuclear membrane"
+          ],
+          "explanation": "The nuclear envelope is the double membrane surrounding the nucleus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cell-anatomy-12",
+      "name": "Nuclear pores",
+      "expectedImageFile": "cell-anatomy/ca-12.png",
+      "sourceUpload": "234.jpg",
+      "renderMethod": "original-photo-marker-overlay",
+      "annotation": {
+        "kind": "arrow",
+        "tip": [
+          386,
+          433
+        ],
+        "tail": [
+          451,
+          368
+        ]
+      },
+      "imageSha256": "aac4c947d846ba3b2e1f3e549d410cd355a9a59e21a89c6c89d5346df635694c",
+      "questions": [
+        {
+          "id": "lab-cell-anatomy-12",
+          "question": "Identify the structure indicated by the cyan arrow.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nuclear pores",
+            "Chromatin",
+            "Nucleus",
+            "Smooth endoplasmic reticulum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nuclear pores",
+            "nuclear pore",
+            "nuclear pore complex"
+          ],
+          "explanation": "Nuclear pores are protein-lined openings that regulate transport between the nucleus and cytoplasm.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
