@@ -1,0 +1,626 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Bones",
+  "modelGroup": "3D Parts of the Long Bone",
+  "source": "Original user-supplied long bone model photo. Location guide follows the second screenshot; arrows mark structures and brackets mark bone regions. Full native framing retained.",
+  "sourceImageFile": "long-bone-parts/original.png",
+  "sourceImageSha256": "e28bcb16932d42f062b1ffe909e2fdd05a528efa168229ee8f6ca70cd4ed51d8",
+  "sourceImageSize": [
+    1024,
+    1024
+  ],
+  "models": [
+    {
+      "id": "long-bone-parts-01",
+      "name": "Epiphyseal line",
+      "expectedImageFile": "long-bone-parts/lb-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "a83075945c67863074648ab9e90e0849273d2872715ffb2d2f5255ef3cf4b5ef",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          689,
+          60
+        ],
+        "tail": [
+          825,
+          25
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Epiphyseal line",
+            "Spongy bone",
+            "Articular cartilage",
+            "Red bone marrow"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "epiphyseal line",
+            "epiphyseal scar"
+          ],
+          "explanation": "The epiphyseal line is the remnant of the growth plate after longitudinal growth ends.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-02",
+      "name": "Spongy bone",
+      "expectedImageFile": "long-bone-parts/lb-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9434d026075eef6a49acf0519c2d984d4bccae88e53875beed47f3cfd324fe50",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          653,
+          91
+        ],
+        "tail": [
+          867,
+          134
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spongy bone",
+            "Epiphyseal line",
+            "Articular cartilage",
+            "Red bone marrow"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "spongy bone",
+            "cancellous bone",
+            "trabecular bone"
+          ],
+          "explanation": "Spongy bone consists of a network of trabeculae with marrow spaces between them.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-03",
+      "name": "Articular cartilage",
+      "expectedImageFile": "long-bone-parts/lb-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "ec061b53a2694c61c221c5b75f9095d7a8a9a370ad9148c5bd859bee9b6522e4",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          763,
+          61
+        ],
+        "tail": [
+          884,
+          59
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Articular cartilage",
+            "Epiphyseal line",
+            "Spongy bone",
+            "Red bone marrow"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "articular cartilage",
+            "hyaline articular cartilage"
+          ],
+          "explanation": "Articular cartilage covers the joint surface of an epiphysis and reduces friction.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-04",
+      "name": "Red bone marrow",
+      "expectedImageFile": "long-bone-parts/lb-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "951797789a4c6c546e8e5f44a7114021dd47ed8087cda3e9e9c828511b33b854",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          604,
+          122
+        ],
+        "tail": [
+          454,
+          84
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Red bone marrow",
+            "Epiphyseal line",
+            "Spongy bone",
+            "Articular cartilage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "red bone marrow",
+            "red marrow"
+          ],
+          "explanation": "Red bone marrow occupies spaces within spongy bone and produces blood cells.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-05",
+      "name": "Periosteum",
+      "expectedImageFile": "long-bone-parts/lb-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "47e0074876b696ed44f4c9b0c3e7f2bc47ee2f3d8c71193762b2497bbea3f2eb",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          447,
+          451
+        ],
+        "tail": [
+          313,
+          395
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Periosteum",
+            "Epiphyseal line",
+            "Spongy bone",
+            "Articular cartilage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "periosteum"
+          ],
+          "explanation": "The periosteum is the connective tissue covering the outer bone surface except at articular cartilage. The pointer marks the peeled-back covering.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-06",
+      "name": "Compact bone",
+      "expectedImageFile": "long-bone-parts/lb-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "47a9d09d657ccef11e61ad51d468d9b76f3ddc7866c42db43f3b110ab56b9b00",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          520,
+          493
+        ],
+        "tail": [
+          638,
+          473
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Compact bone",
+            "Epiphyseal line",
+            "Spongy bone",
+            "Articular cartilage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "compact bone",
+            "cortical bone"
+          ],
+          "explanation": "Compact bone forms the dense outer wall of the bone; the pointer marks the exposed shaft wall.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-07",
+      "name": "Yellow bone marrow",
+      "expectedImageFile": "long-bone-parts/lb-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "0fcfb46592487cd9f2c75d7faad7a69352c8a5646f180798bb692c2e4e35414e",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          480,
+          571
+        ],
+        "tail": [
+          638,
+          579
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Yellow bone marrow",
+            "Epiphyseal line",
+            "Spongy bone",
+            "Articular cartilage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "yellow bone marrow",
+            "yellow marrow"
+          ],
+          "explanation": "Yellow bone marrow is rich in fat and occupies the medullary cavity in the adult shaft.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-08",
+      "name": "Endosteum",
+      "expectedImageFile": "long-bone-parts/lb-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "28d5ed01351afc982da0425fbb5fbd8f2f466030f43b7955429a787f9332bd6d",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          455,
+          545
+        ],
+        "tail": [
+          322,
+          522
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Endosteum",
+            "Epiphyseal line",
+            "Spongy bone",
+            "Articular cartilage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "endosteum"
+          ],
+          "explanation": "The endosteum is the thin membrane lining the medullary cavity and internal bone surfaces.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-09",
+      "name": "Distal epiphysis",
+      "expectedImageFile": "long-bone-parts/lb-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "1d43e8a356d0e848c8417c3193bd6f10c7e5ff223f521420d446ea0b54c97f88",
+      "annotation": {
+        "kind": "bracket",
+        "points": [
+          [
+            551,
+            726
+          ],
+          [
+            578,
+            735
+          ],
+          [
+            543,
+            862
+          ],
+          [
+            515,
+            853
+          ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-09",
+          "question": "Which region is indicated by the cyan bracket?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal epiphysis",
+            "Diaphysis",
+            "Proximal epiphysis",
+            "Epiphyseal line"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "distal epiphysis"
+          ],
+          "explanation": "The distal epiphysis is the expanded end farthest from the trunk.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-10",
+      "name": "Diaphysis",
+      "expectedImageFile": "long-bone-parts/lb-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2236dbf1d0256954b4362b91faa499474b25fb09f828ed8f64cf4c59e299a04c",
+      "annotation": {
+        "kind": "bracket",
+        "points": [
+          [
+            679,
+            210
+          ],
+          [
+            708,
+            220
+          ],
+          [
+            575,
+            707
+          ],
+          [
+            546,
+            697
+          ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-10",
+          "question": "Which region is indicated by the cyan bracket?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Diaphysis",
+            "Distal epiphysis",
+            "Proximal epiphysis",
+            "Epiphyseal line"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "diaphysis",
+            "shaft",
+            "shaft of long bone",
+            "bone shaft"
+          ],
+          "explanation": "The diaphysis is the shaft between the expanded ends.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "long-bone-parts-11",
+      "name": "Proximal epiphysis",
+      "expectedImageFile": "long-bone-parts/lb-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "51100e40038e5ebb7ac5f079d89821e2a82e39d73debc2682a5478ec21ab7204",
+      "annotation": {
+        "kind": "bracket",
+        "points": [
+          [
+            783,
+            84
+          ],
+          [
+            810,
+            93
+          ],
+          [
+            708,
+            198
+          ],
+          [
+            680,
+            189
+          ]
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-long-bone-parts-11",
+          "question": "Which region is indicated by the cyan bracket?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Proximal epiphysis",
+            "Distal epiphysis",
+            "Diaphysis",
+            "Epiphyseal line"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "proximal epiphysis"
+          ],
+          "explanation": "The proximal epiphysis is the expanded end nearest the trunk.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}

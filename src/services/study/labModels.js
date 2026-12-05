@@ -51,6 +51,7 @@ export const LAB_SETS = [
     { id: 'carpals-pelvic-girdle', title: 'Carpals, and Pelvic girdle', category: 'bones', showStructureList: true, models: loadModels('carpals-pelvic-girdle.json') },
     { id: 'upper-limb-bones', title: 'Clavicle, Scapula, Humerus, Radius and Ulna', category: 'bones', showStructureList: true, models: loadModels('upper-limb-bones.json') },
     { id: 'vertebrae-spine', title: 'Vertebrae, and Spine', category: 'bones', showStructureList: true, models: loadModels('vertebrae-spine.json') },
+    { id: 'long-bone-parts', title: '3D Parts of the Long Bone', category: 'bones', showStructureList: true, sharedPhoto: true, models: loadModels('long-bone-parts.json') },
     { id: 'femur-tibia-fibula-foot', title: 'Femur, Tibia & Fibula, and Foot', category: 'bones', showStructureList: true, models: loadModels('femur-tibia-fibula-foot.json') },
     { id: 'head-bones-fetal-skull', title: 'Bones of the Head + Fetal Skull', category: 'bones', showStructureList: true, pendingStructures: ['Posterior fontanelle'], models: loadModels('head-bones-fetal-skull.json') },
     { id: 'olfactory-system', title: '3D Olfactory System Model', category: 'special-senses', showStructureList: true, sharedPhoto: true, models: loadModels('olfactory-system.json') },
