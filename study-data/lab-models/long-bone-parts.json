@@ -176,16 +176,16 @@
       "expectedImageFile": "long-bone-parts/lb-04.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "951797789a4c6c546e8e5f44a7114021dd47ed8087cda3e9e9c828511b33b854",
+      "imageSha256": "1e492fc5b769eb2d5686bb09708b23fcf41931ea4cc2018b08992a5dac145648",
       "annotation": {
         "kind": "arrow",
         "target": [
-          604,
-          122
+          716,
+          31
         ],
         "tail": [
-          454,
-          84
+          576,
+          10
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -387,16 +387,16 @@
       "expectedImageFile": "long-bone-parts/lb-08.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "28d5ed01351afc982da0425fbb5fbd8f2f466030f43b7955429a787f9332bd6d",
+      "imageSha256": "f95d9b5d8e7e844ab50e14db777164b58954306bf2b11ed41dd5677df0c31888",
       "annotation": {
         "kind": "arrow",
         "target": [
-          455,
-          545
+          511,
+          558
         ],
         "tail": [
-          322,
-          522
+          694,
+          620
         ],
         "color": "#00ffff",
         "outline": "#051b26"
