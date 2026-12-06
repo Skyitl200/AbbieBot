@@ -1,0 +1,668 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Microscopy",
+  "modelGroup": "Anatomy of the Compound Microscope",
+  "source": "Original user-provided ie12.jpg. Markers follow the supplied screenshot and preserve the full photo.",
+  "sourceImageFile": "compound-microscope/original.jpg",
+  "sourceImageSha256": "fef1a857ce00421175e5ae5df05e8dcc6fc7c34cd0649f535e78d48792f5fe38",
+  "sourceImageSize": [
+    768,
+    1024
+  ],
+  "referenceNotes": [
+    "Collector lens is identified at its illuminator opening; diaphragm and condenser are indicated beneath the stage."
+  ],
+  "models": [
+    {
+      "id": "compound-microscope-01",
+      "name": "Ocular lens",
+      "expectedImageFile": "compound-microscope/cm-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "38d375948379504d696d4e2144798d9b5da73d56a6099dba3f0353f3caf64e7a",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          31,
+          148
+        ],
+        "tail": [
+          189,
+          61
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens",
+            "Stage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ocular lens",
+            "ocular lenses",
+            "eyepiece",
+            "eyepieces"
+          ],
+          "explanation": "The two ocular lenses at the top of the binocular microscope magnify the image formed by the objective.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-02",
+      "name": "Revolving nosepiece",
+      "expectedImageFile": "compound-microscope/cm-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "fc1182932a6f01a940c23adb87d55544f51c116d62424150bb33281b86e51118",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          376,
+          451
+        ],
+        "tail": [
+          543,
+          326
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Revolving nosepiece",
+            "Ocular lens",
+            "Objective lens",
+            "Stage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "revolving nosepiece",
+            "revolving nose piece",
+            "nosepiece",
+            "nose piece",
+            "turret"
+          ],
+          "explanation": "Holds the objective lenses and rotates to change from one objective to another.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-03",
+      "name": "Objective lens",
+      "expectedImageFile": "compound-microscope/cm-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "93b139e2544e02a93e7138232fe963ba9363b14da9b80c059c3d182e806c50f2",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          443,
+          475
+        ],
+        "tail": [
+          543,
+          410
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Objective lens",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Stage"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "objective lens",
+            "objective lenses",
+            "objective"
+          ],
+          "explanation": "The objective lenses attached to the revolving nosepiece provide different magnifications of the specimen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-04",
+      "name": "Stage",
+      "expectedImageFile": "compound-microscope/cm-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b9368051f77fa51b66cae42194976966b167e8a156a02d2e52eefbb904543394",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          386,
+          578
+        ],
+        "tail": [
+          179,
+          538
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Stage",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "stage",
+            "microscope stage"
+          ],
+          "explanation": "The flat platform that supports the slide or specimen container.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-05",
+      "name": "Mechanical stage",
+      "expectedImageFile": "compound-microscope/cm-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "a007dee771fa54ae90b8a0f603ada640319a84e31a015eb8955f02817308a9fc",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          472,
+          529
+        ],
+        "tail": [
+          581,
+          470
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mechanical stage",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mechanical stage",
+            "mechanical stage assembly"
+          ],
+          "explanation": "Holds the slide and moves it back and forth and side to side for precise positioning.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-06",
+      "name": "Iris diaphragm",
+      "expectedImageFile": "compound-microscope/cm-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e3d45f5297fa3591291394ccba4e38fa773846438fee5e3b92e167d6273b3c53",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          375,
+          655
+        ],
+        "tail": [
+          189,
+          650
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Iris diaphragm",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "iris diaphragm",
+            "iris",
+            "aperture diaphragm",
+            "condenser iris diaphragm"
+          ],
+          "explanation": "Adjusts the aperture of the light cone passing through the specimen, affecting contrast and resolution. The pointer indicates the control beneath the stage.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-07",
+      "name": "Coarse adjustment",
+      "expectedImageFile": "compound-microscope/cm-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "05b03d0d01b066315d0ae177bf28bed4b8f176dc4da1decd5448baf2158dbd57",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          598,
+          728
+        ],
+        "tail": [
+          717,
+          676
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coarse adjustment",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "coarse adjustment",
+            "coarse adjustment knob",
+            "coarse focus",
+            "coarse focus knob"
+          ],
+          "explanation": "Moves the stage rapidly through larger distances for rough focusing.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-08",
+      "name": "Fine adjustment",
+      "expectedImageFile": "compound-microscope/cm-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "20fd6c8ba5bf7e61fb361f26f2cea0e192381ec1a74606801ffcb4996d23331f",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          635,
+          767
+        ],
+        "tail": [
+          725,
+          825
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fine adjustment",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "fine adjustment",
+            "fine adjustment knob",
+            "fine focus",
+            "fine focus knob"
+          ],
+          "explanation": "Moves the stage slowly through small distances for precise focusing.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-09",
+      "name": "Condenser",
+      "expectedImageFile": "compound-microscope/cm-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7a36cc53877c1d4aa01a19cd924b15d1a795fb52660a29d16529193e4dbd05d5",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          425,
+          648
+        ],
+        "tail": [
+          584,
+          679
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-09",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Condenser",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "condenser",
+            "condenser lens"
+          ],
+          "explanation": "The optical assembly beneath the stage that concentrates light on the specimen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-10",
+      "name": "Light intensity knob",
+      "expectedImageFile": "compound-microscope/cm-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "317ac168e757cf2b893594c203ef932b226d3ce8823f763ec9a266f9b4bc9cd3",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          605,
+          631
+        ],
+        "tail": [
+          721,
+          582
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-10",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Light intensity knob",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "light intensity knob",
+            "light intensity control",
+            "brightness knob",
+            "brightness control",
+            "rheostat"
+          ],
+          "explanation": "Changes the brightness of the illumination source.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-11",
+      "name": "Base",
+      "expectedImageFile": "compound-microscope/cm-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "309cfab5d6bd6f803b5d211bcfd5927053db3a79462ccb5f590660cd463f40c2",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          434,
+          864
+        ],
+        "tail": [
+          215,
+          916
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-11",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Base",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "base",
+            "microscope base"
+          ],
+          "explanation": "The bottom support of the microscope; it houses the illumination components.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "compound-microscope-12",
+      "name": "Collector lens",
+      "expectedImageFile": "compound-microscope/cm-12.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "a6989ef2df34e23e0eece7157300e8687775d300da5727e8f311de572103f7df",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          359,
+          687
+        ],
+        "tail": [
+          174,
+          758
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-compound-microscope-12",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Collector lens",
+            "Ocular lens",
+            "Revolving nosepiece",
+            "Objective lens"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "collector lens",
+            "collector"
+          ],
+          "explanation": "The collector lens in the illuminator directs light from the source toward the condenser for even specimen illumination. The pointer marks the illuminator lens opening in the base.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
