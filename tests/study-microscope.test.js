@@ -8,10 +8,10 @@ import { enabledQuestions } from '../src/services/study/questionPreferences.js';
 const id='compound-microscope';
 const data=JSON.parse(readFileSync(new URL('../study-data/lab-models/compound-microscope.json',import.meta.url)));
 test('microscope has all twelve parts, functions, both modes and personal selections',()=>{
- const set=LAB_SETS.find(s=>s.id===id);assert.equal(set.category,'microscopy');assert.equal(set.title,'Anatomy of the Compound Microscope');
- assert.ok(LAB_CATEGORIES.some(c=>c.title==='Microscopy'));
+ const set=LAB_SETS.find(s=>s.id===id);assert.equal(set.category,'histology');assert.equal(set.title,'Anatomy of the Compound Microscope');
+ assert.ok(LAB_CATEGORIES.some(c=>c.title==='Microscope and Histology'));
  assert.deepEqual(set.models.map(m=>m.name),['Ocular lens','Revolving nosepiece','Objective lens','Stage','Mechanical stage','Iris diaphragm','Coarse adjustment','Fine adjustment','Condenser','Light intensity knob','Base','Collector lens']);
- assert.ok(labModelsMessage('u','microscopy').components[0].toJSON().components[0].options.some(o=>o.value===id));
+ assert.ok(labModelsMessage('u','histology').components[0].toJSON().components[0].options.some(o=>o.value===id));
  assert.ok(labModeMessage('u',id).components.flatMap(r=>r.toJSON().components).some(b=>b.custom_id===`study:configurelab:u:${id}`));
  for(const mode of ['typed','multiple_choice']){const qs=labQuestions(id,mode);assert.equal(qs.length,12);
  for(const q of qs){assert.ok(labModelImage(q));assert.ok(q.explanation.length>30);if(mode==='typed')for(const a of q.answers)assert.ok(gradeQuestion(q,a));else{assert.equal(new Set(q.options).size,4);assert.equal(q.options[q.correct[0]],q.modelName);}}
