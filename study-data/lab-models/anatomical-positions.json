@@ -1,0 +1,3033 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Anatomical Terminology",
+  "modelGroup": "Anatomical Positions",
+  "source": "67 user-supplied mm images and pasted vocabulary. Original marked images preserved without cropping, zooming or added labels.",
+  "referenceNotes": [
+    "Corrected orbital definition to eye area and otic to ear area.",
+    "Normalized sagittal, mediastinum and otic spelling.",
+    "Quadrants use the subject\u2019s anatomical left and right.",
+    "Proximal refers to distance from attachment or origin."
+  ],
+  "models": [
+    {
+      "id": "anatomical-positions-01",
+      "name": "Median plane",
+      "expectedImageFile": "anatomical-positions/ap-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm1.jpg",
+      "sourceImageSize": [
+        451,
+        869
+      ],
+      "imageSha256": "4cc86e0cad05042738e5c96961e88df8cd83f83bdc5aacaa7fa87ecdaa0ca7e6",
+      "view": {
+        "crop": [
+          0,
+          0,
+          451,
+          869
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-01",
+          "question": "Which plane is indicated in the image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Median plane",
+            "Sagittal plane",
+            "Oblique plane",
+            "Anatomical position"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "median plane",
+            "midsagittal plane",
+            "median",
+            "midsagittal"
+          ],
+          "explanation": "The median (midsagittal) plane divides the body into equal right and left halves.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-02",
+      "name": "Frontal plane",
+      "expectedImageFile": "anatomical-positions/ap-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm2.jpg",
+      "sourceImageSize": [
+        276,
+        880
+      ],
+      "imageSha256": "e5098f4ed6a66a2aad49d4c565a8c6c2fd0bc03e912de961aedb05e765080104",
+      "view": {
+        "crop": [
+          0,
+          0,
+          276,
+          880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-02",
+          "question": "Which plane is indicated in the image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Frontal plane",
+            "Oblique plane",
+            "Anatomical position",
+            "Transverse plane"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "frontal plane",
+            "coronal plane",
+            "frontal",
+            "coronal"
+          ],
+          "explanation": "The frontal (coronal) plane divides the body into anterior and posterior portions.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-03",
+      "name": "Sagittal plane",
+      "expectedImageFile": "anatomical-positions/ap-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm3.jpg",
+      "sourceImageSize": [
+        387,
+        851
+      ],
+      "imageSha256": "c466c9170584771684d0282fa44f9eaacffe6dfb1040a533ff77fbce24b1164e",
+      "view": {
+        "crop": [
+          0,
+          0,
+          387,
+          851
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-03",
+          "question": "Which plane is indicated in the image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sagittal plane",
+            "Anatomical position",
+            "Transverse plane",
+            "Median plane"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sagittal plane",
+            "sagittal",
+            "saggital plane"
+          ],
+          "explanation": "A sagittal plane divides the body into right and left portions; only the median plane divides it into equal halves.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-04",
+      "name": "Oblique plane",
+      "expectedImageFile": "anatomical-positions/ap-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm4.jpg",
+      "sourceImageSize": [
+        751,
+        853
+      ],
+      "imageSha256": "de1e74ac9b8ec17b678481979c61b9ea41c5f13b393564bc4c5138660b5447c8",
+      "view": {
+        "crop": [
+          0,
+          0,
+          751,
+          853
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-04",
+          "question": "Which plane is indicated in the image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Oblique plane",
+            "Transverse plane",
+            "Median plane",
+            "Frontal plane"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "oblique plane",
+            "oblique"
+          ],
+          "explanation": "divides the body at an angle",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-05",
+      "name": "Anatomical position",
+      "expectedImageFile": "anatomical-positions/ap-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm5.jpg",
+      "sourceImageSize": [
+        425,
+        877
+      ],
+      "imageSha256": "a03f9f929805066f57ec9ba425ce84a14a0250f7cf0e1d61610c3f4997acc387",
+      "view": {
+        "crop": [
+          0,
+          0,
+          425,
+          877
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-05",
+          "question": "Which body position is shown?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anatomical position",
+            "Median plane",
+            "Frontal plane",
+            "Sagittal plane"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anatomical position"
+          ],
+          "explanation": "standing upright, facing forward, arms at the sides, palms facing forward, and feet pointing forward.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-06",
+      "name": "Transverse plane",
+      "expectedImageFile": "anatomical-positions/ap-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm6.jpg",
+      "sourceImageSize": [
+        801,
+        863
+      ],
+      "imageSha256": "9a3aa176a6d12f3c234b1ef7bb468bd70b5f6cc413fb9114b9763f0ab5af6119",
+      "view": {
+        "crop": [
+          0,
+          0,
+          801,
+          863
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-06",
+          "question": "Which plane is indicated in the image?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Transverse plane",
+            "Frontal plane",
+            "Sagittal plane",
+            "Oblique plane"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "transverse plane",
+            "horizontal plane",
+            "axial plane",
+            "transverse"
+          ],
+          "explanation": "Divides body into upper and lower sections",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-07",
+      "name": "Anterior",
+      "expectedImageFile": "anatomical-positions/ap-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm7.jpg",
+      "sourceImageSize": [
+        327,
+        875
+      ],
+      "imageSha256": "63e7fe169e14b029282fbc060f803c233834e3e890c42b8beb30539d04fc34e5",
+      "view": {
+        "crop": [
+          0,
+          0,
+          327,
+          875
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-07",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior",
+            "Superior",
+            "Inferior",
+            "Posterior"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior",
+            "ventral"
+          ],
+          "explanation": "toward the front of the body or in front of another structure",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-08",
+      "name": "Posterior",
+      "expectedImageFile": "anatomical-positions/ap-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm8.jpg",
+      "sourceImageSize": [
+        309,
+        867
+      ],
+      "imageSha256": "ff156c60d1842394925bbaaa5f69db8a75dd3f662c5a073732c13036ba9ad0d7",
+      "view": {
+        "crop": [
+          0,
+          0,
+          309,
+          867
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-08",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior",
+            "Inferior",
+            "Anterior",
+            "Distal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior",
+            "dorsal"
+          ],
+          "explanation": "back side of the anatomical body",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-09",
+      "name": "Distal",
+      "expectedImageFile": "anatomical-positions/ap-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm9.jpg",
+      "sourceImageSize": [
+        393,
+        873
+      ],
+      "imageSha256": "2d868603c1a4b1726f5e3ec9690735d5aa63edf4b661b06b0c7bab3ee13db073",
+      "view": {
+        "crop": [
+          0,
+          0,
+          393,
+          873
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-09",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal",
+            "Anterior",
+            "Posterior",
+            "Proximal"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "distal"
+          ],
+          "explanation": "farther away from the point where a limb attaches to the body",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-10",
+      "name": "Proximal",
+      "expectedImageFile": "anatomical-positions/ap-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm10.jpg",
+      "sourceImageSize": [
+        387,
+        879
+      ],
+      "imageSha256": "6e27c297a6429eb6dae8eefed9556457e694b623781f16fcfb6ff93d4d69e65a",
+      "view": {
+        "crop": [
+          0,
+          0,
+          387,
+          879
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-10",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Proximal",
+            "Posterior",
+            "Distal",
+            "Lateral"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "proximal"
+          ],
+          "explanation": "Proximal means nearer the point of limb attachment or origin.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-11",
+      "name": "Lateral",
+      "expectedImageFile": "anatomical-positions/ap-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm11.jpg",
+      "sourceImageSize": [
+        437,
+        879
+      ],
+      "imageSha256": "71dbe1c69af472b91133929307ce18b36463dd34ba938924b5c703d657e37015",
+      "view": {
+        "crop": [
+          0,
+          0,
+          437,
+          879
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-11",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral",
+            "Distal",
+            "Proximal",
+            "Medial"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral"
+          ],
+          "explanation": "away from the midline of the body",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-12",
+      "name": "Medial",
+      "expectedImageFile": "anatomical-positions/ap-12.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm12.png",
+      "sourceImageSize": [
+        855,
+        1024
+      ],
+      "imageSha256": "b636b6044647dd8c0be741076e122fb7f10d2f38010431431e267c87c9ffa8a6",
+      "view": {
+        "crop": [
+          0,
+          0,
+          855,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-12",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial",
+            "Proximal",
+            "Lateral",
+            "Deep"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial"
+          ],
+          "explanation": "closer to the body's midline",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-13",
+      "name": "Deep",
+      "expectedImageFile": "anatomical-positions/ap-13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm13.jpg",
+      "sourceImageSize": [
+        303,
+        871
+      ],
+      "imageSha256": "6d6cd45366db287e939790f1af19e2273736edadafa48d8f216862c06224a57b",
+      "view": {
+        "crop": [
+          0,
+          0,
+          303,
+          871
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-13",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deep",
+            "Lateral",
+            "Medial",
+            "Superficial"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deep"
+          ],
+          "explanation": "Deep means farther from the body surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-14",
+      "name": "Superficial",
+      "expectedImageFile": "anatomical-positions/ap-14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm14.jpg",
+      "sourceImageSize": [
+        287,
+        861
+      ],
+      "imageSha256": "b3ef164ef26fda83505d1d9e5095f054448e63164fa986116acf481a11b8e014",
+      "view": {
+        "crop": [
+          0,
+          0,
+          287,
+          861
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-14",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial",
+            "Medial",
+            "Deep",
+            "Superior"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial"
+          ],
+          "explanation": "Superficial means closer to the body surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-15",
+      "name": "Superior",
+      "expectedImageFile": "anatomical-positions/ap-15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm15.jpg",
+      "sourceImageSize": [
+        461,
+        869
+      ],
+      "imageSha256": "51ad0313132f5e46b0d63488d06161c289046b37984656077119e5358ebf8c46",
+      "view": {
+        "crop": [
+          0,
+          0,
+          461,
+          869
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-15",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior",
+            "Deep",
+            "Superficial",
+            "Inferior"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superior"
+          ],
+          "explanation": "a structure higher or closer to the head than another structure",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-16",
+      "name": "Inferior",
+      "expectedImageFile": "anatomical-positions/ap-16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm16.jpg",
+      "sourceImageSize": [
+        437,
+        867
+      ],
+      "imageSha256": "b3fb3634f2b10359fc619cbe9553ae2d8c3b4816ff8729c2132542c6422c8545",
+      "view": {
+        "crop": [
+          0,
+          0,
+          437,
+          867
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-16",
+          "question": "Which directional term is indicated by the arrows?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior",
+            "Superficial",
+            "Superior",
+            "Anterior"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior"
+          ],
+          "explanation": "below or lower than another body part",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-17",
+      "name": "Prone position",
+      "expectedImageFile": "anatomical-positions/ap-17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm17.jpg",
+      "sourceImageSize": [
+        813,
+        397
+      ],
+      "imageSha256": "60519a10061f0286f6cf3729055c8f59f9ef8835b8d989df24be8732a7b5ca39",
+      "view": {
+        "crop": [
+          0,
+          0,
+          813,
+          397
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-17",
+          "question": "Which body position is shown?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Prone position",
+            "Lateral recumbent position",
+            "Supine position",
+            "Anatomical position"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "prone position",
+            "prone"
+          ],
+          "explanation": "body position where a person is lying flat on their stomach with the face downward",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-18",
+      "name": "Supine position",
+      "expectedImageFile": "anatomical-positions/ap-18.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm18.jpg",
+      "sourceImageSize": [
+        827,
+        221
+      ],
+      "imageSha256": "a44eddd446cf1aac8c8ab2b28f8bd87f7d41551fd621cb9acfaeddd07ffe0a24",
+      "view": {
+        "crop": [
+          0,
+          0,
+          827,
+          221
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-18",
+          "question": "Which body position is shown?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Supine position",
+            "Prone position",
+            "Anatomical position",
+            "Lateral recumbent position"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "supine position",
+            "supine"
+          ],
+          "explanation": "Supine means lying on the back, face upward.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-19",
+      "name": "Abdominal cavity",
+      "expectedImageFile": "anatomical-positions/ap-19.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm19.jpg",
+      "sourceImageSize": [
+        847,
+        823
+      ],
+      "imageSha256": "68fa0254e6e0eca87009d1651bddab6a53aae14e9c7103f2dd13f9e98e8b372a",
+      "view": {
+        "crop": [
+          0,
+          0,
+          847,
+          823
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-19",
+          "question": "Which cavity is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal cavity",
+            "Popliteal region",
+            "Pubic region",
+            "Pulmonary cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal cavity"
+          ],
+          "explanation": "the space in your abdomen that holds many of your digestive organs.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-20",
+      "name": "Antebrachial region",
+      "expectedImageFile": "anatomical-positions/ap-20.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm20.jpg",
+      "sourceImageSize": [
+        815,
+        877
+      ],
+      "imageSha256": "3beb19e6f63766b85032afab070fa69040fb6f00c79cbea242f4020937b37c25",
+      "view": {
+        "crop": [
+          0,
+          0,
+          815,
+          877
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-20",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Antebrachial region",
+            "Pubic region",
+            "Pulmonary cavity",
+            "Inguinal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "antebrachial region",
+            "antebrachial"
+          ],
+          "explanation": "forearm, located between the elbow and the wrist",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-21",
+      "name": "Axillary region",
+      "expectedImageFile": "anatomical-positions/ap-21.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm21.jpg",
+      "sourceImageSize": [
+        415,
+        881
+      ],
+      "imageSha256": "9d792485756cca9852dc607b423b593c24bde13326e33e6db095edc00dad0b29",
+      "view": {
+        "crop": [
+          0,
+          0,
+          415,
+          881
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-21",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary region",
+            "Pulmonary cavity",
+            "Inguinal region",
+            "Right lower quadrant"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary region",
+            "axillary"
+          ],
+          "explanation": "relating to or located in the armpit",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-22",
+      "name": "Brachial region",
+      "expectedImageFile": "anatomical-positions/ap-22.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm22.jpg",
+      "sourceImageSize": [
+        831,
+        877
+      ],
+      "imageSha256": "801896fe2af4350ed3d88bdb5600041d59ad03ec1afba41333cdb371bbe48cac",
+      "view": {
+        "crop": [
+          0,
+          0,
+          831,
+          877
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-22",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial region",
+            "Inguinal region",
+            "Right lower quadrant",
+            "Right upper quadrant"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial region",
+            "brachial"
+          ],
+          "explanation": "upper arm, specifically the area between the shoulder and the elbow.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-23",
+      "name": "Buccal region",
+      "expectedImageFile": "anatomical-positions/ap-23.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm23.jpg",
+      "sourceImageSize": [
+        391,
+        869
+      ],
+      "imageSha256": "0b1cbb21a94c5088adaa09386bace05335c15fff8305c7d3109e7b5d2822ea3f",
+      "view": {
+        "crop": [
+          0,
+          0,
+          391,
+          869
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-23",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Buccal region",
+            "Right lower quadrant",
+            "Right upper quadrant",
+            "Temporal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "buccal region",
+            "buccal"
+          ],
+          "explanation": "anatomical area of the face that corresponds to the cheeks",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-24",
+      "name": "Carpal region",
+      "expectedImageFile": "anatomical-positions/ap-24.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm24.jpg",
+      "sourceImageSize": [
+        825,
+        877
+      ],
+      "imageSha256": "317c0a3802ffc958a3ebbf4780c2bf82b8ef3270c1ff6bacfac48c654bc57075",
+      "view": {
+        "crop": [
+          0,
+          0,
+          825,
+          877
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-24",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Carpal region",
+            "Right upper quadrant",
+            "Temporal region",
+            "Thoracic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "carpal region",
+            "carpal"
+          ],
+          "explanation": "The anatomical region of the wrist",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-25",
+      "name": "Cranial cavity",
+      "expectedImageFile": "anatomical-positions/ap-25.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm25.jpg",
+      "sourceImageSize": [
+        835,
+        847
+      ],
+      "imageSha256": "0baa097ac9b217da2c009aa016baf396f874f2813ffc888f43375e13d68a836a",
+      "view": {
+        "crop": [
+          0,
+          0,
+          835,
+          847
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-25",
+          "question": "Which cavity is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cranial cavity",
+            "Temporal region",
+            "Thoracic cavity",
+            "Thoracic region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cranial cavity"
+          ],
+          "explanation": "cavity that holds the brain",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-26",
+      "name": "Cranial region",
+      "expectedImageFile": "anatomical-positions/ap-26.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm26.jpg",
+      "sourceImageSize": [
+        819,
+        883
+      ],
+      "imageSha256": "d8b88624dcaa8115d11e478c7d8cc72120dd0a09c4c5e7a0abe73d2bad40a792",
+      "view": {
+        "crop": [
+          0,
+          0,
+          819,
+          883
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-26",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cranial region",
+            "Thoracic cavity",
+            "Thoracic region",
+            "Umbilical region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cranial region",
+            "cranial"
+          ],
+          "explanation": "The cranial region is the skull area.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-27",
+      "name": "Deltoid region",
+      "expectedImageFile": "anatomical-positions/ap-27.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm27.jpg",
+      "sourceImageSize": [
+        817,
+        877
+      ],
+      "imageSha256": "c780bb66d393b3b51bb040339f1b0fcd9545a68382c6e0dc3da18e3095d310dc",
+      "view": {
+        "crop": [
+          0,
+          0,
+          817,
+          877
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-27",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deltoid region",
+            "Thoracic region",
+            "Umbilical region",
+            "Otic region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deltoid region",
+            "deltoid"
+          ],
+          "explanation": "shoulder area",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-28",
+      "name": "Facial region",
+      "expectedImageFile": "anatomical-positions/ap-28.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm28.jpg",
+      "sourceImageSize": [
+        407,
+        881
+      ],
+      "imageSha256": "6399662656ae0383070909dd562ea209d447c9eeaabe24101b03030a1da57ccb",
+      "view": {
+        "crop": [
+          0,
+          0,
+          407,
+          881
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-28",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Facial region",
+            "Umbilical region",
+            "Otic region",
+            "Nasal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "facial region",
+            "facial"
+          ],
+          "explanation": "anatomical area of the face that corresponds to the face",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-29",
+      "name": "Femoral region",
+      "expectedImageFile": "anatomical-positions/ap-29.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm29.jpg",
+      "sourceImageSize": [
+        817,
+        875
+      ],
+      "imageSha256": "d29a0fbaa1839459b5ac9c7d03789f019935ee8bd7f123a21333951e3a5304d9",
+      "view": {
+        "crop": [
+          0,
+          0,
+          817,
+          875
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-29",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femoral region",
+            "Otic region",
+            "Nasal region",
+            "Cervical region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femoral region",
+            "femoral"
+          ],
+          "explanation": "The anatomical region of the thigh",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-30",
+      "name": "Frontal region",
+      "expectedImageFile": "anatomical-positions/ap-30.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm30.jpg",
+      "sourceImageSize": [
+        387,
+        881
+      ],
+      "imageSha256": "173b8227703cd5b6f92b20a90bb63c19a8f681d1d342a503bdeefdd5330a33ad",
+      "view": {
+        "crop": [
+          0,
+          0,
+          387,
+          881
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-30",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Frontal region",
+            "Nasal region",
+            "Cervical region",
+            "Sternal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "frontal region",
+            "frontal"
+          ],
+          "explanation": "forehead area",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-31",
+      "name": "Left lower quadrant",
+      "expectedImageFile": "anatomical-positions/ap-31.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm31.jpg",
+      "sourceImageSize": [
+        855,
+        897
+      ],
+      "imageSha256": "8c1941cea3a3164e01794389ab9d1dbad093c5d1c54e1b67c7e2b9e6dfe28384",
+      "view": {
+        "crop": [
+          0,
+          0,
+          855,
+          897
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-31",
+          "question": "Which abdominal quadrant is highlighted? Use the subject\u2019s left and right.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left lower quadrant",
+            "Cervical region",
+            "Sternal region",
+            "Mammary region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left lower quadrant",
+            "LLQ"
+          ],
+          "explanation": "lower-left area of the abdomen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-32",
+      "name": "Left upper quadrant",
+      "expectedImageFile": "anatomical-positions/ap-32.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm32.jpg",
+      "sourceImageSize": [
+        847,
+        883
+      ],
+      "imageSha256": "aac80dced54fd9b3d16ea18222e5c6536249a7194c9c7e502ea5e73ddbe2cdb1",
+      "view": {
+        "crop": [
+          0,
+          0,
+          847,
+          883
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-32",
+          "question": "Which abdominal quadrant is highlighted? Use the subject\u2019s left and right.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left upper quadrant",
+            "Sternal region",
+            "Mammary region",
+            "Antecubital region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left upper quadrant",
+            "LUQ"
+          ],
+          "explanation": "upper-left area of the abdomen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-33",
+      "name": "Mediastinum",
+      "expectedImageFile": "anatomical-positions/ap-33.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm33.jpg",
+      "sourceImageSize": [
+        847,
+        829
+      ],
+      "imageSha256": "d9e5e2679778250cec39907e966fb7a206b5324e8811a21aa1f558709414f696",
+      "view": {
+        "crop": [
+          0,
+          0,
+          847,
+          829
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-33",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mediastinum",
+            "Mammary region",
+            "Antecubital region",
+            "Palmar region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mediastinum",
+            "mediasteinum"
+          ],
+          "explanation": "The mediastinum is the central compartment of the thoracic cavity between the lungs.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-34",
+      "name": "Mental region",
+      "expectedImageFile": "anatomical-positions/ap-34.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm34.jpg",
+      "sourceImageSize": [
+        407,
+        879
+      ],
+      "imageSha256": "a74ba30b2475e89c54398f7d1a6f2450f4898f54c250777e474ccfca1b99199e",
+      "view": {
+        "crop": [
+          0,
+          0,
+          407,
+          879
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-34",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mental region",
+            "Antecubital region",
+            "Palmar region",
+            "Patellar region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mental region",
+            "mental"
+          ],
+          "explanation": "anatomical area of the face that corresponds to the chin",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-35",
+      "name": "Occipital region",
+      "expectedImageFile": "anatomical-positions/ap-35.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm35.jpg",
+      "sourceImageSize": [
+        391,
+        869
+      ],
+      "imageSha256": "5cf52f85d5478201d887622b3f2918c97ca34af39ceee426494e5a178bf96745",
+      "view": {
+        "crop": [
+          0,
+          0,
+          391,
+          869
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-35",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Occipital region",
+            "Palmar region",
+            "Patellar region",
+            "Crural region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "occipital region",
+            "occipital"
+          ],
+          "explanation": "the back of the head",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-36",
+      "name": "Oral region",
+      "expectedImageFile": "anatomical-positions/ap-36.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm36.jpg",
+      "sourceImageSize": [
+        399,
+        875
+      ],
+      "imageSha256": "0f7d3d3d66175b070b7dc2849ae57c425ea2b6b518e162795d1040409251508c",
+      "view": {
+        "crop": [
+          0,
+          0,
+          399,
+          875
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-36",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Oral region",
+            "Patellar region",
+            "Crural region",
+            "Tarsal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "oral region",
+            "oral"
+          ],
+          "explanation": "anatomical area of the face that corresponds to the mouth",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-37",
+      "name": "Orbital region",
+      "expectedImageFile": "anatomical-positions/ap-37.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm37.jpg",
+      "sourceImageSize": [
+        403,
+        883
+      ],
+      "imageSha256": "8530ac2ca08382e5b56ed3fb34ffe5f18d96dce8962a16530046bef9feb5095a",
+      "view": {
+        "crop": [
+          0,
+          0,
+          403,
+          883
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-37",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Orbital region",
+            "Crural region",
+            "Tarsal region",
+            "Phalanges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "orbital region",
+            "orbital"
+          ],
+          "explanation": "The orbital region is the eye area.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-38",
+      "name": "Pelvic cavity",
+      "expectedImageFile": "anatomical-positions/ap-38.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm38.jpg",
+      "sourceImageSize": [
+        845,
+        825
+      ],
+      "imageSha256": "ebeccdace1406fb511850650fbace54a6c866d17f155606c7d580fddd6e2ca0b",
+      "view": {
+        "crop": [
+          0,
+          0,
+          845,
+          825
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-38",
+          "question": "Which cavity is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pelvic cavity",
+            "Tarsal region",
+            "Phalanges",
+            "Pedal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pelvic cavity"
+          ],
+          "explanation": "The lower part of the trunk, located below the abdomen and between the hips",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-39",
+      "name": "Popliteal region",
+      "expectedImageFile": "anatomical-positions/ap-39.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm39.jpg",
+      "sourceImageSize": [
+        389,
+        873
+      ],
+      "imageSha256": "e329706e78763a640c8e2c315b22d8eaca31371642bd3aa78fa53a4750000855",
+      "view": {
+        "crop": [
+          0,
+          0,
+          389,
+          873
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-39",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal region",
+            "Phalanges",
+            "Pedal region",
+            "Acromial region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal region",
+            "popliteal"
+          ],
+          "explanation": "area on the back of the knee",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-40",
+      "name": "Pubic region",
+      "expectedImageFile": "anatomical-positions/ap-40.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm40.jpg",
+      "sourceImageSize": [
+        385,
+        873
+      ],
+      "imageSha256": "d3653b0c29bed563aa5fd93ec4969a21e1f1a526e32978095a8ece3ca57dddec",
+      "view": {
+        "crop": [
+          0,
+          0,
+          385,
+          873
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-40",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pubic region",
+            "Pedal region",
+            "Acromial region",
+            "Scapular region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pubic region",
+            "pubic"
+          ],
+          "explanation": "term for where the genitals are",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-41",
+      "name": "Pulmonary cavity",
+      "expectedImageFile": "anatomical-positions/ap-41.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm41.jpg",
+      "sourceImageSize": [
+        531,
+        833
+      ],
+      "imageSha256": "16a7fc47bd73d67faede73f72fb55abbeb3ce88fbeaf85317c2d73c5b6e590e2",
+      "view": {
+        "crop": [
+          0,
+          0,
+          531,
+          833
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-41",
+          "question": "Which cavity is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pulmonary cavity",
+            "Acromial region",
+            "Scapular region",
+            "Vertebral region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pulmonary cavity",
+            "pulmonary cavities",
+            "pleural cavity",
+            "pleural cavities"
+          ],
+          "explanation": "The highlighted pulmonary cavities contain the lungs; each lung is enclosed by a pleural sac.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-42",
+      "name": "Inguinal region",
+      "expectedImageFile": "anatomical-positions/ap-42.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm42.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "0d3cc69d26c70be93aaafa1c252b9aafc8d6aa9e232120608f11521efd5ffc02",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-42",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inguinal region",
+            "Scapular region",
+            "Vertebral region",
+            "Olecranal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inguinal region",
+            "inguinal"
+          ],
+          "explanation": "The groin area",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-43",
+      "name": "Right lower quadrant",
+      "expectedImageFile": "anatomical-positions/ap-43.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm43.jpg",
+      "sourceImageSize": [
+        849,
+        887
+      ],
+      "imageSha256": "b0776d01208ebc71e253b1faf6058bf6dc640822d782cdabf594736f07133870",
+      "view": {
+        "crop": [
+          0,
+          0,
+          849,
+          887
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-43",
+          "question": "Which abdominal quadrant is highlighted? Use the subject\u2019s left and right.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right lower quadrant",
+            "Vertebral region",
+            "Olecranal region",
+            "Sacral region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right lower quadrant",
+            "RLQ"
+          ],
+          "explanation": "lower-right area of the abdomen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-44",
+      "name": "Right upper quadrant",
+      "expectedImageFile": "anatomical-positions/ap-44.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm44.jpg",
+      "sourceImageSize": [
+        859,
+        889
+      ],
+      "imageSha256": "a4466ce441db94e043be6d93f5bacba76f340b9c4f696e1d68bd056b77db0a34",
+      "view": {
+        "crop": [
+          0,
+          0,
+          859,
+          889
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-44",
+          "question": "Which abdominal quadrant is highlighted? Use the subject\u2019s left and right.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right upper quadrant",
+            "Olecranal region",
+            "Sacral region",
+            "Manus region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right upper quadrant",
+            "RUQ"
+          ],
+          "explanation": "upper-right area of the abdomen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-45",
+      "name": "Temporal region",
+      "expectedImageFile": "anatomical-positions/ap-45.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm45.jpg",
+      "sourceImageSize": [
+        813,
+        875
+      ],
+      "imageSha256": "80194c4f633c4bee2d6bcb12e113363cf6eb11ddf2dcc56ef6901c245f2a55bc",
+      "view": {
+        "crop": [
+          0,
+          0,
+          813,
+          875
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-45",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Temporal region",
+            "Sacral region",
+            "Manus region",
+            "Gluteal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "temporal region",
+            "temporal"
+          ],
+          "explanation": "The temporal region is the temple area on the side of the head.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-46",
+      "name": "Thoracic cavity",
+      "expectedImageFile": "anatomical-positions/ap-46.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm46.jpg",
+      "sourceImageSize": [
+        849,
+        825
+      ],
+      "imageSha256": "665de26e5b43d669c13008d5fb82ba6d008dc4f4627f9bb9347c9e2da07c6e8b",
+      "view": {
+        "crop": [
+          0,
+          0,
+          849,
+          825
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-46",
+          "question": "Which cavity is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thoracic cavity",
+            "Manus region",
+            "Gluteal region",
+            "Abdominal cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "thoracic cavity"
+          ],
+          "explanation": "The space in your chest that contains the heart and lungs.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-47",
+      "name": "Thoracic region",
+      "expectedImageFile": "anatomical-positions/ap-47.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm47'.jpg",
+      "sourceImageSize": [
+        821,
+        881
+      ],
+      "imageSha256": "b45aefcecb0dd57e0ceeea725449fbbb95e057b5a93042a66b32636976a5e866",
+      "view": {
+        "crop": [
+          0,
+          0,
+          821,
+          881
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-47",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thoracic region",
+            "Gluteal region",
+            "Abdominal cavity",
+            "Antebrachial region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "thoracic region",
+            "thoracic"
+          ],
+          "explanation": "The thoracic region is the chest and corresponding upper trunk region.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-48",
+      "name": "Umbilical region",
+      "expectedImageFile": "anatomical-positions/ap-48.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm48.jpg",
+      "sourceImageSize": [
+        407,
+        879
+      ],
+      "imageSha256": "86988fddd13f63768fa82ea4234865f960bb72e1151c159e1dfd991b422c6008",
+      "view": {
+        "crop": [
+          0,
+          0,
+          407,
+          879
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-48",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Umbilical region",
+            "Abdominal cavity",
+            "Antebrachial region",
+            "Axillary region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "umbilical region",
+            "umbilical"
+          ],
+          "explanation": "The umbilical region is the central abdominal area surrounding the navel.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-49",
+      "name": "Otic region",
+      "expectedImageFile": "anatomical-positions/ap-49.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm49.png",
+      "sourceImageSize": [
+        911,
+        1024
+      ],
+      "imageSha256": "445bd993d6d3ee79a0997372851b04c00b09b0036b0c5efdaac46f4a43c05438",
+      "view": {
+        "crop": [
+          0,
+          0,
+          911,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-49",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Otic region",
+            "Antebrachial region",
+            "Axillary region",
+            "Brachial region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "otic region",
+            "otic",
+            "auricular region",
+            "ottic region"
+          ],
+          "explanation": "The otic region is the ear area.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-50",
+      "name": "Nasal region",
+      "expectedImageFile": "anatomical-positions/ap-50.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm50.png",
+      "sourceImageSize": [
+        358,
+        313
+      ],
+      "imageSha256": "3fece0ca082349f5d4574dd49c45cdb6437cb16b9c84e33485916e90c4e1670c",
+      "view": {
+        "crop": [
+          0,
+          0,
+          358,
+          313
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-50",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Nasal region",
+            "Axillary region",
+            "Brachial region",
+            "Buccal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "nasal region",
+            "nasal"
+          ],
+          "explanation": "anatomical area of the face that corresponds to the nose",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-51",
+      "name": "Cervical region",
+      "expectedImageFile": "anatomical-positions/ap-51.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm51.png",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "6dfc751e07babf913a5fe2cc989e06295c8a75872f02d05e8bd02031e196f595",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-51",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cervical region",
+            "Brachial region",
+            "Buccal region",
+            "Carpal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cervical region",
+            "cervical"
+          ],
+          "explanation": "The cervical region is the neck.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-52",
+      "name": "Sternal region",
+      "expectedImageFile": "anatomical-positions/ap-52.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm52.png",
+      "sourceImageSize": [
+        911,
+        1024
+      ],
+      "imageSha256": "5b9d0c9ff218ced4de69aaaff08eb34003cd26ba5f965ce4c0504d29e7cd6762",
+      "view": {
+        "crop": [
+          0,
+          0,
+          911,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-52",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sternal region",
+            "Buccal region",
+            "Carpal region",
+            "Cranial cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sternal region",
+            "sternal"
+          ],
+          "explanation": "The sternal region overlies the sternum (breastbone).",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-53",
+      "name": "Mammary region",
+      "expectedImageFile": "anatomical-positions/ap-53.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm53.png",
+      "sourceImageSize": [
+        911,
+        1024
+      ],
+      "imageSha256": "8cdd052d58875800b93f3c4bcdab367352205408b50fc57e50e5d4c98cc30e20",
+      "view": {
+        "crop": [
+          0,
+          0,
+          911,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-53",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Mammary region",
+            "Carpal region",
+            "Cranial cavity",
+            "Cranial region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "mammary region",
+            "mammary"
+          ],
+          "explanation": "The mammary region is the breast area.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-54",
+      "name": "Antecubital region",
+      "expectedImageFile": "anatomical-positions/ap-54.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm54.png",
+      "sourceImageSize": [
+        827,
+        877
+      ],
+      "imageSha256": "28b8103dc65a88eca4f465f6fa713d6bcaccf61c8a5d47a36dae806d0821bc18",
+      "view": {
+        "crop": [
+          0,
+          0,
+          827,
+          877
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-54",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Antecubital region",
+            "Cranial cavity",
+            "Cranial region",
+            "Deltoid region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "antecubital region",
+            "antecubital"
+          ],
+          "explanation": "front of elbow",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-55",
+      "name": "Palmar region",
+      "expectedImageFile": "anatomical-positions/ap-55.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm55.png",
+      "sourceImageSize": [
+        397,
+        881
+      ],
+      "imageSha256": "7c234930786d06513f91069498f4ad9104439a9e72b0d0035624dc0e4922ac02",
+      "view": {
+        "crop": [
+          0,
+          0,
+          397,
+          881
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-55",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Palmar region",
+            "Cranial region",
+            "Deltoid region",
+            "Facial region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "palmar region",
+            "palm",
+            "palmar"
+          ],
+          "explanation": "The anatomical region of the palm of the hand, or the anterior surface of the hand",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-56",
+      "name": "Patellar region",
+      "expectedImageFile": "anatomical-positions/ap-56.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm56.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "c3835f7d867ee72612fa782db0ed36207d6d74226766ad50dd4e5745dfd30e83",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-56",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Patellar region",
+            "Deltoid region",
+            "Facial region",
+            "Femoral region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "patellar region",
+            "patellar"
+          ],
+          "explanation": "The anatomical region at the front of the knee",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-57",
+      "name": "Crural region",
+      "expectedImageFile": "anatomical-positions/ap-57.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm57.png",
+      "sourceImageSize": [
+        451,
+        1024
+      ],
+      "imageSha256": "9df9944cbaa46c64b0a1d79ee37a7d27cc185651b227bed9860da8b5d351bb76",
+      "view": {
+        "crop": [
+          0,
+          0,
+          451,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-57",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Crural region",
+            "Facial region",
+            "Femoral region",
+            "Frontal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "crural region",
+            "crural"
+          ],
+          "explanation": "The area of the lower leg between the knee and ankle",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-58",
+      "name": "Tarsal region",
+      "expectedImageFile": "anatomical-positions/ap-58.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm58.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "b223804a094ebf532242c8fa4ccdfac329602a7248fad37a8a52396e04f528f1",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-58",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tarsal region",
+            "Femoral region",
+            "Frontal region",
+            "Left lower quadrant"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tarsal region",
+            "tarsal"
+          ],
+          "explanation": "The ankle region, where the lower leg connects to the foot.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-59",
+      "name": "Phalanges",
+      "expectedImageFile": "anatomical-positions/ap-59.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm59.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "f4a917bbcb7f8c16e7715aac26d5c701bbed3ba45768d67d926d45284137fee3",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-59",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Phalanges",
+            "Frontal region",
+            "Left lower quadrant",
+            "Left upper quadrant"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "phalanges",
+            "toes",
+            "digital region",
+            "pedal phalanges",
+            "toe phalanges"
+          ],
+          "explanation": "The highlighted toes contain the pedal phalanges. The big toe has two phalanges; the other toes have three.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-60",
+      "name": "Pedal region",
+      "expectedImageFile": "anatomical-positions/ap-60.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm60.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "89e7ef8f716d597172b6481d86ac1ca536963f035f35ea24a8ff719581de7e74",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-60",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pedal region",
+            "Left lower quadrant",
+            "Left upper quadrant",
+            "Mediastinum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pedal region",
+            "pedal"
+          ],
+          "explanation": "term for the foot or the feet",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-61",
+      "name": "Acromial region",
+      "expectedImageFile": "anatomical-positions/ap-61.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm61.png",
+      "sourceImageSize": [
+        1024,
+        683
+      ],
+      "imageSha256": "9dbeb3ec86174daded0187564443bfafb42f549ebc1638767af09e2576e692cd",
+      "view": {
+        "crop": [
+          0,
+          0,
+          1024,
+          683
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-61",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Acromial region",
+            "Left upper quadrant",
+            "Mediastinum",
+            "Mental region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "acromial region",
+            "acromial"
+          ],
+          "explanation": "lateral, topmost area of the shoulder",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-62",
+      "name": "Scapular region",
+      "expectedImageFile": "anatomical-positions/ap-62.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm62.png",
+      "sourceImageSize": [
+        606,
+        631
+      ],
+      "imageSha256": "36917ffd0a71dc34c26acc9db86f2434823c44bb5da5f40a96fb0723986ceb2e",
+      "view": {
+        "crop": [
+          0,
+          0,
+          606,
+          631
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-62",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Scapular region",
+            "Mediastinum",
+            "Mental region",
+            "Occipital region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "scapular region",
+            "scapular"
+          ],
+          "explanation": "shoulder blade area of the back",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-63",
+      "name": "Vertebral region",
+      "expectedImageFile": "anatomical-positions/ap-63.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm63.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "200fd52fc24402122bf044288d1059101889264c2162f085b9b912eab0aa7db8",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-63",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Vertebral region",
+            "Mental region",
+            "Occipital region",
+            "Oral region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "vertebral region",
+            "vertebral"
+          ],
+          "explanation": "the area running down the middle of the back over the spine.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-64",
+      "name": "Olecranal region",
+      "expectedImageFile": "anatomical-positions/ap-64.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm64.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "e44a9ac5fd5dfccad21a6a4353001c204d421ffce05af98d8db4b3bae301ded9",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-64",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Olecranal region",
+            "Occipital region",
+            "Oral region",
+            "Orbital region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "olecranal region",
+            "olecranal"
+          ],
+          "explanation": "back of the elbow",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-65",
+      "name": "Sacral region",
+      "expectedImageFile": "anatomical-positions/ap-65.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm65.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "418895e6eb348a00c9ed562cc2aea511444b5a2e892684fac42f501db81d2ceb",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-65",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacral region",
+            "Oral region",
+            "Orbital region",
+            "Pelvic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sacral region",
+            "sacral"
+          ],
+          "explanation": "area on the lower back between the hips",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-66",
+      "name": "Manus region",
+      "expectedImageFile": "anatomical-positions/ap-66.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm66.png",
+      "sourceImageSize": [
+        683,
+        1024
+      ],
+      "imageSha256": "980f039cc9e3a40c9413b6ae74799a565bcc12fd67a055474af596fe661015bf",
+      "view": {
+        "crop": [
+          0,
+          0,
+          683,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-66",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Manus region",
+            "Orbital region",
+            "Pelvic cavity",
+            "Popliteal region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "manus region",
+            "hand",
+            "hand region",
+            "manus"
+          ],
+          "explanation": "definition for the entirety of the hand area",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "anatomical-positions-67",
+      "name": "Gluteal region",
+      "expectedImageFile": "anatomical-positions/ap-67.png",
+      "verificationStatus": "ready",
+      "renderMethod": "user-provided-marked-photo-unmodified",
+      "sourceImageFile": "mm67.png",
+      "sourceImageSize": [
+        411,
+        875
+      ],
+      "imageSha256": "3224f9211f8532145ddad01fc79c539c536f406645950683b7e3565866818702",
+      "view": {
+        "crop": [
+          0,
+          0,
+          411,
+          875
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-anatomical-positions-67",
+          "question": "Which area or region is highlighted?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Gluteal region",
+            "Pelvic cavity",
+            "Popliteal region",
+            "Pubic region"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "gluteal region",
+            "gluteal"
+          ],
+          "explanation": "The gluteal region is the buttock area.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
