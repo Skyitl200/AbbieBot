@@ -79,7 +79,6 @@ export const LAB_CATEGORIES = [
     { id: 'respiratory', title: 'Respiratory Tract', chapter: 22 },
     { id: 'urinary', title: 'Urinary System', chapter: 23 },
     { id: 'digestive', title: 'Digestive System', chapter: 23 },
-    { id: 'development', title: 'Cell Division & Development' },
     { id: 'nervous', title: 'Nervous System' },
     { id: 'special-senses', title: 'Special Senses' },
     { id: 'muscular', title: 'Muscles' },
