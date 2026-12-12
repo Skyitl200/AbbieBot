@@ -1951,7 +1951,7 @@ test('starfish development groups all eight original stage images with short sta
     const { createHash } = await import('node:crypto');
     const { PNG } = await import('pngjs');
     const data = JSON.parse(await readFile(new URL('../study-data/lab-models/starfish-development.json', import.meta.url)));
-    assert.ok(labCategoryMessage('u').components[0].toJSON().components[0].options.some(o => o.value === 'development' && o.label === 'Cell Division & Development' && !o.description.includes('undefined')));
+    assert.ok(!labCategoryMessage('u').components[0].toJSON().components[0].options.some(o => o.value === 'development'));
     assert.ok(labModelsMessage('u', 'reproductive').components[0].toJSON().components[0].options.some(o => o.value === 'starfish-development' && o.label === 'Starfish Development'));
     assert.equal(labModeMessage('u', 'starfish-development').components[1].toJSON().components[0].custom_id, 'study:labcategory:u:reproductive');
     assert.deepEqual(data.models.map(m => m.name), ['Single cell stage', 'Two cell stage', 'Four cell stage', 'Eight cell stage', 'Morula', 'Blastula', 'Early gastrula', 'Late gastrula']);
