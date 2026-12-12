@@ -1,0 +1,932 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Integumentary System",
+  "modelGroup": "3D Skin Model",
+  "source": "Original uploaded classroom skin model photo. Standard visible structures identified without changing photo framing.",
+  "sourceImageFile": "skin-model/original.jpg",
+  "sourceImageSha256": "53317b8e0018681f2a89cce59821d16dd0c060cca2f4c35bda99feda465ef9fc",
+  "sourceImageSize": [
+    3840,
+    1980
+  ],
+  "models": [
+    {
+      "id": "skin-model-01",
+      "name": "Epidermis",
+      "expectedImageFile": "skin-model/sk-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "bcb330dfb650e8b7ce4bcab8e3744a54bf4377e0cc9872014a551d68d5597052",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2332,
+          408
+        ],
+        "tail": [
+          2374,
+          171
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Epidermis",
+            "Hypodermis",
+            "Hair shaft",
+            "Hair root"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "epidermis"
+          ],
+          "explanation": "The epidermis is the outer epithelial layer of the skin, superficial to the dermis.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-02",
+      "name": "Dermis",
+      "expectedImageFile": "skin-model/sk-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "1ec25198a7bf6f8e598999ba37d6d3cabc99ec50093a9f8a9ccaf0a5eddb5cf9",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2772,
+          862
+        ],
+        "tail": [
+          2880,
+          723
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dermis",
+            "Hair shaft",
+            "Hair root",
+            "Hair follicle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dermis"
+          ],
+          "explanation": "The dermis is the connective tissue layer beneath the epidermis. It contains vessels, nerves, glands and hair structures.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-03",
+      "name": "Hypodermis",
+      "expectedImageFile": "skin-model/sk-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "911af23a152cac63780a238dbe1a258c6703362cc6ae0a433de9b6ada9dece05",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2273,
+          1641
+        ],
+        "tail": [
+          2304,
+          1910
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hypodermis",
+            "Hair root",
+            "Hair follicle",
+            "Hair bulb"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hypodermis",
+            "subcutaneous layer",
+            "subcutaneous tissue",
+            "subcutis",
+            "superficial fascia"
+          ],
+          "explanation": "The hypodermis is the subcutaneous layer beneath the dermis. It contains abundant adipose tissue and is not part of the skin proper.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-04",
+      "name": "Hair shaft",
+      "expectedImageFile": "skin-model/sk-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "873cc0217bbc1d1717a0bf1403ad8733a76dfddb04824144e0a79ef345d2e364",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          799,
+          84
+        ],
+        "tail": [
+          1026,
+          105
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hair shaft",
+            "Hair follicle",
+            "Hair bulb",
+            "Sebaceous gland"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hair shaft",
+            "shaft of hair"
+          ],
+          "explanation": "The hair shaft is the portion of the hair extending above the skin surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-05",
+      "name": "Hair root",
+      "expectedImageFile": "skin-model/sk-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "99de37f0bd6b77065966df323d1d9864d59ccc4c09a114d007aff323d4e44a72",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1159,
+          981
+        ],
+        "tail": [
+          995,
+          862
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hair root",
+            "Hair bulb",
+            "Sebaceous gland",
+            "Arrector pili muscle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hair root",
+            "root of hair"
+          ],
+          "explanation": "The hair root is the part of the hair below the skin surface, enclosed by the follicle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-06",
+      "name": "Hair follicle",
+      "expectedImageFile": "skin-model/sk-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "859eca1ee1c4bd636feeae8811c11539843c08d6a5758ead1ca4a39645eae397",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1239,
+          922
+        ],
+        "tail": [
+          1393,
+          984
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hair follicle",
+            "Sebaceous gland",
+            "Arrector pili muscle",
+            "Sweat gland"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hair follicle",
+            "follicle"
+          ],
+          "explanation": "The hair follicle is the epithelial sheath surrounding the hair root.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-07",
+      "name": "Hair bulb",
+      "expectedImageFile": "skin-model/sk-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2daebad54e7afc7060074f47aa76f4ef35d44d4d61edeb2b0aac55d0128aa9fd",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1033,
+          1358
+        ],
+        "tail": [
+          848,
+          1421
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hair bulb",
+            "Arrector pili muscle",
+            "Sweat gland",
+            "Sweat duct"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hair bulb",
+            "bulb of hair"
+          ],
+          "explanation": "The hair bulb is the expanded base of the hair root, where the hair matrix surrounds the dermal papilla.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-08",
+      "name": "Sebaceous gland",
+      "expectedImageFile": "skin-model/sk-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f2b809db71a93b9bae4d076b9c1ed491ca7d923cb87eff94773b3d091228672b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          566,
+          590
+        ],
+        "tail": [
+          831,
+          503
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sebaceous gland",
+            "Sweat gland",
+            "Sweat duct",
+            "Sweat pore"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sebaceous gland",
+            "sebaceous glands",
+            "oil gland"
+          ],
+          "explanation": "The sebaceous gland secretes sebum into a hair follicle, lubricating hair and skin.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-09",
+      "name": "Arrector pili muscle",
+      "expectedImageFile": "skin-model/sk-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "8d60a7cc4b23cf11f0e78d39ca79ee631e05bc2a686f50d803836baeed1b50b9",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          747,
+          799
+        ],
+        "tail": [
+          765,
+          1019
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-09",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Arrector pili muscle",
+            "Sweat duct",
+            "Sweat pore",
+            "Adipose tissue"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "arrector pili muscle",
+            "arrector pili",
+            "piloerector muscle"
+          ],
+          "explanation": "The arrector pili is the small smooth muscle attached to a hair follicle. Its contraction raises the hair and produces goose bumps.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-10",
+      "name": "Sweat gland",
+      "expectedImageFile": "skin-model/sk-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "dedebc8d6e0d8504658f083337277c9571a69a26f31e6b07162fcde74696cc8a",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2524,
+          939
+        ],
+        "tail": [
+          2280,
+          1040
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-10",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sweat gland",
+            "Sweat pore",
+            "Adipose tissue",
+            "Pacinian corpuscle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sweat gland",
+            "sudoriferous gland",
+            "eccrine sweat gland",
+            "merocrine sweat gland"
+          ],
+          "explanation": "The coiled eccrine sweat gland produces watery sweat that reaches the surface through a duct and helps cool the body.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-11",
+      "name": "Sweat duct",
+      "expectedImageFile": "skin-model/sk-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f73922d77e553e6d37299c4fade55284976ee5007e162e89e6fd4e5aaeb7e69f",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2447,
+          642
+        ],
+        "tail": [
+          2611,
+          709
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-11",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sweat duct",
+            "Adipose tissue",
+            "Pacinian corpuscle",
+            "Sensory nerve fiber"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sweat duct",
+            "sudoriferous duct",
+            "eccrine duct"
+          ],
+          "explanation": "The sweat duct carries sweat from the coiled secretory gland toward the skin surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-12",
+      "name": "Sweat pore",
+      "expectedImageFile": "skin-model/sk-12.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e4c0f18284438adf96a9fd0600464322f83942d7b1951664ac83b4b57d5a3f3c",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2426,
+          346
+        ],
+        "tail": [
+          2266,
+          168
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-12",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sweat pore",
+            "Pacinian corpuscle",
+            "Sensory nerve fiber",
+            "Blood vessel"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sweat pore",
+            "sweat gland pore",
+            "sudoriferous pore"
+          ],
+          "explanation": "The sweat pore is the opening of a sweat duct at the skin surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-13",
+      "name": "Adipose tissue",
+      "expectedImageFile": "skin-model/sk-13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "622276d6c29ff79b5549006938e8f71d114c3ab5f49e530f6dfdbc6c90a9336e",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1826,
+          1519
+        ],
+        "tail": [
+          1969,
+          1567
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-13",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Adipose tissue",
+            "Sensory nerve fiber",
+            "Blood vessel",
+            "Stratum corneum"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "adipose tissue",
+            "adipose",
+            "fat",
+            "fat tissue"
+          ],
+          "explanation": "Adipose tissue is the yellow lobulated fat in the subcutaneous layer. It stores energy, cushions tissues and provides insulation.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-14",
+      "name": "Pacinian corpuscle",
+      "expectedImageFile": "skin-model/sk-14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5d95035e23d10ae5f1ae60b1fd94959b5a4992b049724475f864dd80bdfd9b1b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          3107,
+          1567
+        ],
+        "tail": [
+          3421,
+          1658
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-14",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pacinian corpuscle",
+            "Blood vessel",
+            "Stratum corneum",
+            "Epidermis"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pacinian corpuscle",
+            "lamellated corpuscle",
+            "lamellar corpuscle",
+            "pacinian",
+            "pacini corpuscle"
+          ],
+          "explanation": "The Pacinian (lamellated) corpuscle is the deep, onion-shaped sensory receptor that responds to vibration and deep pressure.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-15",
+      "name": "Sensory nerve fiber",
+      "expectedImageFile": "skin-model/sk-15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "070f13a04d75bb915cf5b5d95e06d505f4ab44c9fe024c1d0ea86f36b0ac1942",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2740,
+          963
+        ],
+        "tail": [
+          2946,
+          1023
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-15",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sensory nerve fiber",
+            "Stratum corneum",
+            "Epidermis",
+            "Dermis"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sensory nerve fiber",
+            "nerve fiber",
+            "sensory nerve",
+            "nerve",
+            "cutaneous nerve fiber"
+          ],
+          "explanation": "The branching nerve fibers carry sensory signals from the skin toward the nervous system.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-16",
+      "name": "Blood vessel",
+      "expectedImageFile": "skin-model/sk-16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7a4fae1f88096180bde1f78a359069ca707823c0fcd0b0b0fb4b56a05cae0534",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1110,
+          517
+        ],
+        "tail": [
+          1194,
+          426
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-16",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Blood vessel",
+            "Epidermis",
+            "Dermis",
+            "Hypodermis"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "blood vessel",
+            "blood vessels",
+            "cutaneous blood vessel"
+          ],
+          "explanation": "Blood vessels in the dermis supply tissues and help regulate temperature. The epidermis itself is avascular.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "skin-model-17",
+      "name": "Stratum corneum",
+      "expectedImageFile": "skin-model/sk-17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d6216618678c15a2c4c314a11f112a12d2ddf3d567d67d5771c486129a3e7a0b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2908,
+          262
+        ],
+        "tail": [
+          2814,
+          66
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          3840,
+          1980
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-skin-model-17",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Stratum corneum",
+            "Dermis",
+            "Hypodermis",
+            "Hair shaft"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "stratum corneum",
+            "cornified layer",
+            "horny layer"
+          ],
+          "explanation": "The stratum corneum is the outermost epidermal layer of flattened, keratinized cells. It is especially thick in the enlarged thick-skin section of this model.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
