@@ -1672,7 +1672,7 @@
       "expectedImageFile": "arteries/arteries-20.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "2dad84923d5efe66159acf344cbbd070a9258a95269bf275006f705a781474ac",
+      "imageSha256": "c032bcfc9b4808092f8ef83fd357e759b6f6e53614bd56810137c33ea2cf9658",
       "sourceImageFile": "arteries/original-lower.jpg",
       "sourceImageSize": [
         2160,
@@ -1690,12 +1690,12 @@
       "annotation": {
         "kind": "arrow",
         "target": [
-          1760,
-          606
+          1878,
+          775
         ],
         "tail": [
-          1468,
-          462
+          1585,
+          630
         ],
         "color": "#00ffff",
         "outline": "#051b26"
