@@ -10,6 +10,7 @@ const nerveModels = loadModels('nerves.json');
 const eyeAnatomyModels = loadModels('eye-anatomy.json');
 const headNeckMuscles = loadModels('head-neck-muscles.json');
 export const LAB_SETS = [
+    { id: 'skin-model', title: '3D Skin Model', category: 'integumentary', showStructureList: true, sharedPhoto: true, models: loadModels('skin-model.json') },
     { id: 'compound-microscope', title: 'Anatomy of the Compound Microscope', category: 'histology', showStructureList: true, sharedPhoto: true, models: loadModels('compound-microscope.json') },
     { id: 'anatomical-positions', title: 'Anatomical Positions', category: 'anatomical-terminology', showStructureList: true, models: loadModels('anatomical-positions.json') },
     { id: 'cell-anatomy', title: '3D Anatomy of the Cell Model', category: 'cells', showStructureList: true, sharedPhoto: true, models: loadModels('cell-anatomy.json') },
@@ -68,6 +69,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'integumentary', title: 'Integumentary System' },
     { id: 'anatomical-terminology', title: 'Anatomical Terminology' },
     { id: 'cells', title: 'Cells' },
     { id: 'histology', title: 'Microscope and Histology' },
