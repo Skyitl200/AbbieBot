@@ -1,0 +1,4321 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Blood Vessels",
+  "modelGroup": "Arteries",
+  "source": "Two original user-uploaded whole-body arterial model photos; requested vocabulary, origins and supply areas from the supplied lab pages. Identification markers are limited to visible, distinguishable vessels.",
+  "models": [
+    {
+      "id": "arteries-01",
+      "name": "Common carotid artery",
+      "expectedImageFile": "arteries/arteries-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "3152403237968149bbf4c1e017803098f01386cc81faff9636469dbb68ef5a7d",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1185,
+          1118
+        ],
+        "tail": [
+          1406,
+          1009
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-01-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common carotid artery",
+            "External carotid artery",
+            "Facial artery",
+            "Maxillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common carotid artery",
+            "common carotid",
+            "common carotid a."
+          ],
+          "explanation": "Common carotid artery: origin \u2014 Left: aortic arch; right: brachiocephalic trunk. Supplies \u2014 Head and neck through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-01-origin",
+          "question": "Where does the common carotid artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left: aortic arch; right: brachiocephalic trunk",
+            "left from aortic arch and right from brachiocephalic trunk",
+            "aortic arch on left, brachiocephalic trunk on right",
+            "from left: aortic arch; right: brachiocephalic trunk",
+            "branch of left: aortic arch; right: brachiocephalic trunk"
+          ],
+          "explanation": "Common carotid artery: origin \u2014 Left: aortic arch; right: brachiocephalic trunk. Supplies \u2014 Head and neck through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-01-supply",
+          "question": "What region or organs does the common carotid artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face",
+            "Deep face, teeth, nasal and oral cavities, and dura mater"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "head and neck through its branches",
+            "head and neck"
+          ],
+          "explanation": "Common carotid artery: origin \u2014 Left: aortic arch; right: brachiocephalic trunk. Supplies \u2014 Head and neck through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-02",
+      "name": "External carotid artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-02-origin",
+          "question": "Where does the external carotid artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common carotid artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "External carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common carotid artery",
+            "common carotid",
+            "common carotid a.",
+            "from common carotid artery",
+            "branch of common carotid artery"
+          ],
+          "explanation": "External carotid artery: origin \u2014 Common carotid artery. Supplies \u2014 Extracranial head and neck structures.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-02-supply",
+          "question": "What region or organs does the external carotid artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Extracranial head and neck structures",
+            "Head and neck through its branches",
+            "Face",
+            "Deep face, teeth, nasal and oral cavities, and dura mater"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "extracranial head and neck structures",
+            "extracranial structures"
+          ],
+          "explanation": "External carotid artery: origin \u2014 Common carotid artery. Supplies \u2014 Extracranial head and neck structures.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-03",
+      "name": "Facial artery",
+      "expectedImageFile": "arteries/arteries-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5e3a554c5257c535317a4a831bba24a1c37596ee9a79c8e5e5c99d2d9f4d7f63",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          897,
+          616
+        ],
+        "tail": [
+          1118,
+          507
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-03-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Facial artery",
+            "Common carotid artery",
+            "External carotid artery",
+            "Maxillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "facial artery",
+            "facial",
+            "facial a."
+          ],
+          "explanation": "Facial artery: origin \u2014 External carotid artery. Supplies \u2014 Face.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-03-origin",
+          "question": "Where does the facial artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External carotid artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external carotid artery",
+            "external carotid",
+            "external carotid a.",
+            "from external carotid artery",
+            "branch of external carotid artery"
+          ],
+          "explanation": "Facial artery: origin \u2014 External carotid artery. Supplies \u2014 Face.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-03-supply",
+          "question": "What region or organs does the facial artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Face",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Deep face, teeth, nasal and oral cavities, and dura mater"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "face"
+          ],
+          "explanation": "Facial artery: origin \u2014 External carotid artery. Supplies \u2014 Face.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-04",
+      "name": "Maxillary artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-04-origin",
+          "question": "Where does the maxillary artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External carotid artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external carotid artery",
+            "external carotid",
+            "external carotid a.",
+            "from external carotid artery",
+            "branch of external carotid artery"
+          ],
+          "explanation": "Maxillary artery: origin \u2014 External carotid artery. Supplies \u2014 Deep face, teeth, nasal and oral cavities, and dura mater.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-04-supply",
+          "question": "What region or organs does the maxillary artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deep face, teeth, nasal and oral cavities, and dura mater",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deep face, teeth, nasal and oral cavities, and dura mater"
+          ],
+          "explanation": "Maxillary artery: origin \u2014 External carotid artery. Supplies \u2014 Deep face, teeth, nasal and oral cavities, and dura mater.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-05",
+      "name": "Superficial temporal artery",
+      "expectedImageFile": "arteries/arteries-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9030346e54b134ab4f3d2c4ecdb4d1a0246238cf3beca71047f18047feea0447",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1167,
+          281
+        ],
+        "tail": [
+          1388,
+          172
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-05-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial temporal artery",
+            "Common carotid artery",
+            "External carotid artery",
+            "Facial artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial temporal artery",
+            "superficial temporal",
+            "superficial temporal a."
+          ],
+          "explanation": "Superficial temporal artery: origin \u2014 External carotid artery. Supplies \u2014 Temporal region and scalp.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-05-origin",
+          "question": "Where does the superficial temporal artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External carotid artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external carotid artery",
+            "external carotid",
+            "external carotid a.",
+            "from external carotid artery",
+            "branch of external carotid artery"
+          ],
+          "explanation": "Superficial temporal artery: origin \u2014 External carotid artery. Supplies \u2014 Temporal region and scalp.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-05-supply",
+          "question": "What region or organs does the superficial temporal artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Temporal region and scalp",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "temporal region and scalp"
+          ],
+          "explanation": "Superficial temporal artery: origin \u2014 External carotid artery. Supplies \u2014 Temporal region and scalp.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-06",
+      "name": "Occipital artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-06-origin",
+          "question": "Where does the occipital artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External carotid artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external carotid artery",
+            "external carotid",
+            "external carotid a.",
+            "from external carotid artery",
+            "branch of external carotid artery"
+          ],
+          "explanation": "Occipital artery: origin \u2014 External carotid artery. Supplies \u2014 Posterior scalp.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-06-supply",
+          "question": "What region or organs does the occipital artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior scalp",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior scalp"
+          ],
+          "explanation": "Occipital artery: origin \u2014 External carotid artery. Supplies \u2014 Posterior scalp.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-07",
+      "name": "Internal carotid artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-07-origin",
+          "question": "Where does the internal carotid artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common carotid artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "External carotid artery",
+            "Subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common carotid artery",
+            "common carotid",
+            "common carotid a.",
+            "from common carotid artery",
+            "branch of common carotid artery"
+          ],
+          "explanation": "Internal carotid artery: origin \u2014 Common carotid artery. Supplies \u2014 Brain and orbit through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-07-supply",
+          "question": "What region or organs does the internal carotid artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brain and orbit through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brain and orbit through its branches",
+            "brain",
+            "cerebrum"
+          ],
+          "explanation": "Internal carotid artery: origin \u2014 Common carotid artery. Supplies \u2014 Brain and orbit through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-08",
+      "name": "Vertebral artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-08-origin",
+          "question": "Where does the vertebral artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subclavian artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subclavian artery",
+            "subclavian",
+            "subclavian a.",
+            "from subclavian artery",
+            "branch of subclavian artery"
+          ],
+          "explanation": "Vertebral artery: origin \u2014 Subclavian artery. Supplies \u2014 Posterior brain circulation and spinal cord through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-08-supply",
+          "question": "What region or organs does the vertebral artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior brain circulation and spinal cord through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior brain circulation and spinal cord through its branches",
+            "posterior brain and spinal cord"
+          ],
+          "explanation": "Vertebral artery: origin \u2014 Subclavian artery. Supplies \u2014 Posterior brain circulation and spinal cord through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-09",
+      "name": "Basilar artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-09-origin",
+          "question": "Where does the basilar artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Union of the vertebral arteries",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "union of the vertebral arteries",
+            "vertebral arteries",
+            "vertebral artery",
+            "union of vertebral arteries"
+          ],
+          "explanation": "Basilar artery: origin \u2014 Union of the vertebral arteries. Supplies \u2014 Brainstem and posterior brain circulation through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-09-supply",
+          "question": "What region or organs does the basilar artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brainstem and posterior brain circulation through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brainstem and posterior brain circulation through its branches",
+            "brainstem"
+          ],
+          "explanation": "Basilar artery: origin \u2014 Union of the vertebral arteries. Supplies \u2014 Brainstem and posterior brain circulation through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-10",
+      "name": "Ascending aorta",
+      "expectedImageFile": "arteries/arteries-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e06a208d0a5b5fea4d24e05facc2a8a9933c82c53102bdfa9482181c20ac6ce8",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1120,
+          1560
+        ],
+        "tail": [
+          1341,
+          1450
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-10-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ascending aorta",
+            "Aortic arch",
+            "Brachiocephalic trunk",
+            "Right subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ascending aorta"
+          ],
+          "explanation": "Ascending aorta: origin \u2014 Left ventricle. Supplies \u2014 Heart through the coronary arteries.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-10-origin",
+          "question": "Where does the ascending aorta originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left ventricle",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left ventricle"
+          ],
+          "explanation": "Ascending aorta: origin \u2014 Left ventricle. Supplies \u2014 Heart through the coronary arteries.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-10-supply",
+          "question": "What region or organs does the ascending aorta supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Heart through the coronary arteries",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "heart through the coronary arteries",
+            "heart"
+          ],
+          "explanation": "Ascending aorta: origin \u2014 Left ventricle. Supplies \u2014 Heart through the coronary arteries.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-11",
+      "name": "Aortic arch",
+      "expectedImageFile": "arteries/arteries-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b21268190e2d87e98fbfa4cc098c3bc1af4da3ef26681d8cd937cfa9f4bfdbc1",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1214,
+          1476
+        ],
+        "tail": [
+          1435,
+          1367
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-11-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Aortic arch",
+            "Ascending aorta",
+            "Brachiocephalic trunk",
+            "Right subclavian artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "aortic arch"
+          ],
+          "explanation": "Aortic arch: origin \u2014 Ascending aorta. Supplies \u2014 Head, neck and upper limbs through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-11-origin",
+          "question": "Where does the aortic arch originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ascending aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ascending aorta",
+            "from ascending aorta",
+            "branch of ascending aorta",
+            "continuation of ascending aorta"
+          ],
+          "explanation": "Aortic arch: origin \u2014 Ascending aorta. Supplies \u2014 Head, neck and upper limbs through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-11-supply",
+          "question": "What region or organs does the aortic arch supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Head, neck and upper limbs through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "head, neck and upper limbs through its branches",
+            "head neck and upper limbs"
+          ],
+          "explanation": "Aortic arch: origin \u2014 Ascending aorta. Supplies \u2014 Head, neck and upper limbs through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-12",
+      "name": "Brachiocephalic trunk",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-12-origin",
+          "question": "Where does the brachiocephalic trunk originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Aortic arch",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "aortic arch",
+            "from aortic arch",
+            "branch of aortic arch"
+          ],
+          "explanation": "Brachiocephalic trunk: origin \u2014 Aortic arch. Supplies \u2014 Right head, neck and upper limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-12-supply",
+          "question": "What region or organs does the brachiocephalic trunk supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right head, neck and upper limb through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right head, neck and upper limb through its branches",
+            "right head neck and upper limb"
+          ],
+          "explanation": "Brachiocephalic trunk: origin \u2014 Aortic arch. Supplies \u2014 Right head, neck and upper limb through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-13",
+      "name": "Right subclavian artery",
+      "expectedImageFile": "arteries/arteries-13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7ea83e1c79168df12d409868e3797e6a418a4554a9f6f6a25ad4439405e2c124",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          879,
+          1284
+        ],
+        "tail": [
+          1099,
+          1175
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-13-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right subclavian artery",
+            "Ascending aorta",
+            "Aortic arch",
+            "Brachiocephalic trunk"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right subclavian artery",
+            "right subclavian",
+            "right subclavian a."
+          ],
+          "explanation": "Right subclavian artery: origin \u2014 Brachiocephalic trunk. Supplies \u2014 Right upper limb and other regions through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-13-origin",
+          "question": "Where does the right subclavian artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachiocephalic trunk",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachiocephalic trunk",
+            "from brachiocephalic trunk",
+            "branch of brachiocephalic trunk"
+          ],
+          "explanation": "Right subclavian artery: origin \u2014 Brachiocephalic trunk. Supplies \u2014 Right upper limb and other regions through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-13-supply",
+          "question": "What region or organs does the right subclavian artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right upper limb and other regions through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right upper limb and other regions through its branches",
+            "right upper limb"
+          ],
+          "explanation": "Right subclavian artery: origin \u2014 Brachiocephalic trunk. Supplies \u2014 Right upper limb and other regions through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-14",
+      "name": "Left subclavian artery",
+      "expectedImageFile": "arteries/arteries-14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d6b45e08e85557ce01272bfb5f47d29b6bc4c6ab2009ff949b576141138f072c",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1474,
+          1354
+        ],
+        "tail": [
+          1253,
+          1245
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-14-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left subclavian artery",
+            "Ascending aorta",
+            "Aortic arch",
+            "Brachiocephalic trunk"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left subclavian artery",
+            "left subclavian",
+            "left subclavian a."
+          ],
+          "explanation": "Left subclavian artery: origin \u2014 Aortic arch. Supplies \u2014 Left upper limb and other regions through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-14-origin",
+          "question": "Where does the left subclavian artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Aortic arch",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "aortic arch",
+            "from aortic arch",
+            "branch of aortic arch"
+          ],
+          "explanation": "Left subclavian artery: origin \u2014 Aortic arch. Supplies \u2014 Left upper limb and other regions through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-14-supply",
+          "question": "What region or organs does the left subclavian artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left upper limb and other regions through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left upper limb and other regions through its branches",
+            "left upper limb"
+          ],
+          "explanation": "Left subclavian artery: origin \u2014 Aortic arch. Supplies \u2014 Left upper limb and other regions through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-15",
+      "name": "Thoracic aorta",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-15-origin",
+          "question": "Where does the thoracic aorta originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Aortic arch",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "aortic arch",
+            "from aortic arch",
+            "branch of aortic arch",
+            "continuation of aortic arch"
+          ],
+          "explanation": "Thoracic aorta: origin \u2014 Aortic arch. Supplies \u2014 Thoracic wall and thoracic viscera through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-15-supply",
+          "question": "What region or organs does the thoracic aorta supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thoracic wall and thoracic viscera through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "thoracic wall and thoracic viscera through its branches",
+            "thorax",
+            "chest wall and thoracic organs"
+          ],
+          "explanation": "Thoracic aorta: origin \u2014 Aortic arch. Supplies \u2014 Thoracic wall and thoracic viscera through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-16",
+      "name": "Right coronary artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-16-origin",
+          "question": "Where does the right coronary artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ascending aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ascending aorta",
+            "from ascending aorta",
+            "branch of ascending aorta"
+          ],
+          "explanation": "Right coronary artery: origin \u2014 Ascending aorta. Supplies \u2014 Heart muscle.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-16-supply",
+          "question": "What region or organs does the right coronary artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Heart muscle",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "heart muscle",
+            "heart",
+            "myocardium"
+          ],
+          "explanation": "Right coronary artery: origin \u2014 Ascending aorta. Supplies \u2014 Heart muscle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-17",
+      "name": "Left coronary artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-17-origin",
+          "question": "Where does the left coronary artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ascending aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ascending aorta",
+            "from ascending aorta",
+            "branch of ascending aorta"
+          ],
+          "explanation": "Left coronary artery: origin \u2014 Ascending aorta. Supplies \u2014 Heart muscle.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-17-supply",
+          "question": "What region or organs does the left coronary artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Heart muscle",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "heart muscle",
+            "heart",
+            "myocardium"
+          ],
+          "explanation": "Left coronary artery: origin \u2014 Ascending aorta. Supplies \u2014 Heart muscle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-18",
+      "name": "Axillary artery",
+      "expectedImageFile": "arteries/arteries-18.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "84dedca081352c1a59f6b9fe398866468394976c423e66a9aeb01ee13188ec8b",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1625,
+          1502
+        ],
+        "tail": [
+          1404,
+          1393
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-18-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary artery",
+            "Brachial artery",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary artery",
+            "axillary",
+            "axillary a."
+          ],
+          "explanation": "Axillary artery: origin \u2014 Subclavian artery. Supplies \u2014 Axilla and shoulder.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-18-origin",
+          "question": "Where does the axillary artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subclavian artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subclavian artery",
+            "subclavian",
+            "subclavian a.",
+            "from subclavian artery",
+            "branch of subclavian artery",
+            "continuation of subclavian artery"
+          ],
+          "explanation": "Axillary artery: origin \u2014 Subclavian artery. Supplies \u2014 Axilla and shoulder.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-18-supply",
+          "question": "What region or organs does the axillary artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axilla and shoulder",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axilla and shoulder"
+          ],
+          "explanation": "Axillary artery: origin \u2014 Subclavian artery. Supplies \u2014 Axilla and shoulder.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-19",
+      "name": "Brachial artery",
+      "expectedImageFile": "arteries/arteries-19.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e11ab846b0c5a3956476d8350193474880a7a7e2a197b2032836445541df6ba0",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1765,
+          1853
+        ],
+        "tail": [
+          1544,
+          1744
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-19-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial artery",
+            "Axillary artery",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial artery",
+            "brachial",
+            "brachial a."
+          ],
+          "explanation": "Brachial artery: origin \u2014 Axillary artery. Supplies \u2014 Arm.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-19-origin",
+          "question": "Where does the brachial artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary artery",
+            "axillary",
+            "axillary a.",
+            "from axillary artery",
+            "branch of axillary artery",
+            "continuation of axillary artery"
+          ],
+          "explanation": "Brachial artery: origin \u2014 Axillary artery. Supplies \u2014 Arm.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-19-supply",
+          "question": "What region or organs does the brachial artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Arm",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "arm"
+          ],
+          "explanation": "Brachial artery: origin \u2014 Axillary artery. Supplies \u2014 Arm.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-20",
+      "name": "Radial artery",
+      "expectedImageFile": "arteries/arteries-20.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2dad84923d5efe66159acf344cbbd070a9258a95269bf275006f705a781474ac",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1760,
+          606
+        ],
+        "tail": [
+          1468,
+          462
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-20-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Radial artery",
+            "Ulnar artery",
+            "Deep palmar arch",
+            "Common carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "radial artery",
+            "radial",
+            "radial a."
+          ],
+          "explanation": "Radial artery: origin \u2014 Brachial artery. Supplies \u2014 Lateral forearm and hand.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-20-origin",
+          "question": "Where does the radial artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial artery",
+            "brachial",
+            "brachial a.",
+            "from brachial artery",
+            "branch of brachial artery"
+          ],
+          "explanation": "Radial artery: origin \u2014 Brachial artery. Supplies \u2014 Lateral forearm and hand.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-20-supply",
+          "question": "What region or organs does the radial artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral forearm and hand",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral forearm and hand"
+          ],
+          "explanation": "Radial artery: origin \u2014 Brachial artery. Supplies \u2014 Lateral forearm and hand.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-21",
+      "name": "Ulnar artery",
+      "expectedImageFile": "arteries/arteries-21.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "78cad8bc0524994a34e911cf50f4829b2cd1b9554a426c0f77aef4dcd7cfbf72",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          2008,
+          568
+        ],
+        "tail": [
+          1716,
+          424
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-21-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ulnar artery",
+            "Radial artery",
+            "Deep palmar arch",
+            "Common carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ulnar artery",
+            "ulnar",
+            "ulnar a."
+          ],
+          "explanation": "Ulnar artery: origin \u2014 Brachial artery. Supplies \u2014 Medial forearm and hand.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-21-origin",
+          "question": "Where does the ulnar artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial artery",
+            "brachial",
+            "brachial a.",
+            "from brachial artery",
+            "branch of brachial artery"
+          ],
+          "explanation": "Ulnar artery: origin \u2014 Brachial artery. Supplies \u2014 Medial forearm and hand.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-21-supply",
+          "question": "What region or organs does the ulnar artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial forearm and hand",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial forearm and hand"
+          ],
+          "explanation": "Ulnar artery: origin \u2014 Brachial artery. Supplies \u2014 Medial forearm and hand.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-22",
+      "name": "Deep palmar arch",
+      "expectedImageFile": "arteries/arteries-22.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5813d3c3f1ce6b9ee350a5bc010044e3ec3ea4015665e69235db2549e5133012",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1926,
+          834
+        ],
+        "tail": [
+          1633,
+          689
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-22-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deep palmar arch",
+            "Radial artery",
+            "Ulnar artery",
+            "Common carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deep palmar arch",
+            "deep palmar arterial arch"
+          ],
+          "explanation": "Deep palmar arch: origin \u2014 Radial artery with contribution from the deep branch of the ulnar artery. Supplies \u2014 Palm and fingers. The deep arch is formed mainly by the radial artery with an ulnar contribution.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-22-origin",
+          "question": "Where does the deep palmar arch originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Radial artery with contribution from the deep branch of the ulnar artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "radial artery with contribution from the deep branch of the ulnar artery",
+            "radial artery",
+            "radial and ulnar arteries",
+            "radial artery and deep branch of ulnar artery",
+            "radial artery with contribution from the deep branch of the ulnar",
+            "radial artery with contribution from the deep branch of the ulnar a.",
+            "from radial artery with contribution from the deep branch of the ulnar artery",
+            "branch of radial artery with contribution from the deep branch of the ulnar artery"
+          ],
+          "explanation": "Deep palmar arch: origin \u2014 Radial artery with contribution from the deep branch of the ulnar artery. Supplies \u2014 Palm and fingers. The deep arch is formed mainly by the radial artery with an ulnar contribution.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-22-supply",
+          "question": "What region or organs does the deep palmar arch supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Palm and fingers",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "palm and fingers"
+          ],
+          "explanation": "Deep palmar arch: origin \u2014 Radial artery with contribution from the deep branch of the ulnar artery. Supplies \u2014 Palm and fingers. The deep arch is formed mainly by the radial artery with an ulnar contribution.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-23",
+      "name": "Celiac trunk",
+      "expectedImageFile": "arteries/arteries-23.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5b07a8c680d6903f07a61c219b4373f6d513661b365a6793ff65f1e05dfce573",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1214,
+          2280
+        ],
+        "tail": [
+          1435,
+          2170
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-23-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery",
+            "Splenic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "celiac trunk",
+            "coeliac trunk",
+            "celiac artery",
+            "coeliac artery"
+          ],
+          "explanation": "Celiac trunk: origin \u2014 Abdominal aorta. Supplies \u2014 Upper abdominal viscera through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-23-origin",
+          "question": "Where does the celiac trunk originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Celiac trunk: origin \u2014 Abdominal aorta. Supplies \u2014 Upper abdominal viscera through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-23-supply",
+          "question": "What region or organs does the celiac trunk supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Upper abdominal viscera through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "upper abdominal viscera through its branches",
+            "upper abdominal viscera"
+          ],
+          "explanation": "Celiac trunk: origin \u2014 Abdominal aorta. Supplies \u2014 Upper abdominal viscera through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-24",
+      "name": "Left gastric artery",
+      "expectedImageFile": "arteries/arteries-24.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "3db246e88e71bf45e7d3d239a69835174b13888a0790d6ac751533685b9c8dfb",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1222,
+          2176
+        ],
+        "tail": [
+          1443,
+          2066
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-24-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left gastric artery",
+            "Celiac trunk",
+            "Common hepatic artery",
+            "Splenic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left gastric artery",
+            "left gastric",
+            "left gastric a."
+          ],
+          "explanation": "Left gastric artery: origin \u2014 Celiac trunk. Supplies \u2014 Stomach and inferior esophagus.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-24-origin",
+          "question": "Where does the left gastric artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Celiac trunk",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "celiac trunk",
+            "from celiac trunk",
+            "branch of celiac trunk"
+          ],
+          "explanation": "Left gastric artery: origin \u2014 Celiac trunk. Supplies \u2014 Stomach and inferior esophagus.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-24-supply",
+          "question": "What region or organs does the left gastric artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Stomach and inferior esophagus",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "stomach and inferior esophagus"
+          ],
+          "explanation": "Left gastric artery: origin \u2014 Celiac trunk. Supplies \u2014 Stomach and inferior esophagus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-25",
+      "name": "Common hepatic artery",
+      "expectedImageFile": "arteries/arteries-25.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "4f34d2b069afee83d2ac3bea27c29e1a5d7e03e2575a13930465ea9d4e5895a5",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1071,
+          2259
+        ],
+        "tail": [
+          1292,
+          2150
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-25-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common hepatic artery",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Splenic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common hepatic artery",
+            "common hepatic",
+            "common hepatic a."
+          ],
+          "explanation": "Common hepatic artery: origin \u2014 Celiac trunk. Supplies \u2014 Liver, gallbladder, stomach, duodenum and pancreas through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-25-origin",
+          "question": "Where does the common hepatic artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Celiac trunk",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "celiac trunk",
+            "from celiac trunk",
+            "branch of celiac trunk"
+          ],
+          "explanation": "Common hepatic artery: origin \u2014 Celiac trunk. Supplies \u2014 Liver, gallbladder, stomach, duodenum and pancreas through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-25-supply",
+          "question": "What region or organs does the common hepatic artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Liver, gallbladder, stomach, duodenum and pancreas through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "liver, gallbladder, stomach, duodenum and pancreas through its branches",
+            "liver gallbladder and pancreas"
+          ],
+          "explanation": "Common hepatic artery: origin \u2014 Celiac trunk. Supplies \u2014 Liver, gallbladder, stomach, duodenum and pancreas through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-26",
+      "name": "Splenic artery",
+      "expectedImageFile": "arteries/arteries-26.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "095d9b02d9090d7eda3079ce33fe0cbc78fc5f4e5239b8482f2bbae3fe7d0f3d",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1315,
+          2246
+        ],
+        "tail": [
+          1094,
+          2137
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-26-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Splenic artery",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "splenic artery",
+            "splenic",
+            "splenic a."
+          ],
+          "explanation": "Splenic artery: origin \u2014 Celiac trunk. Supplies \u2014 Spleen, pancreas and stomach.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-26-origin",
+          "question": "Where does the splenic artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Celiac trunk",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "celiac trunk",
+            "from celiac trunk",
+            "branch of celiac trunk"
+          ],
+          "explanation": "Splenic artery: origin \u2014 Celiac trunk. Supplies \u2014 Spleen, pancreas and stomach.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-26-supply",
+          "question": "What region or organs does the splenic artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spleen, pancreas and stomach",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "spleen, pancreas and stomach"
+          ],
+          "explanation": "Splenic artery: origin \u2014 Celiac trunk. Supplies \u2014 Spleen, pancreas and stomach.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-27",
+      "name": "Superior mesenteric artery",
+      "expectedImageFile": "arteries/arteries-27.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7be6bdc07cb00a019297b22f9c87561f38bf15608a8a81a509d81ff467422d6f",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1219,
+          2345
+        ],
+        "tail": [
+          1440,
+          2235
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-27-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior mesenteric artery",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superior mesenteric artery",
+            "superior mesenteric",
+            "superior mesenteric a."
+          ],
+          "explanation": "Superior mesenteric artery: origin \u2014 Abdominal aorta. Supplies \u2014 Midgut: distal duodenum, small intestine and proximal colon.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-27-origin",
+          "question": "Where does the superior mesenteric artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Superior mesenteric artery: origin \u2014 Abdominal aorta. Supplies \u2014 Midgut: distal duodenum, small intestine and proximal colon.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-27-supply",
+          "question": "What region or organs does the superior mesenteric artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Midgut: distal duodenum, small intestine and proximal colon",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "midgut: distal duodenum, small intestine and proximal colon",
+            "midgut",
+            "small intestine and proximal colon"
+          ],
+          "explanation": "Superior mesenteric artery: origin \u2014 Abdominal aorta. Supplies \u2014 Midgut: distal duodenum, small intestine and proximal colon.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-28",
+      "name": "Suprarenal artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-28-origin",
+          "question": "According to the supplied lab table, where does the suprarenal artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Suprarenal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Adrenal glands. The table describes the middle suprarenal artery from the abdominal aorta; suprarenal arteries also arise from inferior phrenic and renal arteries.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-28-supply",
+          "question": "What region or organs does the suprarenal artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Adrenal glands",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "adrenal glands"
+          ],
+          "explanation": "Suprarenal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Adrenal glands. The table describes the middle suprarenal artery from the abdominal aorta; suprarenal arteries also arise from inferior phrenic and renal arteries.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-29",
+      "name": "Renal artery",
+      "expectedImageFile": "arteries/arteries-29.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "520a94fc8c41a42835f72fa5e65a246c8f362d5a02a177d0acedcbc8b5057626",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1263,
+          2391
+        ],
+        "tail": [
+          1484,
+          2282
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-29-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Renal artery",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "renal artery",
+            "renal arteries",
+            "renal",
+            "renal a."
+          ],
+          "explanation": "Renal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Kidneys.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-29-origin",
+          "question": "Where does the renal artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Renal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Kidneys.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-29-supply",
+          "question": "What region or organs does the renal artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Kidneys",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "kidneys"
+          ],
+          "explanation": "Renal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Kidneys.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-30",
+      "name": "Gonadal artery",
+      "expectedImageFile": "arteries/arteries-30.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9e0ed0070c319fce7508c8942c698845570c6a551ad3c830c75fff11e246e5ea",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1333,
+          2573
+        ],
+        "tail": [
+          1112,
+          2464
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-30-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Gonadal artery",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "gonadal artery",
+            "testicular artery",
+            "ovarian artery",
+            "gonadal",
+            "gonadal a."
+          ],
+          "explanation": "Gonadal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Ovaries or testes.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-30-origin",
+          "question": "Where does the gonadal artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Gonadal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Ovaries or testes.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-30-supply",
+          "question": "What region or organs does the gonadal artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ovaries or testes",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ovaries or testes"
+          ],
+          "explanation": "Gonadal artery: origin \u2014 Abdominal aorta. Supplies \u2014 Ovaries or testes.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-31",
+      "name": "Lumbar artery",
+      "expectedImageFile": "arteries/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-31-origin",
+          "question": "Where does the lumbar artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Lumbar artery: origin \u2014 Abdominal aorta. Supplies \u2014 Posterior abdominal wall and spinal structures.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-31-supply",
+          "question": "What region or organs does the lumbar artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior abdominal wall and spinal structures",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior abdominal wall and spinal structures"
+          ],
+          "explanation": "Lumbar artery: origin \u2014 Abdominal aorta. Supplies \u2014 Posterior abdominal wall and spinal structures.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-32",
+      "name": "Inferior mesenteric artery",
+      "expectedImageFile": "arteries/arteries-32.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b8f9cd6ccecced6dc54528a57f4dbbea2559336822d50eb6ae82dde4015d20d2",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1276,
+          2695
+        ],
+        "tail": [
+          1497,
+          2586
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-32-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior mesenteric artery",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior mesenteric artery",
+            "inferior mesenteric",
+            "inferior mesenteric a."
+          ],
+          "explanation": "Inferior mesenteric artery: origin \u2014 Abdominal aorta. Supplies \u2014 Distal colon and upper rectum.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-32-origin",
+          "question": "Where does the inferior mesenteric artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Inferior mesenteric artery: origin \u2014 Abdominal aorta. Supplies \u2014 Distal colon and upper rectum.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-32-supply",
+          "question": "What region or organs does the inferior mesenteric artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal colon and upper rectum",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "distal colon and upper rectum"
+          ],
+          "explanation": "Inferior mesenteric artery: origin \u2014 Abdominal aorta. Supplies \u2014 Distal colon and upper rectum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-33",
+      "name": "Common iliac artery",
+      "expectedImageFile": "arteries/arteries-33.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "99cbbd845148dad5883fe6351cba13d3aadd557f186673938d81e7a5e770834b",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1223,
+          131
+        ],
+        "tail": [
+          1516,
+          69
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-33-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common iliac artery",
+            "Median sacral artery",
+            "Internal iliac artery",
+            "External iliac artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common iliac artery",
+            "common iliac arteries",
+            "common iliac",
+            "common iliac a."
+          ],
+          "explanation": "Common iliac artery: origin \u2014 Abdominal aorta. Supplies \u2014 Pelvis and lower limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-33-origin",
+          "question": "Where does the common iliac artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Common iliac artery: origin \u2014 Abdominal aorta. Supplies \u2014 Pelvis and lower limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-33-supply",
+          "question": "What region or organs does the common iliac artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pelvis and lower limb through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pelvis and lower limb through its branches"
+          ],
+          "explanation": "Common iliac artery: origin \u2014 Abdominal aorta. Supplies \u2014 Pelvis and lower limb through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-34",
+      "name": "Median sacral artery",
+      "expectedImageFile": "arteries/arteries-34.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "df565ee23963e7de48386f2564ab22b52bcd4d1db1306c6b4de4bf4ef03aa8a5",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1140,
+          251
+        ],
+        "tail": [
+          1433,
+          107
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-34-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Median sacral artery",
+            "Common iliac artery",
+            "Internal iliac artery",
+            "External iliac artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "median sacral artery",
+            "middle sacral artery",
+            "median sacral",
+            "median sacral a."
+          ],
+          "explanation": "Median sacral artery: origin \u2014 Abdominal aorta. Supplies \u2014 Sacrum and coccyx.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-34-origin",
+          "question": "Where does the median sacral artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "from abdominal aorta",
+            "branch of abdominal aorta"
+          ],
+          "explanation": "Median sacral artery: origin \u2014 Abdominal aorta. Supplies \u2014 Sacrum and coccyx.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-34-supply",
+          "question": "What region or organs does the median sacral artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum and coccyx",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sacrum and coccyx"
+          ],
+          "explanation": "Median sacral artery: origin \u2014 Abdominal aorta. Supplies \u2014 Sacrum and coccyx.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-35",
+      "name": "Abdominal aorta",
+      "expectedImageFile": "arteries/arteries-35.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "fcadc5664df2f4c151fe773783c7e3dd83f196ff179bc11cb13d80e5dfdee809",
+      "sourceImageFile": "arteries/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1214,
+          2571
+        ],
+        "tail": [
+          1435,
+          2462
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-35-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Celiac trunk",
+            "Left gastric artery",
+            "Common hepatic artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta"
+          ],
+          "explanation": "Abdominal aorta: origin \u2014 Thoracic aorta. Supplies \u2014 Abdominal organs, abdominal wall, pelvis and lower limbs through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-35-origin",
+          "question": "Where does the abdominal aorta originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thoracic aorta",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "thoracic aorta",
+            "from thoracic aorta",
+            "branch of thoracic aorta",
+            "continuation of thoracic aorta"
+          ],
+          "explanation": "Abdominal aorta: origin \u2014 Thoracic aorta. Supplies \u2014 Abdominal organs, abdominal wall, pelvis and lower limbs through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-35-supply",
+          "question": "What region or organs does the abdominal aorta supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal organs, abdominal wall, pelvis and lower limbs through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal organs, abdominal wall, pelvis and lower limbs through its branches",
+            "abdomen pelvis and lower limbs"
+          ],
+          "explanation": "Abdominal aorta: origin \u2014 Thoracic aorta. Supplies \u2014 Abdominal organs, abdominal wall, pelvis and lower limbs through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-36",
+      "name": "Internal iliac artery",
+      "expectedImageFile": "arteries/arteries-36.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "4aef4522bb9c6564bcd2859f9e3910a7c77438b14ec1119d5d2659ba6c08c01b",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1226,
+          241
+        ],
+        "tail": [
+          1519,
+          96
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-36-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal iliac artery",
+            "Common iliac artery",
+            "Median sacral artery",
+            "External iliac artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal iliac artery",
+            "internal iliac",
+            "internal iliac a."
+          ],
+          "explanation": "Internal iliac artery: origin \u2014 Common iliac artery. Supplies \u2014 Pelvic wall and viscera, gluteal region and perineum.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-36-origin",
+          "question": "Where does the internal iliac artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common iliac artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common iliac artery",
+            "common iliac",
+            "common iliac a.",
+            "from common iliac artery",
+            "branch of common iliac artery"
+          ],
+          "explanation": "Internal iliac artery: origin \u2014 Common iliac artery. Supplies \u2014 Pelvic wall and viscera, gluteal region and perineum.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-36-supply",
+          "question": "What region or organs does the internal iliac artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pelvic wall and viscera, gluteal region and perineum",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pelvic wall and viscera, gluteal region and perineum",
+            "pelvic wall and viscera",
+            "pelvis"
+          ],
+          "explanation": "Internal iliac artery: origin \u2014 Common iliac artery. Supplies \u2014 Pelvic wall and viscera, gluteal region and perineum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-37",
+      "name": "External iliac artery",
+      "expectedImageFile": "arteries/arteries-37.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f397d217a340e150c7411212ecaf54a1910430dc26192b67b22de2d70a143b6a",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1350,
+          379
+        ],
+        "tail": [
+          1058,
+          234
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-37-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External iliac artery",
+            "Common iliac artery",
+            "Median sacral artery",
+            "Internal iliac artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external iliac artery",
+            "external iliac",
+            "external iliac a."
+          ],
+          "explanation": "External iliac artery: origin \u2014 Common iliac artery. Supplies \u2014 Lower limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-37-origin",
+          "question": "Where does the external iliac artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common iliac artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common iliac artery",
+            "common iliac",
+            "common iliac a.",
+            "from common iliac artery",
+            "branch of common iliac artery"
+          ],
+          "explanation": "External iliac artery: origin \u2014 Common iliac artery. Supplies \u2014 Lower limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-37-supply",
+          "question": "What region or organs does the external iliac artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lower limb through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lower limb through its branches",
+            "lower limb"
+          ],
+          "explanation": "External iliac artery: origin \u2014 Common iliac artery. Supplies \u2014 Lower limb through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-38",
+      "name": "Femoral artery",
+      "expectedImageFile": "arteries/arteries-38.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e653d4bd90789da5f44a25d5bf1e23af34c8be208cec52893b892f2b84424e85",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1330,
+          965
+        ],
+        "tail": [
+          1037,
+          820
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-38-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femoral artery",
+            "Popliteal artery",
+            "Anterior tibial artery",
+            "Dorsalis pedis artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femoral artery",
+            "femoral",
+            "femoral a."
+          ],
+          "explanation": "Femoral artery: origin \u2014 External iliac artery. Supplies \u2014 Thigh and lower limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-38-origin",
+          "question": "Where does the femoral artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External iliac artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external iliac artery",
+            "external iliac",
+            "external iliac a.",
+            "from external iliac artery",
+            "branch of external iliac artery",
+            "continuation of external iliac artery"
+          ],
+          "explanation": "Femoral artery: origin \u2014 External iliac artery. Supplies \u2014 Thigh and lower limb through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-38-supply",
+          "question": "What region or organs does the femoral artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Thigh and lower limb through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "thigh and lower limb through its branches",
+            "thigh",
+            "thigh muscles"
+          ],
+          "explanation": "Femoral artery: origin \u2014 External iliac artery. Supplies \u2014 Thigh and lower limb through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-39",
+      "name": "Popliteal artery",
+      "expectedImageFile": "arteries/arteries-39.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9c17f8a6dc01201f213f1b2503dab0098d10e0b2761b6620848025c186b92541",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1275,
+          1681
+        ],
+        "tail": [
+          1567,
+          1536
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-39-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal artery",
+            "Femoral artery",
+            "Anterior tibial artery",
+            "Dorsalis pedis artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal artery",
+            "popliteal",
+            "popliteal a."
+          ],
+          "explanation": "Popliteal artery: origin \u2014 Femoral artery. Supplies \u2014 Knee and lower leg through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-39-origin",
+          "question": "Where does the popliteal artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femoral artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femoral artery",
+            "femoral",
+            "femoral a.",
+            "from femoral artery",
+            "branch of femoral artery",
+            "continuation of femoral artery"
+          ],
+          "explanation": "Popliteal artery: origin \u2014 Femoral artery. Supplies \u2014 Knee and lower leg through its branches.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-39-supply",
+          "question": "What region or organs does the popliteal artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Knee and lower leg through its branches",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "knee and lower leg through its branches",
+            "knee"
+          ],
+          "explanation": "Popliteal artery: origin \u2014 Femoral artery. Supplies \u2014 Knee and lower leg through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-40",
+      "name": "Anterior tibial artery",
+      "expectedImageFile": "arteries/arteries-40.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "ade3bb39b0e22813ea1a3e3ba126d435d510608871364a94782d35cc36625f6e",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1306,
+          1909
+        ],
+        "tail": [
+          1013,
+          1764
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-40-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior tibial artery",
+            "Femoral artery",
+            "Popliteal artery",
+            "Dorsalis pedis artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior tibial artery",
+            "anterior tibial",
+            "anterior tibial a."
+          ],
+          "explanation": "Anterior tibial artery: origin \u2014 Popliteal artery. Supplies \u2014 Anterior lower leg.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-40-origin",
+          "question": "Where does the anterior tibial artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal artery",
+            "popliteal",
+            "popliteal a.",
+            "from popliteal artery",
+            "branch of popliteal artery"
+          ],
+          "explanation": "Anterior tibial artery: origin \u2014 Popliteal artery. Supplies \u2014 Anterior lower leg.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-40-supply",
+          "question": "What region or organs does the anterior tibial artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior lower leg",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior lower leg",
+            "anterior lower leg muscles"
+          ],
+          "explanation": "Anterior tibial artery: origin \u2014 Popliteal artery. Supplies \u2014 Anterior lower leg.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-41",
+      "name": "Dorsalis pedis artery",
+      "expectedImageFile": "arteries/arteries-41.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "cfcda0f4215d8da7e00cf7b4b8a380d31676a0ca8d1c7751eafdd67b15acb046",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          827,
+          3293
+        ],
+        "tail": [
+          1120,
+          3149
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-41-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsalis pedis artery",
+            "Femoral artery",
+            "Popliteal artery",
+            "Anterior tibial artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsalis pedis artery",
+            "dorsal pedal artery",
+            "dorsalis pedis",
+            "dorsal pedal",
+            "dorsalis pedis a."
+          ],
+          "explanation": "Dorsalis pedis artery: origin \u2014 Anterior tibial artery. Supplies \u2014 Dorsal foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-41-origin",
+          "question": "Where does the dorsalis pedis artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior tibial artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior tibial artery",
+            "anterior tibial",
+            "anterior tibial a.",
+            "from anterior tibial artery",
+            "branch of anterior tibial artery",
+            "continuation of anterior tibial artery"
+          ],
+          "explanation": "Dorsalis pedis artery: origin \u2014 Anterior tibial artery. Supplies \u2014 Dorsal foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-41-supply",
+          "question": "What region or organs does the dorsalis pedis artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal foot",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal foot"
+          ],
+          "explanation": "Dorsalis pedis artery: origin \u2014 Anterior tibial artery. Supplies \u2014 Dorsal foot.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-42",
+      "name": "Posterior tibial artery",
+      "expectedImageFile": "arteries/arteries-42.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2ac812ffbdb07ce9c9236a99b6e67b13879305d6aac6ec07a3b7223117044764",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1226,
+          2567
+        ],
+        "tail": [
+          1519,
+          2422
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-42-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior tibial artery",
+            "Femoral artery",
+            "Popliteal artery",
+            "Anterior tibial artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior tibial artery",
+            "posterior tibial",
+            "posterior tibial a."
+          ],
+          "explanation": "Posterior tibial artery: origin \u2014 Popliteal artery via the tibioperoneal trunk. Supplies \u2014 Posterior lower leg and plantar foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-42-origin",
+          "question": "Where does the posterior tibial artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal artery via the tibioperoneal trunk",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal artery via the tibioperoneal trunk",
+            "popliteal artery",
+            "tibioperoneal trunk",
+            "from popliteal artery via the tibioperoneal trunk",
+            "branch of popliteal artery via the tibioperoneal trunk"
+          ],
+          "explanation": "Posterior tibial artery: origin \u2014 Popliteal artery via the tibioperoneal trunk. Supplies \u2014 Posterior lower leg and plantar foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-42-supply",
+          "question": "What region or organs does the posterior tibial artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior lower leg and plantar foot",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior lower leg and plantar foot",
+            "posterior lower leg muscles"
+          ],
+          "explanation": "Posterior tibial artery: origin \u2014 Popliteal artery via the tibioperoneal trunk. Supplies \u2014 Posterior lower leg and plantar foot.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-43",
+      "name": "Fibular artery",
+      "expectedImageFile": "arteries/arteries-43.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "29731ea04dba0b3fa2d9bb8caf8136cf89140fc0f9eee0558d8f9b86ea0adbdd",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1268,
+          2150
+        ],
+        "tail": [
+          1561,
+          2005
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-43-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fibular artery",
+            "Femoral artery",
+            "Popliteal artery",
+            "Anterior tibial artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "fibular artery",
+            "peroneal artery",
+            "fibular",
+            "fibular a."
+          ],
+          "explanation": "Fibular artery: origin \u2014 Posterior tibial artery in the supplied lab table. Supplies \u2014 Lateral lower leg. The table simplifies its origin as posterior tibial; the fibular artery commonly arises from the tibioperoneal trunk.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-43-origin",
+          "question": "According to the supplied lab table, where does the fibular artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior tibial artery in the supplied lab table",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior tibial artery in the supplied lab table",
+            "posterior tibial artery",
+            "tibioperoneal trunk"
+          ],
+          "explanation": "Fibular artery: origin \u2014 Posterior tibial artery in the supplied lab table. Supplies \u2014 Lateral lower leg. The table simplifies its origin as posterior tibial; the fibular artery commonly arises from the tibioperoneal trunk.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-43-supply",
+          "question": "What region or organs does the fibular artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral lower leg",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral lower leg",
+            "lateral lower leg muscles"
+          ],
+          "explanation": "Fibular artery: origin \u2014 Posterior tibial artery in the supplied lab table. Supplies \u2014 Lateral lower leg. The table simplifies its origin as posterior tibial; the fibular artery commonly arises from the tibioperoneal trunk.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-44",
+      "name": "Arcuate artery",
+      "expectedImageFile": "arteries/arteries-44.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "192aac8d7fc127491112f72b33ee826447c753d6bae484e68058c88c55cc4c21",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          796,
+          3497
+        ],
+        "tail": [
+          1089,
+          3352
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-arteries-44-identification",
+          "question": "Which artery is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Arcuate artery",
+            "Femoral artery",
+            "Popliteal artery",
+            "Anterior tibial artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "arcuate artery",
+            "arcuate",
+            "arcuate a."
+          ],
+          "explanation": "Arcuate artery: origin \u2014 Dorsalis pedis artery. Supplies \u2014 Dorsal foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-44-origin",
+          "question": "Where does the arcuate artery originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsalis pedis artery",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsalis pedis artery",
+            "dorsalis pedis",
+            "dorsalis pedis a.",
+            "from dorsalis pedis artery",
+            "branch of dorsalis pedis artery"
+          ],
+          "explanation": "Arcuate artery: origin \u2014 Dorsalis pedis artery. Supplies \u2014 Dorsal foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-44-supply",
+          "question": "What region or organs does the arcuate artery supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Dorsal foot",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "dorsal foot",
+            "foot"
+          ],
+          "explanation": "Arcuate artery: origin \u2014 Dorsalis pedis artery. Supplies \u2014 Dorsal foot.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "arteries-45",
+      "name": "Plantar arch",
+      "expectedImageFile": "arteries/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "arteries/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-arteries-45-origin",
+          "question": "Where does the plantar arch originate?",
+          "questionKind": "origin",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior tibial artery through plantar branches, with contribution from dorsalis pedis",
+            "Left: aortic arch; right: brachiocephalic trunk",
+            "Common carotid artery",
+            "External carotid artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior tibial artery through plantar branches, with contribution from dorsalis pedis",
+            "posterior tibial artery",
+            "lateral plantar artery",
+            "lateral plantar artery and deep plantar branch of dorsalis pedis"
+          ],
+          "explanation": "Plantar arch: origin \u2014 Posterior tibial artery through plantar branches, with contribution from dorsalis pedis. Supplies \u2014 Plantar foot.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-arteries-45-supply",
+          "question": "What region or organs does the plantar arch supply?",
+          "questionKind": "supply",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Plantar foot",
+            "Head and neck through its branches",
+            "Extracranial head and neck structures",
+            "Face"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "plantar foot",
+            "foot"
+          ],
+          "explanation": "Plantar arch: origin \u2014 Posterior tibial artery through plantar branches, with contribution from dorsalis pedis. Supplies \u2014 Plantar foot.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}

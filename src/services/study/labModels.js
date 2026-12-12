@@ -1,3 +1,4 @@
+import { labDetailsMask, includeLabQuestion } from './labDetails.js';
 import { configureMuscleFunctions } from './muscleFunctions.js';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +10,9 @@ export const LAB_MODELS = loadModels('early-development.json');
 const nerveModels = loadModels('nerves.json');
 const eyeAnatomyModels = loadModels('eye-anatomy.json');
 const headNeckMuscles = loadModels('head-neck-muscles.json');
+const arteryModels = loadModels('arteries.json');
 export const LAB_SETS = [
+    { id: 'arteries', title: 'Arteries', category: 'blood-vessels', showStructureList: true, imageCount: 2, optionalDetails: true, models: arteryModels, pendingStructures: arteryModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their origin and supply questions are available when enabled.' },
     { id: 'skin-model', title: '3D Skin Model', category: 'integumentary', showStructureList: true, sharedPhoto: true, models: loadModels('skin-model.json') },
     { id: 'compound-microscope', title: 'Anatomy of the Compound Microscope', category: 'histology', showStructureList: true, sharedPhoto: true, models: loadModels('compound-microscope.json') },
     { id: 'anatomical-positions', title: 'Anatomical Positions', category: 'anatomical-terminology', showStructureList: true, models: loadModels('anatomical-positions.json') },
@@ -69,6 +72,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'blood-vessels', title: 'Blood Vessels' },
     { id: 'integumentary', title: 'Integumentary System' },
     { id: 'anatomical-terminology', title: 'Anatomical Terminology' },
     { id: 'cells', title: 'Cells' },
@@ -114,26 +118,33 @@ export function labModelsMessage(owner, categoryId = 'reproductive') {
     const sets = LAB_SETS.filter(set => set.category === category.id);
     const missing = sets.some(set => set.models.some(model => !labModelImage({ labModelId: model.id })));
     return { content: '', embeds: [new EmbedBuilder({ title: `${category.title} · Model Sets`, description: 'Choose a set to study its images together.\n\n' + (missing ? 'Some model photos are unavailable. Sets need all their photos before a quiz can start.' : 'Identify the model or the structure indicated by the arrow. Use multiple choice or type your answer.') })], components: [
-        row(new StringSelectMenuBuilder().setCustomId(`study:labmodels:${owner}`).setPlaceholder('Choose a model set').addOptions(sets.map(set => ({ label: set.title, value: set.id, description: `${set.models.length} ${set.sharedPhoto ? 'structures · 1 original photo' : 'images studied together'}` })))),
+        row(new StringSelectMenuBuilder().setCustomId(`study:labmodels:${owner}`).setPlaceholder('Choose a model set').addOptions(sets.map(set => ({ label: set.title, value: set.id, description: set.imageCount ? `${set.models.length} arteries · ${set.imageCount} original photos` : `${set.models.length} ${set.sharedPhoto ? 'structures · 1 original photo' : 'images studied together'}` })))),
         row(new ButtonBuilder().setCustomId(`study:labhome:${owner}`).setLabel('Back to Anatomy and Physiology Lab').setStyle(ButtonStyle.Secondary)),
     ] };
 }
-export function labModeMessage(owner, selection) {
+export function labModeMessage(owner, selection, detailMask = 0) {
     const models = selectedLabModels(selection);
     const set = labSetForSelection(selection);
-    return { content: '', embeds: [new EmbedBuilder({ title: 'Choose your answer mode', description: `${set.title} — ${set.sharedPhoto ? '' : 'all '}${models.length} ${set.sharedPhoto ? 'structures studied from one original photo' : 'photos studied together'}. Choose how you want to answer.${set.showStructureList ? `\n\nIncluded structures: ${models.map(model => model.name).join(', ')}.` : ''}${set.pendingStructures?.length ? `\n\nAwaiting a labeled reference: ${set.pendingStructures.join(', ')}. These structures are not included in this quiz yet.` : ''}` })], components: [
-        row(new StringSelectMenuBuilder().setCustomId(`study:labmode:${owner}:${selection}`).setPlaceholder('Multiple choice or type in').addOptions(
+    const mask = labDetailsMask(detailMask);
+    const optionalText = set.optionalDetails ? `\n\n**Before you begin:** choose whether to include origins and supply areas.\n**Origin questions: ${mask & 1 ? 'ON' : 'OFF'} · Supply questions: ${mask & 2 ? 'ON' : 'OFF'}**\nThen choose your answer mode to start. These choices apply only to your quiz.` : '';
+    const extraRows = set.optionalDetails ? [new ActionRowBuilder().addComponents(
+        new ButtonBuilder().setCustomId(`study:labdetails:${owner}:${selection}:${mask ^ 1}`).setLabel(`Origins: ${mask & 1 ? 'ON' : 'OFF'}`).setStyle(mask & 1 ? ButtonStyle.Success : ButtonStyle.Secondary),
+        new ButtonBuilder().setCustomId(`study:labdetails:${owner}:${selection}:${mask ^ 2}`).setLabel(`Supplies: ${mask & 2 ? 'ON' : 'OFF'}`).setStyle(mask & 2 ? ButtonStyle.Success : ButtonStyle.Secondary),
+    )] : [];
+    return { content: '', embeds: [new EmbedBuilder({ title: 'Choose your answer mode', description: `${set.title} — ${set.imageCount ? `${labQuestions(selection, 'multiple_choice', mask).length} questions from ${set.imageCount} original photos` : `${set.sharedPhoto ? '' : 'all '}${models.length} ${set.sharedPhoto ? 'structures studied from one original photo' : 'photos studied together'}`}. Choose how you want to answer.${optionalText}${set.showStructureList ? `\n\nIncluded structures: ${models.map(model => model.name).join(', ')}.` : ''}${set.pendingStructures?.length ? `\n\nAwaiting a labeled reference: ${set.pendingStructures.join(', ')}. ${set.pendingNote || 'These structures are not included in this quiz yet.'}` : ''}` })], components: [
+        row(new StringSelectMenuBuilder().setCustomId(`study:labmode:${owner}:${selection}${set.optionalDetails ? `:${mask}` : ''}`).setPlaceholder('Multiple choice or type in').addOptions(
             { label: 'Multiple choice', value: 'multiple_choice', description: 'Answer using A, B, C, or D' },
             { label: 'Type in answer', value: 'typed', description: 'Type a short answer; synonyms and minor typos accepted' })),
+        ...extraRows,
         back(owner, set.category),
-        row(new ButtonBuilder().setCustomId(`study:configurelab:${owner}:${selection}`).setLabel(set.category === 'bones' ? 'Choose bones' : 'Choose questions').setStyle(ButtonStyle.Secondary)),
+        row(new ButtonBuilder().setCustomId(`study:configurelab:${owner}:${selection}${set.optionalDetails ? `:${mask}` : ''}`).setLabel(set.category === 'bones' ? 'Choose bones' : 'Choose questions').setStyle(ButtonStyle.Secondary)),
     ] };
 }
-export function labQuestions(selection, mode) {
+export function labQuestions(selection, mode, detailMask = 0) {
     if (!['multiple_choice', 'typed'].includes(mode)) throw new Error('Unknown answer mode');
     const models = selectedLabModels(selection);
     return shuffle(models.flatMap(model => model.questions
-        .filter(question => question.requiresModelImage)
+        .filter(question => question.requiresModelImage && includeLabQuestion(question, detailMask))
         .map(question => {
             const base = { ...question, labModelId: model.id, modelName: model.name };
             if (question.pairedMuscle) return configureMuscleFunctions({ ...base, type: mode === 'typed' ? 'fill_blank' : 'multiple_choice', answers: question.typedAnswers || question.pairedMuscle.names });

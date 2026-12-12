@@ -1,3 +1,4 @@
+import { labDetailsMask } from './labDetails.js';
 import { activeMuscleFunctions, configureMuscleFunctions, gradeMuscleAnswer, muscleFunctionButton, muscleFunctionPanel, getMuscleFunctionPreferences, setMuscleFunctionPreference, getMuscleFunctionMode, setMuscleFunctionMode } from './muscleFunctions.js';
 import { addLessonStreakArtwork, prepareLessonStreakArtwork, scheduleStreakArtworkRemoval } from './lessonStreakArtwork.js';
 import { updateLessonStreak, acceptLessonChallenge, LESSON_CHALLENGES, LESSON_FIRE_EMOJI } from './lessonStreaks.js';
@@ -243,8 +244,8 @@ export async function handleStudyInteraction(interaction, client, args) {
             let questions, scope;
             if (action === 'configurelab') {
                 const set = labSetForSelection(token);
-                questions = labQuestions(token, 'multiple_choice');
-                scope = { kind: 'lab', source: token, title: set.title, classId: 'ap_lab', itemLabel: set.category === 'bones' ? 'bones' : 'questions' };
+                questions = labQuestions(token, 'multiple_choice', labDetailsMask(index));
+                scope = { kind: 'lab', source: token, title: set.title, classId: 'ap_lab', itemLabel: set.category === 'bones' ? 'bones' : 'questions', detailsMask: labDetailsMask(index) };
             } else if (action === 'configurelecture') {
                 if (token !== 'random' && !TOPIC_BY_ID.has(token)) throw new Error('Unknown study topic');
                 const banks = await loadQuestionBanks();
@@ -277,7 +278,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             const disabled = await preferencesFor(client, interaction.guildId, ownerId);
             if (action === 'configreturn') {
                 const scope = context.scope;
-                if (scope.kind === 'lab') await editStudyReply(interaction, labModeMessage(ownerId, scope.source));
+                if (scope.kind === 'lab') await editStudyReply(interaction, labModeMessage(ownerId, scope.source, scope.detailsMask));
                 else await editStudyReply(interaction, countMessage(ownerId, scope.title, enabledQuestions(context.questions, disabled).length,
                     scope.kind === 'lecture' ? `study:count:${ownerId}:${scope.source}` : `study:coursecount:${ownerId}:${scope.source}:${scope.category}`));
             } else await editStudyReply(interaction, selectionMessage(context, disabled, Number(index) || 0, action === 'configselect' ? 'Your question choices have been saved.' : ''));
@@ -346,14 +347,21 @@ export async function handleStudyInteraction(interaction, client, args) {
             await editStudyReply(interaction, payload);
             return;
         }
+        if (action === 'labdetails') {
+            if (!labSetForSelection(token).optionalDetails) throw new Error('This set has no optional origin or supply questions.');
+            const mask = labDetailsMask(index);
+            await interaction.deferUpdate();
+            await editStudyReply(interaction, labModeMessage(ownerId, token, mask));
+            return;
+        }
         if (action === 'labmode') {
             const mode = interaction.values?.[0];
             await interaction.deferUpdate();
             const disabled = await preferencesFor(client, interaction.guildId, ownerId);
-            let questions = enabledQuestions(labQuestions(token, mode), disabled);
+            let questions = enabledQuestions(labQuestions(token, mode, labDetailsMask(index)), disabled);
             questions = await Promise.all(questions.map(async q => q.pairedMuscle ? configureMuscleFunctions(q, await getMuscleFunctionPreferences(client, interaction.guildId, ownerId, q)) : q));
             if (!questions.length) {
-                await editStudyReply(interaction, countMessage(ownerId, 'Anatomy and Physiology Lab', 0, `study:configurelab:${ownerId}:${token}`));
+                await editStudyReply(interaction, countMessage(ownerId, 'Anatomy and Physiology Lab', 0, `study:configurelab:${ownerId}:${token}${labSetForSelection(token).optionalDetails ? `:${labDetailsMask(index)}` : ''}`));
                 return;
             }
             if (questions.some(question => !imageForQuestion(question))) return await privateError(interaction, 'This model set needs its image files before it can start. Please try again after the photos are installed.');

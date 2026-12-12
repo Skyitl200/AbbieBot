@@ -1,0 +1,584 @@
+{
+  "items": [
+    {
+      "id": "arteries-01",
+      "name": "Common carotid artery",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        456,
+        430
+      ],
+      "origin": "Left: aortic arch; right: brachiocephalic trunk",
+      "supply": "Head and neck through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-02",
+      "name": "External carotid artery",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "origin": "Common carotid artery",
+      "supply": "Extracranial head and neck structures",
+      "aliases": []
+    },
+    {
+      "id": "arteries-03",
+      "name": "Facial artery",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        345,
+        237
+      ],
+      "origin": "External carotid artery",
+      "supply": "Face",
+      "aliases": []
+    },
+    {
+      "id": "arteries-04",
+      "name": "Maxillary artery",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "origin": "External carotid artery",
+      "supply": "Deep face, teeth, nasal and oral cavities, and dura mater",
+      "aliases": []
+    },
+    {
+      "id": "arteries-05",
+      "name": "Superficial temporal artery",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        449,
+        108
+      ],
+      "origin": "External carotid artery",
+      "supply": "Temporal region and scalp",
+      "aliases": []
+    },
+    {
+      "id": "arteries-06",
+      "name": "Occipital artery",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "origin": "External carotid artery",
+      "supply": "Posterior scalp",
+      "aliases": []
+    },
+    {
+      "id": "arteries-07",
+      "name": "Internal carotid artery",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "origin": "Common carotid artery",
+      "supply": "Brain and orbit through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-08",
+      "name": "Vertebral artery",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "origin": "Subclavian artery",
+      "supply": "Posterior brain circulation and spinal cord through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-09",
+      "name": "Basilar artery",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "origin": "Union of the vertebral arteries",
+      "supply": "Brainstem and posterior brain circulation through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-10",
+      "name": "Ascending aorta",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        431,
+        600
+      ],
+      "origin": "Left ventricle",
+      "supply": "Heart through the coronary arteries",
+      "aliases": []
+    },
+    {
+      "id": "arteries-11",
+      "name": "Aortic arch",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        467,
+        568
+      ],
+      "origin": "Ascending aorta",
+      "supply": "Head, neck and upper limbs through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-12",
+      "name": "Brachiocephalic trunk",
+      "region": "thorax",
+      "photo": "upper",
+      "target": null,
+      "origin": "Aortic arch",
+      "supply": "Right head, neck and upper limb through its branches",
+      "aliases": [
+        "brachiocephalic artery",
+        "innominate artery"
+      ]
+    },
+    {
+      "id": "arteries-13",
+      "name": "Right subclavian artery",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        338,
+        494
+      ],
+      "origin": "Brachiocephalic trunk",
+      "supply": "Right upper limb and other regions through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-14",
+      "name": "Left subclavian artery",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        567,
+        521
+      ],
+      "origin": "Aortic arch",
+      "supply": "Left upper limb and other regions through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-15",
+      "name": "Thoracic aorta",
+      "region": "thorax",
+      "photo": "upper",
+      "target": null,
+      "origin": "Aortic arch",
+      "supply": "Thoracic wall and thoracic viscera through its branches",
+      "aliases": [
+        "descending thoracic aorta"
+      ]
+    },
+    {
+      "id": "arteries-16",
+      "name": "Right coronary artery",
+      "region": "thorax",
+      "photo": "upper",
+      "target": null,
+      "origin": "Ascending aorta",
+      "supply": "Heart muscle",
+      "aliases": []
+    },
+    {
+      "id": "arteries-17",
+      "name": "Left coronary artery",
+      "region": "thorax",
+      "photo": "upper",
+      "target": null,
+      "origin": "Ascending aorta",
+      "supply": "Heart muscle",
+      "aliases": []
+    },
+    {
+      "id": "arteries-18",
+      "name": "Axillary artery",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        625,
+        578
+      ],
+      "origin": "Subclavian artery",
+      "supply": "Axilla and shoulder",
+      "aliases": []
+    },
+    {
+      "id": "arteries-19",
+      "name": "Brachial artery",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        679,
+        713
+      ],
+      "origin": "Axillary artery",
+      "supply": "Arm",
+      "aliases": []
+    },
+    {
+      "id": "arteries-20",
+      "name": "Radial artery",
+      "region": "hand",
+      "photo": "lower",
+      "target": [
+        511,
+        176
+      ],
+      "origin": "Brachial artery",
+      "supply": "Lateral forearm and hand",
+      "aliases": []
+    },
+    {
+      "id": "arteries-21",
+      "name": "Ulnar artery",
+      "region": "hand",
+      "photo": "lower",
+      "target": [
+        583,
+        165
+      ],
+      "origin": "Brachial artery",
+      "supply": "Medial forearm and hand",
+      "aliases": []
+    },
+    {
+      "id": "arteries-22",
+      "name": "Deep palmar arch",
+      "region": "hand",
+      "photo": "lower",
+      "target": [
+        559,
+        242
+      ],
+      "origin": "Radial artery with contribution from the deep branch of the ulnar artery",
+      "supply": "Palm and fingers",
+      "aliases": [
+        "deep palmar arterial arch"
+      ]
+    },
+    {
+      "id": "arteries-23",
+      "name": "Celiac trunk",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        467,
+        877
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Upper abdominal viscera through its branches",
+      "aliases": [
+        "coeliac trunk",
+        "celiac artery",
+        "coeliac artery"
+      ]
+    },
+    {
+      "id": "arteries-24",
+      "name": "Left gastric artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        470,
+        837
+      ],
+      "origin": "Celiac trunk",
+      "supply": "Stomach and inferior esophagus",
+      "aliases": []
+    },
+    {
+      "id": "arteries-25",
+      "name": "Common hepatic artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        412,
+        869
+      ],
+      "origin": "Celiac trunk",
+      "supply": "Liver, gallbladder, stomach, duodenum and pancreas through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-26",
+      "name": "Splenic artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        506,
+        864
+      ],
+      "origin": "Celiac trunk",
+      "supply": "Spleen, pancreas and stomach",
+      "aliases": []
+    },
+    {
+      "id": "arteries-27",
+      "name": "Superior mesenteric artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        469,
+        902
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Midgut: distal duodenum, small intestine and proximal colon",
+      "aliases": []
+    },
+    {
+      "id": "arteries-28",
+      "name": "Suprarenal artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": null,
+      "origin": "Abdominal aorta",
+      "supply": "Adrenal glands",
+      "aliases": [
+        "adrenal artery",
+        "middle suprarenal artery"
+      ]
+    },
+    {
+      "id": "arteries-29",
+      "name": "Renal artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        486,
+        920
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Kidneys",
+      "aliases": [
+        "renal arteries"
+      ]
+    },
+    {
+      "id": "arteries-30",
+      "name": "Gonadal artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        513,
+        990
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Ovaries or testes",
+      "aliases": [
+        "testicular artery",
+        "ovarian artery"
+      ]
+    },
+    {
+      "id": "arteries-31",
+      "name": "Lumbar artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": null,
+      "origin": "Abdominal aorta",
+      "supply": "Posterior abdominal wall and spinal structures",
+      "aliases": [
+        "lumbar arteries"
+      ]
+    },
+    {
+      "id": "arteries-32",
+      "name": "Inferior mesenteric artery",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        491,
+        1037
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Distal colon and upper rectum",
+      "aliases": []
+    },
+    {
+      "id": "arteries-33",
+      "name": "Common iliac artery",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        355,
+        38
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Pelvis and lower limb through its branches",
+      "aliases": [
+        "common iliac arteries"
+      ]
+    },
+    {
+      "id": "arteries-34",
+      "name": "Median sacral artery",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        331,
+        73
+      ],
+      "origin": "Abdominal aorta",
+      "supply": "Sacrum and coccyx",
+      "aliases": [
+        "middle sacral artery"
+      ]
+    },
+    {
+      "id": "arteries-35",
+      "name": "Abdominal aorta",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        467,
+        989
+      ],
+      "origin": "Thoracic aorta",
+      "supply": "Abdominal organs, abdominal wall, pelvis and lower limbs through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-36",
+      "name": "Internal iliac artery",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        356,
+        70
+      ],
+      "origin": "Common iliac artery",
+      "supply": "Pelvic wall and viscera, gluteal region and perineum",
+      "aliases": []
+    },
+    {
+      "id": "arteries-37",
+      "name": "External iliac artery",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        392,
+        110
+      ],
+      "origin": "Common iliac artery",
+      "supply": "Lower limb through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-38",
+      "name": "Femoral artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        386,
+        280
+      ],
+      "origin": "External iliac artery",
+      "supply": "Thigh and lower limb through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-39",
+      "name": "Popliteal artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        370,
+        488
+      ],
+      "origin": "Femoral artery",
+      "supply": "Knee and lower leg through its branches",
+      "aliases": []
+    },
+    {
+      "id": "arteries-40",
+      "name": "Anterior tibial artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        379,
+        554
+      ],
+      "origin": "Popliteal artery",
+      "supply": "Anterior lower leg",
+      "aliases": []
+    },
+    {
+      "id": "arteries-41",
+      "name": "Dorsalis pedis artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        240,
+        956
+      ],
+      "origin": "Anterior tibial artery",
+      "supply": "Dorsal foot",
+      "aliases": [
+        "dorsal pedal artery",
+        "dorsalis pedis",
+        "dorsal pedal"
+      ]
+    },
+    {
+      "id": "arteries-42",
+      "name": "Posterior tibial artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        356,
+        745
+      ],
+      "origin": "Popliteal artery via the tibioperoneal trunk",
+      "supply": "Posterior lower leg and plantar foot",
+      "aliases": []
+    },
+    {
+      "id": "arteries-43",
+      "name": "Fibular artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        368,
+        624
+      ],
+      "origin": "Posterior tibial artery in the supplied lab table",
+      "supply": "Lateral lower leg",
+      "aliases": [
+        "peroneal artery"
+      ]
+    },
+    {
+      "id": "arteries-44",
+      "name": "Arcuate artery",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        231,
+        1015
+      ],
+      "origin": "Dorsalis pedis artery",
+      "supply": "Dorsal foot",
+      "aliases": []
+    },
+    {
+      "id": "arteries-45",
+      "name": "Plantar arch",
+      "region": "lower",
+      "photo": "lower",
+      "target": null,
+      "origin": "Posterior tibial artery through plantar branches, with contribution from dorsalis pedis",
+      "supply": "Plantar foot",
+      "aliases": [
+        "plantar arterial arch",
+        "deep plantar arch"
+      ]
+    }
+  ]
+}
