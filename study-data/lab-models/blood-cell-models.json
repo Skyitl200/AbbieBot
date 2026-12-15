@@ -1,0 +1,411 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Blood",
+  "modelGroup": "Models of WBCS + RBC",
+  "source": "Six original user-provided blood cell model photos; requested cell descriptions and functions.",
+  "models": [
+    {
+      "id": "blood-cell-01",
+      "name": "RBC",
+      "expectedImageFile": "blood-cell-models/m4.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "2ed1d07164fe8ea920267f6dd5072e377dc2f6ea410e01df061b2763982602ea",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-blood-cell-01-identification",
+          "question": "Which blood cell is shown?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "RBC",
+            "Neutrophil",
+            "Eosinophil",
+            "Basophil"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "rbc",
+            "red blood cell",
+            "red blood cells",
+            "erythrocyte",
+            "erythrocytes"
+          ],
+          "explanation": "RBC: Biconcave red blood cell without a nucleus. Main function: transport system.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-blood-cell-01-function",
+          "question": "What is the main function of the rbc shown?",
+          "questionKind": "function",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Transport system",
+            "Phagocytosis",
+            "Killing parasitic worms",
+            "Releases histamine (and other inflammatory mediators)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "transport system",
+            "transport",
+            "oxygen transport",
+            "transports oxygen",
+            "transports oxygen and carbon dioxide"
+          ],
+          "explanation": "RBC: Biconcave red blood cell without a nucleus. Main function: transport system.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "blood-cell-02",
+      "name": "Neutrophil",
+      "expectedImageFile": "blood-cell-models/m5.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8b691ce0e0f3e1fe4d840aea87e5841a223da477ae6219a5e60f542531c032dc",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-blood-cell-02-identification",
+          "question": "Which blood cell is shown?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Neutrophil",
+            "RBC",
+            "Eosinophil",
+            "Basophil"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "neutrophil",
+            "neutrophils",
+            "3-5 lobe nucleus",
+            "3-5 lobed nucleus",
+            "3 to 5 lobed nucleus"
+          ],
+          "explanation": "Neutrophil: Typically has a nucleus with 3\u20135 lobes. Main function: phagocytosis.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-blood-cell-02-function",
+          "question": "What is the main function of the neutrophil shown?",
+          "questionKind": "function",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Phagocytosis",
+            "Transport system",
+            "Killing parasitic worms",
+            "Releases histamine (and other inflammatory mediators)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "phagocytosis",
+            "engulfs pathogens",
+            "phagocytosis of bacteria"
+          ],
+          "explanation": "Neutrophil: Typically has a nucleus with 3\u20135 lobes. Main function: phagocytosis.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "blood-cell-03",
+      "name": "Eosinophil",
+      "expectedImageFile": "blood-cell-models/m1.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "9e3ab2699b963f1417850028bdbdd6a6b3f3c9a78e81671c6645468b17f56716",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-blood-cell-03-identification",
+          "question": "Which blood cell is shown?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Eosinophil",
+            "RBC",
+            "Neutrophil",
+            "Basophil"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "eosinophil",
+            "eosinophils",
+            "rosy-red granules; 2 lobes nucleus",
+            "rosy red granules",
+            "2 lobed nucleus"
+          ],
+          "explanation": "Eosinophil: Rosy-red granules and a bilobed nucleus. Main function: killing parasitic worms.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-blood-cell-03-function",
+          "question": "What is the main function of the eosinophil shown?",
+          "questionKind": "function",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Killing parasitic worms",
+            "Transport system",
+            "Phagocytosis",
+            "Releases histamine (and other inflammatory mediators)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "killing parasitic worms",
+            "kills parasitic worms",
+            "kill parasitic worms",
+            "defense against parasites"
+          ],
+          "explanation": "Eosinophil: Rosy-red granules and a bilobed nucleus. Main function: killing parasitic worms.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "blood-cell-04",
+      "name": "Basophil",
+      "expectedImageFile": "blood-cell-models/m6.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "355e1d52053f4ccfcb7dfa273fe63cc2ac6b6f5a448ccfa61474f47da7737d9d",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-blood-cell-04-identification",
+          "question": "Which blood cell is shown?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Basophil",
+            "RBC",
+            "Neutrophil",
+            "Eosinophil"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "basophil",
+            "basophils",
+            "large dark purple granules"
+          ],
+          "explanation": "Basophil: Large dark-purple granules characterize this granulocyte. Main function: releases histamine (and other inflammatory mediators).",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-blood-cell-04-function",
+          "question": "What is the main function of the basophil shown?",
+          "questionKind": "function",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Releases histamine (and other inflammatory mediators)",
+            "Transport system",
+            "Phagocytosis",
+            "Killing parasitic worms"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "releases histamine (and other inflammatory mediators)",
+            "releases histamine",
+            "histamine release",
+            "histamine",
+            "other inflammatory mediators",
+            "releases inflammatory mediators"
+          ],
+          "explanation": "Basophil: Large dark-purple granules characterize this granulocyte. Main function: releases histamine (and other inflammatory mediators).",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "blood-cell-05",
+      "name": "Monocyte",
+      "expectedImageFile": "blood-cell-models/m3.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "5ec9c479259aa7bb7133b2caf1c19b291b1c4338434500f51dccbf797c8d281f",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-blood-cell-05-identification",
+          "question": "Which blood cell is shown?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Monocyte",
+            "RBC",
+            "Neutrophil",
+            "Eosinophil"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "monocyte",
+            "monocytes",
+            "U shaped nucleus",
+            "kidney shaped nucleus"
+          ],
+          "explanation": "Monocyte: A large cell with a U-shaped or kidney-shaped nucleus; can differentiate into macrophages. Main function: phagocytosis.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-blood-cell-05-function",
+          "question": "What is the main function of the monocyte shown?",
+          "questionKind": "function",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Phagocytosis",
+            "Transport system",
+            "Killing parasitic worms",
+            "Releases histamine (and other inflammatory mediators)"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "phagocytosis",
+            "engulfs pathogens",
+            "phagocytosis of bacteria"
+          ],
+          "explanation": "Monocyte: A large cell with a U-shaped or kidney-shaped nucleus; can differentiate into macrophages. Main function: phagocytosis.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "blood-cell-06",
+      "name": "Lymphocyte",
+      "expectedImageFile": "blood-cell-models/m2.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "98c77cd16d2a356d6005658c8a379ff2aca8a993cb821a46cc60b1429bac4825",
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-blood-cell-06-identification",
+          "question": "Which blood cell is shown?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lymphocyte",
+            "RBC",
+            "Neutrophil",
+            "Eosinophil"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lymphocyte",
+            "lymphocytes",
+            "large spherical nucleus"
+          ],
+          "explanation": "Lymphocyte: A large rounded nucleus occupies most of the cell; lymphocyte types perform immune functions. Main function: immune response.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-blood-cell-06-function",
+          "question": "What is the main function of the lymphocyte shown?",
+          "questionKind": "function",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Immune response",
+            "Transport system",
+            "Phagocytosis",
+            "Killing parasitic worms"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "immune response",
+            "immunity",
+            "adaptive immunity"
+          ],
+          "explanation": "Lymphocyte: A large rounded nucleus occupies most of the cell; lymphocyte types perform immune functions. Main function: immune response.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}

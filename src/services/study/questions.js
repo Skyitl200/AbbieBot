@@ -81,7 +81,7 @@ export function gradeQuestion(question, answer) {
     if (question.pairedMuscle) { const result = gradeMuscleAnswer(question, answer); return result.muscle && result.functions; }
     if (question.type === 'fill_blank' && question.labModelId && question.answerParts) return matchesLabParts(answer, question.answerParts);
     if (question.type === 'fill_blank' && question.labModelId) return matchesLabAnswer(answer, question.answers, question.competingAnswers);
-    if (question.type === 'fill_blank') return question.answers.some(a => normalizeAnswer(a) === normalizeAnswer(answer));
+    if (question.type === 'fill_blank') return matchesLabAnswer(answer, question.answers, question.competingAnswers);
     if (!Array.isArray(answer) || answer.some(i => !Number.isInteger(i)) || new Set(answer).size !== answer.length) return false;
     const expected = question.correct;
     if (answer.length !== expected.length) return false;

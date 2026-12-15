@@ -1,5 +1,5 @@
-// Lab-model answers accept minor typos, punctuation differences and curated synonyms.
-// Keep this separate from strict lecture grading and protect stage-defining numbers.
+// Typed answers accept minor typos and curated synonyms while protecting numbers.
+// Parenthetical text can be omitted or supplied as an alternative answer.
 function normalize(value) {
     const numbers = { one: '1', two: '2', four: '4', eight: '8', sixteen: '16', thirty: '30' };
     return String(value).normalize('NFKC').toLowerCase()
@@ -19,6 +19,10 @@ function distance(a, b) {
     }
     return rows[a.length][b.length];
 }
+function alternatives(value) {
+    const text = String(value);
+    return [text, text.replace(/\([^()]*\)/g, ' '), ...[...text.matchAll(/\(([^()]+)\)/g)].map(match => match[1])].filter(value => normalize(value));
+}
 export function matchesLabAnswer(answer, accepted, competing = []) {
     if (typeof answer !== 'string' || answer.length > 300 || /\b(?:not|no|never|isn't|isnt|isn’t)\b/i.test(answer)) return false;
     const actual = normalize(answer);
@@ -33,9 +37,11 @@ export function matchesLabAnswer(answer, accepted, competing = []) {
         const difference = distance(actual, expected);
         return difference <= allowance ? difference : Infinity;
     };
-    const best = Math.min(...accepted.map(score));
+    const acceptedVariants = accepted.flatMap(alternatives);
+    const acceptedNormalized = new Set(acceptedVariants.map(normalize));
+    const best = Math.min(...acceptedVariants.map(score));
     // A typo must be closer to the correct term than to any other structure in the set.
-    return Number.isFinite(best) && best < Math.min(...competing.map(score));
+    return Number.isFinite(best) && best < Math.min(...competing.flatMap(alternatives).filter(value => !acceptedNormalized.has(normalize(value))).map(score));
 }
 
 // Match each required part independently so a correct name cannot hide a wrong action.
