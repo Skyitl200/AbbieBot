@@ -13,6 +13,7 @@ const headNeckMuscles = loadModels('head-neck-muscles.json');
 const arteryModels = loadModels('arteries.json');
 const veinModels = loadModels('veins.json');
 export const LAB_SETS = [
+    { id: 'blood-cell-models', title: 'Models of WBCS + RBC', category: 'blood', showStructureList: true, models: loadModels('blood-cell-models.json') },
     { id: '16-day-embryo', title: '3D Model of 16 Day Embryo', category: 'reproductive', showStructureList: true, sharedPhoto: true, models: loadModels('16-day-embryo.json') },
     { id: 'vein-artery-structure', title: 'Veins and Artery 3D Model', category: 'blood-vessels', showStructureList: true, sharedPhoto: true, models: loadModels('vein-artery-structure.json') },
     { id: 'veins', title: 'Veins', category: 'blood-vessels', showStructureList: true, imageCount: 2, itemNoun: 'veins', optionalDetails: true, detailLabels: ['Drains', 'Empties into'], detailPrompts: ['Drains questions', 'Empties into questions'], detailDescription: 'choose whether to include drainage areas and outflow pathways.', models: veinModels, pendingStructures: veinModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their drains and empties-into questions are available when enabled.' },
@@ -76,6 +77,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'blood', title: 'Blood' },
     { id: 'blood-vessels', title: 'Blood Vessels' },
     { id: 'integumentary', title: 'Integumentary System' },
     { id: 'anatomical-terminology', title: 'Anatomical Terminology' },
