@@ -348,7 +348,7 @@ export async function handleStudyInteraction(interaction, client, args) {
             return;
         }
         if (action === 'labdetails') {
-            if (!labSetForSelection(token).optionalDetails) throw new Error('This set has no optional origin or supply questions.');
+            if (!labSetForSelection(token).optionalDetails) throw new Error('This set has no optional question sections.');
             const mask = labDetailsMask(index);
             await interaction.deferUpdate();
             await editStudyReply(interaction, labModeMessage(ownerId, token, mask));

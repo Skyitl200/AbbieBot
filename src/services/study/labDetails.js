@@ -5,7 +5,7 @@ export function labDetailsMask(value = 0) {
 }
 export function includeLabQuestion(question, mask = 0) {
     const flags = labDetailsMask(mask);
-    if (question.questionKind === 'origin') return Boolean(flags & 1);
-    if (question.questionKind === 'supply') return Boolean(flags & 2);
+    if (['origin', 'drains'].includes(question.questionKind)) return Boolean(flags & 1);
+    if (['supply', 'empties'].includes(question.questionKind)) return Boolean(flags & 2);
     return true;
 }

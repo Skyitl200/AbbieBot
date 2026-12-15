@@ -1,0 +1,3770 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Blood Vessels",
+  "modelGroup": "Veins",
+  "source": "Two original user-provided whole-body vessel model photos and supplied venous drainage reference pages. Obscured vessels receive facts only; identification markers are limited to distinct visible vessels.",
+  "models": [
+    {
+      "id": "veins-01",
+      "name": "Superficial temporal vein",
+      "expectedImageFile": "veins/veins-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "6c338d4d4319f8412890dcef63803876e1016fac9f71f32731bff2a846b1cf10",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1165,
+          400
+        ],
+        "tail": [
+          1350,
+          300
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-01-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial temporal vein",
+            "Facial vein",
+            "Superior sagittal sinus",
+            "Inferior sagittal sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial temporal vein",
+            "superficial temporal v.",
+            "superficial temporal"
+          ],
+          "explanation": "Superficial temporal vein: drains \u2014 Temporal scalp and chewing muscles. Empties into \u2014 Retromandibular vein. The lab table summarizes downstream jugular drainage; superficial temporal joins maxillary to form the retromandibular vein, which communicates with internal/external jugular pathways.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-01-drains",
+          "question": "What does the superficial temporal vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges",
+            "Medial cerebral hemispheres"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "temporal scalp and chewing muscles",
+            "chewing muscles and scalp",
+            "temporal scalp"
+          ],
+          "explanation": "Superficial temporal vein: drains \u2014 Temporal scalp and chewing muscles. Empties into \u2014 Retromandibular vein. The lab table summarizes downstream jugular drainage; superficial temporal joins maxillary to form the retromandibular vein, which communicates with internal/external jugular pathways.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-01-empties",
+          "question": "Which vessel or venous pathway receives blood from the superficial temporal vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein",
+            "Straight sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "retromandibular vein",
+            "retromandibular",
+            "retromandibular v."
+          ],
+          "explanation": "Superficial temporal vein: drains \u2014 Temporal scalp and chewing muscles. Empties into \u2014 Retromandibular vein. The lab table summarizes downstream jugular drainage; superficial temporal joins maxillary to form the retromandibular vein, which communicates with internal/external jugular pathways.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-02",
+      "name": "Facial vein",
+      "expectedImageFile": "veins/veins-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "6fc3aeffadf54fb8ca768fe445dcaea7d151c8efb00c56ed5d198996091949c8",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          940,
+          650
+        ],
+        "tail": [
+          1125,
+          550
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-02-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Facial vein",
+            "Superficial temporal vein",
+            "Superior sagittal sinus",
+            "Inferior sagittal sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "facial vein",
+            "facial",
+            "facial v."
+          ],
+          "explanation": "Facial vein: drains \u2014 Face. Empties into \u2014 Internal jugular vein via the common facial vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-02-drains",
+          "question": "What does the facial vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Face",
+            "Temporal scalp and chewing muscles",
+            "Brain and cranial meninges",
+            "Medial cerebral hemispheres"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "face",
+            "skin and muscles of face"
+          ],
+          "explanation": "Facial vein: drains \u2014 Face. Empties into \u2014 Internal jugular vein via the common facial vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-02-empties",
+          "question": "Which vessel or venous pathway receives blood from the facial vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal jugular vein via the common facial vein",
+            "Retromandibular vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein",
+            "Straight sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal jugular vein via the common facial vein",
+            "internal jugular vein",
+            "common facial vein",
+            "internal jugular vein via the common facial",
+            "internal jugular vein via the common facial v."
+          ],
+          "explanation": "Facial vein: drains \u2014 Face. Empties into \u2014 Internal jugular vein via the common facial vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-03",
+      "name": "Superior sagittal sinus",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-03-drains",
+          "question": "What does the superior sagittal sinus drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brain and cranial meninges",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Medial cerebral hemispheres"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brain and cranial meninges",
+            "brain"
+          ],
+          "explanation": "Superior sagittal sinus: drains \u2014 Brain and cranial meninges. Empties into \u2014 Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-03-empties",
+          "question": "Which vessel or venous pathway receives blood from the superior sagittal sinus?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Straight sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein",
+            "confluence of sinuses",
+            "confluence",
+            "internal jugular vein via transverse and sigmoid sinuses",
+            "confluence of sinuses, then transverse and sigmoid sinuses to internal jugular",
+            "confluence of sinuses, then transverse and sigmoid sinuses to internal jugular v."
+          ],
+          "explanation": "Superior sagittal sinus: drains \u2014 Brain and cranial meninges. Empties into \u2014 Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-04",
+      "name": "Inferior sagittal sinus",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-04-drains",
+          "question": "What does the inferior sagittal sinus drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial cerebral hemispheres",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial cerebral hemispheres",
+            "brain"
+          ],
+          "explanation": "Inferior sagittal sinus: drains \u2014 Medial cerebral hemispheres. Empties into \u2014 Straight sinus.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-04-empties",
+          "question": "Which vessel or venous pathway receives blood from the inferior sagittal sinus?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Straight sinus",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "straight sinus"
+          ],
+          "explanation": "Inferior sagittal sinus: drains \u2014 Medial cerebral hemispheres. Empties into \u2014 Straight sinus.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-05",
+      "name": "Internal jugular vein",
+      "expectedImageFile": "veins/veins-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "4a177aa56790cd1b6e1c59f3919968b0a79d73e5e0d68825fe8951135aa93ad1",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1240,
+          1120
+        ],
+        "tail": [
+          1425,
+          1020
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-05-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal jugular vein",
+            "Superficial temporal vein",
+            "Facial vein",
+            "Superior sagittal sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal jugular vein",
+            "internal jugular",
+            "internal jugular v."
+          ],
+          "explanation": "Internal jugular vein: drains \u2014 Brain, face and neck. Empties into \u2014 Joins subclavian vein to form brachiocephalic vein. It joins the subclavian at the venous angle; it does not simply empty into the subclavian as the summary table implies.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-05-drains",
+          "question": "What does the internal jugular vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brain, face and neck",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brain, face and neck"
+          ],
+          "explanation": "Internal jugular vein: drains \u2014 Brain, face and neck. Empties into \u2014 Joins subclavian vein to form brachiocephalic vein. It joins the subclavian at the venous angle; it does not simply empty into the subclavian as the summary table implies.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-05-empties",
+          "question": "Which vessel or venous pathway receives blood from the internal jugular vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Joins subclavian vein to form brachiocephalic vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "joins subclavian vein to form brachiocephalic vein",
+            "brachiocephalic vein",
+            "joins subclavian to form brachiocephalic vein",
+            "joins subclavian vein to form brachiocephalic",
+            "joins subclavian vein to form brachiocephalic v."
+          ],
+          "explanation": "Internal jugular vein: drains \u2014 Brain, face and neck. Empties into \u2014 Joins subclavian vein to form brachiocephalic vein. It joins the subclavian at the venous angle; it does not simply empty into the subclavian as the summary table implies.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-06",
+      "name": "Occipital vein",
+      "expectedImageFile": "veins/veins-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "afbed54f1233b996b0fb4317432a0672361c66fa60f7fcb01e13f8d33d67714a",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1390,
+          350
+        ],
+        "tail": [
+          1205,
+          250
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-06-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Occipital vein",
+            "Superficial temporal vein",
+            "Facial vein",
+            "Superior sagittal sinus"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "occipital vein",
+            "occipital",
+            "occipital v."
+          ],
+          "explanation": "Occipital vein: drains \u2014 Posterior scalp. Empties into \u2014 External jugular vein through variable occipital venous connections. Occipital drainage is variable and also communicates with suboccipital, vertebral and deep cervical venous pathways; external jugular is the lab-table simplification.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-06-drains",
+          "question": "What does the occipital vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior scalp",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior scalp"
+          ],
+          "explanation": "Occipital vein: drains \u2014 Posterior scalp. Empties into \u2014 External jugular vein through variable occipital venous connections. Occipital drainage is variable and also communicates with suboccipital, vertebral and deep cervical venous pathways; external jugular is the lab-table simplification.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-06-empties",
+          "question": "Which vessel or venous pathway receives blood from the occipital vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External jugular vein through variable occipital venous connections",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external jugular vein through variable occipital venous connections",
+            "external jugular vein"
+          ],
+          "explanation": "Occipital vein: drains \u2014 Posterior scalp. Empties into \u2014 External jugular vein through variable occipital venous connections. Occipital drainage is variable and also communicates with suboccipital, vertebral and deep cervical venous pathways; external jugular is the lab-table simplification.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-07",
+      "name": "External jugular vein",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-07-drains",
+          "question": "What does the external jugular vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial scalp and face",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial scalp and face",
+            "facial muscles and scalp",
+            "scalp and face"
+          ],
+          "explanation": "External jugular vein: drains \u2014 Superficial scalp and face. Empties into \u2014 Subclavian vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-07-empties",
+          "question": "Which vessel or venous pathway receives blood from the external jugular vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subclavian vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subclavian vein",
+            "subclavian",
+            "subclavian v."
+          ],
+          "explanation": "External jugular vein: drains \u2014 Superficial scalp and face. Empties into \u2014 Subclavian vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-08",
+      "name": "Vertebral vein",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-08-drains",
+          "question": "What does the vertebral vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cervical spinal structures and deep neck muscles",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cervical spinal structures and deep neck muscles",
+            "spinal cord and neck muscles"
+          ],
+          "explanation": "Vertebral vein: drains \u2014 Cervical spinal structures and deep neck muscles. Empties into \u2014 Brachiocephalic vein. The vertebral vein usually drains to the brachiocephalic vein rather than directly to the subclavian listed in the summary table.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-08-empties",
+          "question": "Which vessel or venous pathway receives blood from the vertebral vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachiocephalic vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachiocephalic vein",
+            "brachiocephalic",
+            "brachiocephalic v."
+          ],
+          "explanation": "Vertebral vein: drains \u2014 Cervical spinal structures and deep neck muscles. Empties into \u2014 Brachiocephalic vein. The vertebral vein usually drains to the brachiocephalic vein rather than directly to the subclavian listed in the summary table.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-09",
+      "name": "Straight sinus",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-09-drains",
+          "question": "What does the straight sinus drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior sagittal sinus and great cerebral vein",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior sagittal sinus and great cerebral vein"
+          ],
+          "explanation": "Straight sinus: drains \u2014 Inferior sagittal sinus and great cerebral vein. Empties into \u2014 Confluence of sinuses.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-09-empties",
+          "question": "Which vessel or venous pathway receives blood from the straight sinus?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Confluence of sinuses",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "confluence of sinuses"
+          ],
+          "explanation": "Straight sinus: drains \u2014 Inferior sagittal sinus and great cerebral vein. Empties into \u2014 Confluence of sinuses.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-10",
+      "name": "Subclavian vein",
+      "expectedImageFile": "veins/veins-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b1bdfec690600bea88df09ed6e72fa18e1975b3c9f7627aa5237a9438d1a80e3",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          725,
+          1375
+        ],
+        "tail": [
+          910,
+          1275
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-10-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subclavian vein",
+            "Brachiocephalic vein",
+            "Superior vena cava",
+            "Superficial temporal vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subclavian vein",
+            "subclavian",
+            "subclavian v."
+          ],
+          "explanation": "Subclavian vein: drains \u2014 Upper limb via axillary vein. Empties into \u2014 Brachiocephalic vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-10-drains",
+          "question": "What does the subclavian vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Upper limb via axillary vein",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "upper limb via axillary vein",
+            "axillary vein",
+            "upper limb"
+          ],
+          "explanation": "Subclavian vein: drains \u2014 Upper limb via axillary vein. Empties into \u2014 Brachiocephalic vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-10-empties",
+          "question": "Which vessel or venous pathway receives blood from the subclavian vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachiocephalic vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachiocephalic vein",
+            "brachiocephalic",
+            "brachiocephalic v."
+          ],
+          "explanation": "Subclavian vein: drains \u2014 Upper limb via axillary vein. Empties into \u2014 Brachiocephalic vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-11",
+      "name": "Brachiocephalic vein",
+      "expectedImageFile": "veins/veins-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e093143da1f35f2e48c5a7f1d2ad09fa34c4ab7d9a5321af46a0dca9eb61ca7c",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1170,
+          1345
+        ],
+        "tail": [
+          1355,
+          1245
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-11-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachiocephalic vein",
+            "Subclavian vein",
+            "Superior vena cava",
+            "Superficial temporal vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachiocephalic vein",
+            "brachiocephalic",
+            "brachiocephalic v."
+          ],
+          "explanation": "Brachiocephalic vein: drains \u2014 Internal jugular, subclavian and vertebral veins and other tributaries. Empties into \u2014 Superior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-11-drains",
+          "question": "What does the brachiocephalic vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal jugular, subclavian and vertebral veins and other tributaries",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal jugular, subclavian and vertebral veins and other tributaries",
+            "internal jugular and subclavian veins"
+          ],
+          "explanation": "Brachiocephalic vein: drains \u2014 Internal jugular, subclavian and vertebral veins and other tributaries. Empties into \u2014 Superior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-11-empties",
+          "question": "Which vessel or venous pathway receives blood from the brachiocephalic vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior vena cava",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superior vena cava",
+            "svc"
+          ],
+          "explanation": "Brachiocephalic vein: drains \u2014 Internal jugular, subclavian and vertebral veins and other tributaries. Empties into \u2014 Superior vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-12",
+      "name": "Superior vena cava",
+      "expectedImageFile": "veins/veins-12.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d5639bc2b839ca7b72837caa3bd8f0ccb1c9112ba89197602d6a63b00d73dcb6",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1030,
+          1510
+        ],
+        "tail": [
+          1215,
+          1410
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-12-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior vena cava",
+            "Subclavian vein",
+            "Brachiocephalic vein",
+            "Superficial temporal vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superior vena cava",
+            "svc"
+          ],
+          "explanation": "Superior vena cava: drains \u2014 Upper body via brachiocephalic and azygos veins. Empties into \u2014 Right atrium.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-12-drains",
+          "question": "What does the superior vena cava drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Upper body via brachiocephalic and azygos veins",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "upper body via brachiocephalic and azygos veins",
+            "brachiocephalic and azygos veins",
+            "upper body"
+          ],
+          "explanation": "Superior vena cava: drains \u2014 Upper body via brachiocephalic and azygos veins. Empties into \u2014 Right atrium.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-12-empties",
+          "question": "Which vessel or venous pathway receives blood from the superior vena cava?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right atrium",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right atrium"
+          ],
+          "explanation": "Superior vena cava: drains \u2014 Upper body via brachiocephalic and azygos veins. Empties into \u2014 Right atrium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-13",
+      "name": "Radial veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-13-drains",
+          "question": "What do the radial veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral hand and forearm",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral hand and forearm"
+          ],
+          "explanation": "Radial veins: drains \u2014 Lateral hand and forearm. Empties into \u2014 Brachial veins.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-13-empties",
+          "question": "Which vessel or venous pathway receives blood from the radial veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial veins",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial veins",
+            "brachial vein",
+            "brachial"
+          ],
+          "explanation": "Radial veins: drains \u2014 Lateral hand and forearm. Empties into \u2014 Brachial veins.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-14",
+      "name": "Ulnar veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-14-drains",
+          "question": "What do the ulnar veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial hand and forearm",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial hand and forearm"
+          ],
+          "explanation": "Ulnar veins: drains \u2014 Medial hand and forearm. Empties into \u2014 Brachial veins.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-14-empties",
+          "question": "Which vessel or venous pathway receives blood from the ulnar veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial veins",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial veins",
+            "brachial vein",
+            "brachial"
+          ],
+          "explanation": "Ulnar veins: drains \u2014 Medial hand and forearm. Empties into \u2014 Brachial veins.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-15",
+      "name": "Brachial veins",
+      "expectedImageFile": "veins/veins-15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "16a6d562b13810c2902f27d82719e2491d122eab26eb39a668d4d1101645943d",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          630,
+          1660
+        ],
+        "tail": [
+          815,
+          1560
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-15-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachial veins",
+            "Radial veins",
+            "Ulnar veins",
+            "Median cubital vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachial veins",
+            "brachial vein",
+            "brachial",
+            "brachial vv."
+          ],
+          "explanation": "Brachial veins: drains \u2014 Deep upper limb via radial and ulnar veins. Empties into \u2014 Axillary vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-15-drains",
+          "question": "What do the brachial veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deep upper limb via radial and ulnar veins",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deep upper limb via radial and ulnar veins",
+            "radial and ulnar veins",
+            "deep upper limb"
+          ],
+          "explanation": "Brachial veins: drains \u2014 Deep upper limb via radial and ulnar veins. Empties into \u2014 Axillary vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-15-empties",
+          "question": "Which vessel or venous pathway receives blood from the brachial veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary vein",
+            "axillary",
+            "axillary v."
+          ],
+          "explanation": "Brachial veins: drains \u2014 Deep upper limb via radial and ulnar veins. Empties into \u2014 Axillary vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-16",
+      "name": "Median cubital vein",
+      "expectedImageFile": "veins/veins-16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "502cd2968613bf83a60542f22190cba2011d8438053b1265d9ead3390fe45d79",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          445,
+          2555
+        ],
+        "tail": [
+          630,
+          2455
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-16-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Median cubital vein",
+            "Radial veins",
+            "Ulnar veins",
+            "Brachial veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "median cubital vein",
+            "median cubital",
+            "median cubital v."
+          ],
+          "explanation": "Median cubital vein: drains \u2014 Superficial venous blood across anterior elbow. Empties into \u2014 Basilic vein, connecting cephalic and basilic veins.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-16-drains",
+          "question": "What does the median cubital vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial venous blood across anterior elbow",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial venous blood across anterior elbow",
+            "forearm",
+            "superficial forearm"
+          ],
+          "explanation": "Median cubital vein: drains \u2014 Superficial venous blood across anterior elbow. Empties into \u2014 Basilic vein, connecting cephalic and basilic veins.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-16-empties",
+          "question": "Which vessel or venous pathway receives blood from the median cubital vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Basilic vein, connecting cephalic and basilic veins",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "basilic vein, connecting cephalic and basilic veins",
+            "basilic vein",
+            "connection between basilic and cephalic veins",
+            "basilic vein, connecting cephalic and basilic vein",
+            "basilic vein, connecting cephalic and basilic"
+          ],
+          "explanation": "Median cubital vein: drains \u2014 Superficial venous blood across anterior elbow. Empties into \u2014 Basilic vein, connecting cephalic and basilic veins.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-17",
+      "name": "Basilic vein",
+      "expectedImageFile": "veins/veins-17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "df869d18dc5a981d7899100cd9467259fe516ddbd8ef242e7943ab962da6a14c",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          550,
+          2040
+        ],
+        "tail": [
+          735,
+          1940
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-17-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Basilic vein",
+            "Radial veins",
+            "Ulnar veins",
+            "Brachial veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "basilic vein",
+            "basilic",
+            "basilic v."
+          ],
+          "explanation": "Basilic vein: drains \u2014 Medial hand, forearm and arm. Empties into \u2014 Joins brachial veins to form axillary vein. The lab table summarizes its connection as brachial; anatomically the basilic and brachial veins unite to form the axillary vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-17-drains",
+          "question": "What does the basilic vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Medial hand, forearm and arm",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "medial hand, forearm and arm",
+            "medial arm"
+          ],
+          "explanation": "Basilic vein: drains \u2014 Medial hand, forearm and arm. Empties into \u2014 Joins brachial veins to form axillary vein. The lab table summarizes its connection as brachial; anatomically the basilic and brachial veins unite to form the axillary vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-17-empties",
+          "question": "Which vessel or venous pathway receives blood from the basilic vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Joins brachial veins to form axillary vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "joins brachial veins to form axillary vein",
+            "axillary vein",
+            "joins brachial veins to form axillary",
+            "joins brachial veins to form axillary v."
+          ],
+          "explanation": "Basilic vein: drains \u2014 Medial hand, forearm and arm. Empties into \u2014 Joins brachial veins to form axillary vein. The lab table summarizes its connection as brachial; anatomically the basilic and brachial veins unite to form the axillary vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-18",
+      "name": "Cephalic vein",
+      "expectedImageFile": "veins/veins-18.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b4edbb8c9eddb31926d9acbcf56d513bbcd64e8daf6c34b54ee3fd1664ecb3d8",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          375,
+          1950
+        ],
+        "tail": [
+          560,
+          1850
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-18-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cephalic vein",
+            "Radial veins",
+            "Ulnar veins",
+            "Brachial veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cephalic vein",
+            "cephalic",
+            "cephalic v."
+          ],
+          "explanation": "Cephalic vein: drains \u2014 Lateral hand, forearm and arm. Empties into \u2014 Axillary vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-18-drains",
+          "question": "What does the cephalic vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral hand, forearm and arm",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral hand, forearm and arm",
+            "lateral arm"
+          ],
+          "explanation": "Cephalic vein: drains \u2014 Lateral hand, forearm and arm. Empties into \u2014 Axillary vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-18-empties",
+          "question": "Which vessel or venous pathway receives blood from the cephalic vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary vein",
+            "axillary",
+            "axillary v."
+          ],
+          "explanation": "Cephalic vein: drains \u2014 Lateral hand, forearm and arm. Empties into \u2014 Axillary vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-19",
+      "name": "Axillary vein",
+      "expectedImageFile": "veins/veins-19.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "1390bc48aba723abbb840c9546ca1426f2dd1c4a9591ee499ea847008820c844",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          745,
+          1500
+        ],
+        "tail": [
+          930,
+          1400
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-19-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary vein",
+            "Radial veins",
+            "Ulnar veins",
+            "Brachial veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary vein",
+            "axillary",
+            "axillary v."
+          ],
+          "explanation": "Axillary vein: drains \u2014 Upper limb via brachial, basilic and cephalic veins. Empties into \u2014 Subclavian vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-19-drains",
+          "question": "What does the axillary vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Upper limb via brachial, basilic and cephalic veins",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "upper limb via brachial, basilic and cephalic veins",
+            "brachial and cephalic veins",
+            "upper limb"
+          ],
+          "explanation": "Axillary vein: drains \u2014 Upper limb via brachial, basilic and cephalic veins. Empties into \u2014 Subclavian vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-19-empties",
+          "question": "Which vessel or venous pathway receives blood from the axillary vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Subclavian vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "subclavian vein",
+            "subclavian",
+            "subclavian v."
+          ],
+          "explanation": "Axillary vein: drains \u2014 Upper limb via brachial, basilic and cephalic veins. Empties into \u2014 Subclavian vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-20",
+      "name": "Hepatic veins",
+      "expectedImageFile": "veins/veins-20.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2e01750f4c3c5123afe8e265345b497053083c4cd17ea0b5d261063ed2ffe1c2",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          825,
+          2105
+        ],
+        "tail": [
+          1010,
+          2005
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-20-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hepatic veins",
+            "Suprarenal veins",
+            "Renal veins",
+            "Gonadal veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hepatic veins",
+            "hepatic vein",
+            "hepatic",
+            "hepatic vv."
+          ],
+          "explanation": "Hepatic veins: drains \u2014 Liver. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-20-drains",
+          "question": "What do the hepatic veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Liver",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "liver"
+          ],
+          "explanation": "Hepatic veins: drains \u2014 Liver. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-20-empties",
+          "question": "Which vessel or venous pathway receives blood from the hepatic veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vena cava",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior vena cava",
+            "ivc"
+          ],
+          "explanation": "Hepatic veins: drains \u2014 Liver. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-21",
+      "name": "Suprarenal veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-21-drains",
+          "question": "What do the suprarenal veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Adrenal glands",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "adrenal glands"
+          ],
+          "explanation": "Suprarenal veins: drains \u2014 Adrenal glands. Empties into \u2014 Right: inferior vena cava; left: left renal vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-21-empties",
+          "question": "Which vessel or venous pathway receives blood from the suprarenal veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right: inferior vena cava; left: left renal vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right: inferior vena cava; left: left renal vein",
+            "right into inferior vena cava and left into left renal vein",
+            "right ivc left renal vein",
+            "right: inferior vena cava; left: left renal",
+            "right: inferior vena cava; left: left renal v."
+          ],
+          "explanation": "Suprarenal veins: drains \u2014 Adrenal glands. Empties into \u2014 Right: inferior vena cava; left: left renal vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-22",
+      "name": "Renal veins",
+      "expectedImageFile": "veins/veins-22.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e7ae1fea16c3ca3c0bdef7a23a3befd1f3c73ed8beed0541997f895cc5836a72",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1260,
+          2355
+        ],
+        "tail": [
+          1445,
+          2255
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-22-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Renal veins",
+            "Hepatic veins",
+            "Suprarenal veins",
+            "Gonadal veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "renal veins",
+            "renal vein",
+            "renal",
+            "renal vv."
+          ],
+          "explanation": "Renal veins: drains \u2014 Kidneys. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-22-drains",
+          "question": "What do the renal veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Kidneys",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "kidneys"
+          ],
+          "explanation": "Renal veins: drains \u2014 Kidneys. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-22-empties",
+          "question": "Which vessel or venous pathway receives blood from the renal veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vena cava",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior vena cava",
+            "ivc"
+          ],
+          "explanation": "Renal veins: drains \u2014 Kidneys. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-23",
+      "name": "Gonadal veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-23-drains",
+          "question": "What do the gonadal veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ovaries or testes",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ovaries or testes",
+            "gonads"
+          ],
+          "explanation": "Gonadal veins: drains \u2014 Ovaries or testes. Empties into \u2014 Right: inferior vena cava; left: left renal vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-23-empties",
+          "question": "Which vessel or venous pathway receives blood from the gonadal veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right: inferior vena cava; left: left renal vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right: inferior vena cava; left: left renal vein",
+            "right into inferior vena cava and left into left renal vein",
+            "right ivc left renal vein",
+            "right: inferior vena cava; left: left renal",
+            "right: inferior vena cava; left: left renal v."
+          ],
+          "explanation": "Gonadal veins: drains \u2014 Ovaries or testes. Empties into \u2014 Right: inferior vena cava; left: left renal vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-24",
+      "name": "Lumbar veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-24-drains",
+          "question": "What do the lumbar veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior abdominal wall and spinal structures",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior abdominal wall and spinal structures",
+            "spinal cord and body wall"
+          ],
+          "explanation": "Lumbar veins: drains \u2014 Posterior abdominal wall and spinal structures. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-24-empties",
+          "question": "Which vessel or venous pathway receives blood from the lumbar veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vena cava",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior vena cava",
+            "ivc"
+          ],
+          "explanation": "Lumbar veins: drains \u2014 Posterior abdominal wall and spinal structures. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-25",
+      "name": "Inferior vena cava",
+      "expectedImageFile": "veins/veins-25.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5aefa6f6c89e36799df4004da62e8b0cb13e6458df39f2c122a72fc7942a80f7",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1125,
+          2605
+        ],
+        "tail": [
+          1310,
+          2505
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-25-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vena cava",
+            "Hepatic veins",
+            "Suprarenal veins",
+            "Renal veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior vena cava",
+            "ivc"
+          ],
+          "explanation": "Inferior vena cava: drains \u2014 Lower body via common iliac, lumbar, renal, hepatic and other tributaries. Empties into \u2014 Right atrium.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-25-drains",
+          "question": "What does the inferior vena cava drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lower body via common iliac, lumbar, renal, hepatic and other tributaries",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lower body via common iliac, lumbar, renal, hepatic and other tributaries",
+            "lower body"
+          ],
+          "explanation": "Inferior vena cava: drains \u2014 Lower body via common iliac, lumbar, renal, hepatic and other tributaries. Empties into \u2014 Right atrium.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-25-empties",
+          "question": "Which vessel or venous pathway receives blood from the inferior vena cava?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right atrium",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right atrium"
+          ],
+          "explanation": "Inferior vena cava: drains \u2014 Lower body via common iliac, lumbar, renal, hepatic and other tributaries. Empties into \u2014 Right atrium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-26",
+      "name": "Median sacral vein",
+      "expectedImageFile": "veins/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-26-drains",
+          "question": "What does the median sacral vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Sacrum and coccyx",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sacrum and coccyx"
+          ],
+          "explanation": "Median sacral vein: drains \u2014 Sacrum and coccyx. Empties into \u2014 Left common iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-26-empties",
+          "question": "Which vessel or venous pathway receives blood from the median sacral vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left common iliac vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left common iliac vein",
+            "left common iliac",
+            "left common iliac v."
+          ],
+          "explanation": "Median sacral vein: drains \u2014 Sacrum and coccyx. Empties into \u2014 Left common iliac vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-27",
+      "name": "Ascending lumbar veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-27-drains",
+          "question": "What do the ascending lumbar veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lumbar venous connections and posterior body wall",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lumbar venous connections and posterior body wall",
+            "lumbar venous connections",
+            "posterior body wall"
+          ],
+          "explanation": "Ascending lumbar veins: drains \u2014 Lumbar venous connections and posterior body wall. Empties into \u2014 Right: azygos vein; left: hemiazygos vein. Ascending lumbar veins connect lumbar venous drainage to the azygos/hemiazygos system.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-27-empties",
+          "question": "Which vessel or venous pathway receives blood from the ascending lumbar veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right: azygos vein; left: hemiazygos vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right: azygos vein; left: hemiazygos vein",
+            "azygos and hemiazygos veins",
+            "right azygos left hemiazygos",
+            "right: azygos vein; left: hemiazygos",
+            "right: azygos vein; left: hemiazygos v."
+          ],
+          "explanation": "Ascending lumbar veins: drains \u2014 Lumbar venous connections and posterior body wall. Empties into \u2014 Right: azygos vein; left: hemiazygos vein. Ascending lumbar veins connect lumbar venous drainage to the azygos/hemiazygos system.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-28",
+      "name": "Inferior mesenteric vein",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-28-drains",
+          "question": "What does the inferior mesenteric vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Distal colon and upper rectum",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "distal colon and upper rectum",
+            "rectum and distal colon",
+            "distal colon and rectum"
+          ],
+          "explanation": "Inferior mesenteric vein: drains \u2014 Distal colon and upper rectum. Empties into \u2014 Splenic vein. The inferior mesenteric vein most often joins the splenic vein; anatomical variants occur.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-28-empties",
+          "question": "Which vessel or venous pathway receives blood from the inferior mesenteric vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Splenic vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "splenic vein",
+            "splenic",
+            "splenic v."
+          ],
+          "explanation": "Inferior mesenteric vein: drains \u2014 Distal colon and upper rectum. Empties into \u2014 Splenic vein. The inferior mesenteric vein most often joins the splenic vein; anatomical variants occur.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-29",
+      "name": "Superior mesenteric vein",
+      "expectedImageFile": "veins/veins-29.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "3f3dbdbd3ed7f149dac46964275469c6a5a21636af64ef9e7ace1b4a70e8c550",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1115,
+          2390
+        ],
+        "tail": [
+          1300,
+          2290
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-29-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superior mesenteric vein",
+            "Inferior mesenteric vein",
+            "Splenic vein",
+            "Gastric veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superior mesenteric vein",
+            "smv",
+            "superior mesenteric",
+            "superior mesenteric v."
+          ],
+          "explanation": "Superior mesenteric vein: drains \u2014 Small intestine and proximal colon (midgut). Empties into \u2014 Hepatic portal vein after joining splenic vein. The superior mesenteric and splenic veins unite to form the hepatic portal vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-29-drains",
+          "question": "What does the superior mesenteric vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Small intestine and proximal colon (midgut)",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "small intestine and proximal colon (midgut)",
+            "midgut",
+            "small intestine and proximal colon"
+          ],
+          "explanation": "Superior mesenteric vein: drains \u2014 Small intestine and proximal colon (midgut). Empties into \u2014 Hepatic portal vein after joining splenic vein. The superior mesenteric and splenic veins unite to form the hepatic portal vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-29-empties",
+          "question": "Which vessel or venous pathway receives blood from the superior mesenteric vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hepatic portal vein after joining splenic vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hepatic portal vein after joining splenic vein",
+            "hepatic portal vein",
+            "portal vein",
+            "hepatic portal vein after joining splenic",
+            "hepatic portal vein after joining splenic v."
+          ],
+          "explanation": "Superior mesenteric vein: drains \u2014 Small intestine and proximal colon (midgut). Empties into \u2014 Hepatic portal vein after joining splenic vein. The superior mesenteric and splenic veins unite to form the hepatic portal vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-30",
+      "name": "Splenic vein",
+      "expectedImageFile": "veins/veins-30.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "253e400301e7989283cfec2a9894b859299d87c4bdd5decdf70c9dc0a48577e9",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1300,
+          2275
+        ],
+        "tail": [
+          1115,
+          2175
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-30-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Splenic vein",
+            "Inferior mesenteric vein",
+            "Superior mesenteric vein",
+            "Gastric veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "splenic vein",
+            "splenic",
+            "splenic v."
+          ],
+          "explanation": "Splenic vein: drains \u2014 Spleen and pancreas, with gastric tributaries. Empties into \u2014 Hepatic portal vein after joining superior mesenteric vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-30-drains",
+          "question": "What does the splenic vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Spleen and pancreas, with gastric tributaries",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "spleen and pancreas, with gastric tributaries",
+            "spleen and pancreas"
+          ],
+          "explanation": "Splenic vein: drains \u2014 Spleen and pancreas, with gastric tributaries. Empties into \u2014 Hepatic portal vein after joining superior mesenteric vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-30-empties",
+          "question": "Which vessel or venous pathway receives blood from the splenic vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hepatic portal vein after joining superior mesenteric vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hepatic portal vein after joining superior mesenteric vein",
+            "hepatic portal vein",
+            "portal vein",
+            "hepatic portal vein after joining superior mesenteric",
+            "hepatic portal vein after joining superior mesenteric v."
+          ],
+          "explanation": "Splenic vein: drains \u2014 Spleen and pancreas, with gastric tributaries. Empties into \u2014 Hepatic portal vein after joining superior mesenteric vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-31",
+      "name": "Gastric veins",
+      "expectedImageFile": "veins/original-upper.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "a9dc194b856862eab10ca19a3fa9af6fb1bb6c1f5b53f457a86115a20bea23ed",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-31-drains",
+          "question": "What do the gastric veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Stomach",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "stomach"
+          ],
+          "explanation": "Gastric veins: drains \u2014 Stomach. Empties into \u2014 Hepatic portal vein. Left/right gastric veins drain to the portal vein; short gastric and left gastro-omental veins drain through the splenic vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-31-empties",
+          "question": "Which vessel or venous pathway receives blood from the gastric veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hepatic portal vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hepatic portal vein",
+            "hepatic portal",
+            "hepatic portal v.",
+            "portal vein"
+          ],
+          "explanation": "Gastric veins: drains \u2014 Stomach. Empties into \u2014 Hepatic portal vein. Left/right gastric veins drain to the portal vein; short gastric and left gastro-omental veins drain through the splenic vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-32",
+      "name": "Hepatic portal vein",
+      "expectedImageFile": "veins/veins-32.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "52655ede6243ce64328038b01bbdbb27ca9f2cd38662c158e8038ba1f4b0a6cd",
+      "sourceImageFile": "veins/original-upper.jpg",
+      "sourceImageSize": [
+        2160,
+        2859
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2859
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1050,
+          2234
+        ],
+        "tail": [
+          1235,
+          2134
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-32-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Hepatic portal vein",
+            "Inferior mesenteric vein",
+            "Superior mesenteric vein",
+            "Splenic vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "hepatic portal vein",
+            "portal vein",
+            "hepatic portal",
+            "hepatic portal v."
+          ],
+          "explanation": "Hepatic portal vein: drains \u2014 Digestive organs, spleen, pancreas and gallbladder. Empties into \u2014 Liver sinusoids. Portal blood enters liver sinusoids before returning through hepatic veins to the inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-32-drains",
+          "question": "What does the hepatic portal vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Digestive organs, spleen, pancreas and gallbladder",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "digestive organs, spleen, pancreas and gallbladder",
+            "digestive organs",
+            "gastrointestinal tract spleen pancreas and gallbladder",
+            "superior mesenteric splenic cystic and gastric veins"
+          ],
+          "explanation": "Hepatic portal vein: drains \u2014 Digestive organs, spleen, pancreas and gallbladder. Empties into \u2014 Liver sinusoids. Portal blood enters liver sinusoids before returning through hepatic veins to the inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-32-empties",
+          "question": "Which vessel or venous pathway receives blood from the hepatic portal vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Liver sinusoids",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "liver sinusoids",
+            "hepatic sinusoids",
+            "sinusoids of liver"
+          ],
+          "explanation": "Hepatic portal vein: drains \u2014 Digestive organs, spleen, pancreas and gallbladder. Empties into \u2014 Liver sinusoids. Portal blood enters liver sinusoids before returning through hepatic veins to the inferior vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-33",
+      "name": "Small saphenous vein",
+      "expectedImageFile": "veins/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-33-drains",
+          "question": "What does the small saphenous vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial lateral foot and posterior lower leg",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial lateral foot and posterior lower leg",
+            "lateral lower leg",
+            "posterior lower leg"
+          ],
+          "explanation": "Small saphenous vein: drains \u2014 Superficial lateral foot and posterior lower leg. Empties into \u2014 Popliteal vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-33-empties",
+          "question": "Which vessel or venous pathway receives blood from the small saphenous vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal vein",
+            "popliteal",
+            "popliteal v."
+          ],
+          "explanation": "Small saphenous vein: drains \u2014 Superficial lateral foot and posterior lower leg. Empties into \u2014 Popliteal vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-34",
+      "name": "Posterior tibial veins",
+      "expectedImageFile": "veins/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-34-drains",
+          "question": "What do the posterior tibial veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Posterior lower leg and plantar foot",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "posterior lower leg and plantar foot",
+            "posterior lower leg"
+          ],
+          "explanation": "Posterior tibial veins: drains \u2014 Posterior lower leg and plantar foot. Empties into \u2014 Popliteal vein via tibioperoneal venous trunk.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-34-empties",
+          "question": "Which vessel or venous pathway receives blood from the posterior tibial veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal vein via tibioperoneal venous trunk",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal vein via tibioperoneal venous trunk",
+            "popliteal vein",
+            "tibioperoneal venous trunk"
+          ],
+          "explanation": "Posterior tibial veins: drains \u2014 Posterior lower leg and plantar foot. Empties into \u2014 Popliteal vein via tibioperoneal venous trunk.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-35",
+      "name": "Fibular veins",
+      "expectedImageFile": "veins/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-35-drains",
+          "question": "What do the fibular veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lateral lower leg",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lateral lower leg"
+          ],
+          "explanation": "Fibular veins: drains \u2014 Lateral lower leg. Empties into \u2014 Popliteal vein via tibioperoneal venous trunk. The table simplifies the route to popliteal; fibular and posterior tibial veins commonly join before reaching it.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-35-empties",
+          "question": "Which vessel or venous pathway receives blood from the fibular veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal vein via tibioperoneal venous trunk",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal vein via tibioperoneal venous trunk",
+            "popliteal vein",
+            "tibioperoneal venous trunk"
+          ],
+          "explanation": "Fibular veins: drains \u2014 Lateral lower leg. Empties into \u2014 Popliteal vein via tibioperoneal venous trunk. The table simplifies the route to popliteal; fibular and posterior tibial veins commonly join before reaching it.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-36",
+      "name": "Anterior tibial veins",
+      "expectedImageFile": "veins/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-36-drains",
+          "question": "What do the anterior tibial veins drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Anterior lower leg and dorsal foot",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "anterior lower leg and dorsal foot",
+            "anterior lower leg"
+          ],
+          "explanation": "Anterior tibial veins: drains \u2014 Anterior lower leg and dorsal foot. Empties into \u2014 Popliteal vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-36-empties",
+          "question": "Which vessel or venous pathway receives blood from the anterior tibial veins?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Popliteal vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "popliteal vein",
+            "popliteal",
+            "popliteal v."
+          ],
+          "explanation": "Anterior tibial veins: drains \u2014 Anterior lower leg and dorsal foot. Empties into \u2014 Popliteal vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-37",
+      "name": "Popliteal vein",
+      "expectedImageFile": "veins/original-lower.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "c61b3059c7a1cb38d014dc7d50cd796daf935737b1f7cedfb33ec4c27848ff81",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": null,
+      "questions": [
+        {
+          "id": "lab-veins-37-drains",
+          "question": "What does the popliteal vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deep lower leg and knee, including small saphenous drainage",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deep lower leg and knee, including small saphenous drainage",
+            "lower leg",
+            "all lower leg veins"
+          ],
+          "explanation": "Popliteal vein: drains \u2014 Deep lower leg and knee, including small saphenous drainage. Empties into \u2014 Femoral vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-37-empties",
+          "question": "Which vessel or venous pathway receives blood from the popliteal vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femoral vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femoral vein",
+            "femoral",
+            "femoral v."
+          ],
+          "explanation": "Popliteal vein: drains \u2014 Deep lower leg and knee, including small saphenous drainage. Empties into \u2014 Femoral vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-38",
+      "name": "Great saphenous vein",
+      "expectedImageFile": "veins/veins-38.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "56a15d6e73952d6e7163e6d07caa71155486421e137b262071b8a8f27540ca46",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          965,
+          2450
+        ],
+        "tail": [
+          1150,
+          2350
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-38-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Great saphenous vein",
+            "Small saphenous vein",
+            "Posterior tibial veins",
+            "Fibular veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "great saphenous vein",
+            "greater saphenous vein",
+            "long saphenous vein",
+            "great saphenous",
+            "great saphenous v."
+          ],
+          "explanation": "Great saphenous vein: drains \u2014 Superficial medial foot, leg and thigh. Empties into \u2014 Femoral vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-38-drains",
+          "question": "What does the great saphenous vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Superficial medial foot, leg and thigh",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "superficial medial foot, leg and thigh",
+            "medial lower leg and thigh"
+          ],
+          "explanation": "Great saphenous vein: drains \u2014 Superficial medial foot, leg and thigh. Empties into \u2014 Femoral vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-38-empties",
+          "question": "Which vessel or venous pathway receives blood from the great saphenous vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femoral vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femoral vein",
+            "femoral",
+            "femoral v."
+          ],
+          "explanation": "Great saphenous vein: drains \u2014 Superficial medial foot, leg and thigh. Empties into \u2014 Femoral vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-39",
+      "name": "Femoral vein",
+      "expectedImageFile": "veins/veins-39.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "6dccbb6d714470e5c8fb96e69654277e61e071959e30146bc5ade0263b21e957",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          850,
+          1020
+        ],
+        "tail": [
+          1035,
+          920
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-39-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Femoral vein",
+            "Small saphenous vein",
+            "Posterior tibial veins",
+            "Fibular veins"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "femoral vein",
+            "femoral",
+            "femoral v."
+          ],
+          "explanation": "Femoral vein: drains \u2014 Deep thigh and lower limb via popliteal and great saphenous veins. Empties into \u2014 External iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-39-drains",
+          "question": "What does the femoral vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Deep thigh and lower limb via popliteal and great saphenous veins",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "deep thigh and lower limb via popliteal and great saphenous veins",
+            "deep thigh muscles",
+            "thigh and lower limb"
+          ],
+          "explanation": "Femoral vein: drains \u2014 Deep thigh and lower limb via popliteal and great saphenous veins. Empties into \u2014 External iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-39-empties",
+          "question": "Which vessel or venous pathway receives blood from the femoral vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External iliac vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external iliac vein",
+            "external iliac",
+            "external iliac v."
+          ],
+          "explanation": "Femoral vein: drains \u2014 Deep thigh and lower limb via popliteal and great saphenous veins. Empties into \u2014 External iliac vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-40",
+      "name": "External iliac vein",
+      "expectedImageFile": "veins/veins-40.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "fcf1529cee8471855a5042524cae9ef0833d1ec958bbd04fba5efb6df9d176dd",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          960,
+          420
+        ],
+        "tail": [
+          1145,
+          320
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-40-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External iliac vein",
+            "Median sacral vein",
+            "Internal iliac vein",
+            "Common iliac vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external iliac vein",
+            "external iliac",
+            "external iliac v."
+          ],
+          "explanation": "External iliac vein: drains \u2014 Lower limb via femoral vein. Empties into \u2014 Common iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-40-drains",
+          "question": "What does the external iliac vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Lower limb via femoral vein",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "lower limb via femoral vein",
+            "lower limb",
+            "all leg veins"
+          ],
+          "explanation": "External iliac vein: drains \u2014 Lower limb via femoral vein. Empties into \u2014 Common iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-40-empties",
+          "question": "Which vessel or venous pathway receives blood from the external iliac vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common iliac vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common iliac vein",
+            "common iliac",
+            "common iliac v."
+          ],
+          "explanation": "External iliac vein: drains \u2014 Lower limb via femoral vein. Empties into \u2014 Common iliac vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-41",
+      "name": "Internal iliac vein",
+      "expectedImageFile": "veins/veins-41.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "114a30693777a1ed951b2324cbd53c129c04d5abcf792a15d1c15f8ebefedd42",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1025,
+          277
+        ],
+        "tail": [
+          1210,
+          177
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-41-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal iliac vein",
+            "Median sacral vein",
+            "External iliac vein",
+            "Common iliac vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal iliac vein",
+            "internal iliac",
+            "internal iliac v."
+          ],
+          "explanation": "Internal iliac vein: drains \u2014 Pelvic wall and viscera. Empties into \u2014 Common iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-41-drains",
+          "question": "What does the internal iliac vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pelvic wall and viscera",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pelvic wall and viscera"
+          ],
+          "explanation": "Internal iliac vein: drains \u2014 Pelvic wall and viscera. Empties into \u2014 Common iliac vein.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-41-empties",
+          "question": "Which vessel or venous pathway receives blood from the internal iliac vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common iliac vein",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common iliac vein",
+            "common iliac",
+            "common iliac v."
+          ],
+          "explanation": "Internal iliac vein: drains \u2014 Pelvic wall and viscera. Empties into \u2014 Common iliac vein.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "veins-42",
+      "name": "Common iliac vein",
+      "expectedImageFile": "veins/veins-42.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d80c3b6f63a9de94cbf0ddedfb233934bbec95db1d485245ccbb390e591a95da",
+      "sourceImageFile": "veins/original-lower.jpg",
+      "sourceImageSize": [
+        2160,
+        3792
+      ],
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          3792
+        ],
+        "scale": 1
+      },
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1210,
+          150
+        ],
+        "tail": [
+          1395,
+          50
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "questions": [
+        {
+          "id": "lab-veins-42-identification",
+          "question": "Which vein is indicated by the cyan pointer?",
+          "questionKind": "identification",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common iliac vein",
+            "Median sacral vein",
+            "External iliac vein",
+            "Internal iliac vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common iliac vein",
+            "common iliac",
+            "common iliac v."
+          ],
+          "explanation": "Common iliac vein: drains \u2014 Pelvis and lower limb via internal and external iliac veins. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-42-drains",
+          "question": "What does the common iliac vein drain?",
+          "questionKind": "drains",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pelvis and lower limb via internal and external iliac veins",
+            "Temporal scalp and chewing muscles",
+            "Face",
+            "Brain and cranial meninges"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pelvis and lower limb via internal and external iliac veins",
+            "pelvic cavity and leg veins",
+            "pelvis and lower limb"
+          ],
+          "explanation": "Common iliac vein: drains \u2014 Pelvis and lower limb via internal and external iliac veins. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        },
+        {
+          "id": "lab-veins-42-empties",
+          "question": "Which vessel or venous pathway receives blood from the common iliac vein?",
+          "questionKind": "empties",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Inferior vena cava",
+            "Retromandibular vein",
+            "Internal jugular vein via the common facial vein",
+            "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "inferior vena cava",
+            "ivc"
+          ],
+          "explanation": "Common iliac vein: drains \u2014 Pelvis and lower limb via internal and external iliac veins. Empties into \u2014 Inferior vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
