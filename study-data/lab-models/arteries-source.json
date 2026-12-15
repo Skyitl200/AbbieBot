@@ -269,8 +269,8 @@
       "region": "abdomen",
       "photo": "upper",
       "target": [
-        467,
-        877
+        466,
+        864
       ],
       "origin": "Abdominal aorta",
       "supply": "Upper abdominal viscera through its branches",
@@ -476,7 +476,7 @@
       "region": "lower",
       "photo": "lower",
       "target": [
-        386,
+        405,
         280
       ],
       "origin": "External iliac artery",
