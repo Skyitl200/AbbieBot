@@ -273,7 +273,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-06",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which valve is being pointed at?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -484,7 +484,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-10",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which valve is being pointed at?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -537,7 +537,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-11",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which valve is being pointed at?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
