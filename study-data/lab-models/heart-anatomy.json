@@ -247,16 +247,16 @@
       "expectedImageFile": "heart-anatomy/heart-06.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "124243882aea993330ed5bae7c5d9f808738cbc4afbcd920a995bc91578f3118",
+      "imageSha256": "4c2c9bb5f048420799f83afe37861dfc80a3d19ce9349a66aa95b8e97b584920",
       "annotation": {
         "kind": "arrow",
         "target": [
-          491,
-          1749
+          557,
+          1715
         ],
         "tail": [
-          71,
-          1569
+          137,
+          1535
         ],
         "color": "#00ffff",
         "outline": "#051b26"
