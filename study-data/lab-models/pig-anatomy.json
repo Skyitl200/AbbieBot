@@ -1,7 +1,7 @@
 {
   "course": "Anatomy and Physiology Lab",
   "category": "Blood Vessels",
-  "modelGroup": "Pig Anatomy",
+  "modelGroup": "Pig Dissection of Veins and Arteries",
   "source": "Original user pig dissection photograph; twelve vessel targets mapped from the supplied labeled reference. Full native framing retained.",
   "sourceImageFile": "pig-anatomy/original.jpg",
   "sourceImageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
