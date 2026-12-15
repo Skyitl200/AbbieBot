@@ -2,9 +2,9 @@
   "course": "Anatomy and Physiology Lab",
   "category": "Blood Vessels",
   "modelGroup": "Pig Dissection of Veins and Arteries",
-  "source": "Original user pig dissection photograph; twelve vessel targets mapped from the supplied labeled reference and reviewed against fetal pig dissection Figures 16.6\u201316.9. Cranial/superior and caudal/inferior/posterior vena cava terminology accepted. Guide-only obscured structures are not assigned speculative pointers. Full native framing retained.",
+  "source": "Updated user-provided vessel-enhanced pig photograph, with the blood vessels labeled in fetal pig dissection Figures 16.6\u201316.9. Original full framing preserved. Obscured structures are listed without speculative identification arrows.",
   "sourceImageFile": "pig-anatomy/original.jpg",
-  "sourceImageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+  "sourceImageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
   "sourceImageSize": [
     864,
     1152
@@ -12,20 +12,20 @@
   "models": [
     {
       "id": "pig-anatomy-01",
-      "name": "Common carotid artery",
+      "name": "Right common carotid artery",
       "expectedImageFile": "pig-anatomy/pig-01.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "1da0bc69766f44836e503e3593df194266461e6f0ad03bb1a2284357cd651c56",
+      "imageSha256": "0dfe0e9b97e10f8b3b9e67d268fae09025ae39cc28231f65f42108a87a187390",
       "annotation": {
         "kind": "arrow",
         "target": [
-          375,
-          145
+          377,
+          164
         ],
         "tail": [
-          235,
-          75
+          202,
+          99
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -42,44 +42,45 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-01",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery",
-            "Internal jugular vein"
+            "Right common carotid artery",
+            "Left common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
+            "right common carotid artery",
             "common carotid artery",
             "common carotid",
             "carotid artery"
           ],
-          "explanation": "Carries blood toward the head and neck.",
+          "explanation": "Right common carotid artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-02",
-      "name": "Axillary vein",
+      "name": "Right axillary vein",
       "expectedImageFile": "pig-anatomy/pig-02.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "6279c3f02b704fbfc2407fcb6e30dadad3f145c6bdac00df16e5b1ee1fc94503",
+      "imageSha256": "651db7fb718082aa6daa6c1cd1cff48127e7419f7f303f6532aa5b21346ec052",
       "annotation": {
         "kind": "arrow",
         "target": [
-          343,
-          255
+          273,
+          305
         ],
         "tail": [
-          190,
-          160
+          98,
+          240
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -96,43 +97,43 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-02",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "Axillary vein",
-            "Common carotid artery",
-            "Axillary artery",
-            "Internal jugular vein"
+            "Right axillary vein",
+            "Right common carotid artery",
+            "Right axillary artery",
+            "Left internal jugular vein"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "axillary vein",
-            "axillary v."
+            "right axillary vein",
+            "axillary vein"
           ],
-          "explanation": "Drains the forelimb toward the cranial venous circulation.",
+          "explanation": "Right axillary vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-03",
-      "name": "Axillary artery",
+      "name": "Right axillary artery",
       "expectedImageFile": "pig-anatomy/pig-03.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "e052ea9e00f2e7df0efc597b661b7a35ee1f032828b474211079612fe766184f",
+      "imageSha256": "b0de230e1db2ce220f073ccb769e8110e66a66596aae693f68babaaf94e38166",
       "annotation": {
         "kind": "arrow",
         "target": [
-          311,
+          295,
           283
         ],
         "tail": [
-          170,
-          265
+          120,
+          218
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -149,43 +150,43 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-03",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "Axillary artery",
-            "Common carotid artery",
-            "Axillary vein",
-            "Internal jugular vein"
+            "Right axillary artery",
+            "Left axillary artery",
+            "Right common carotid artery",
+            "Right axillary vein"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "axillary artery",
-            "axillary a."
+            "right axillary artery",
+            "axillary artery"
           ],
-          "explanation": "Supplies the forelimb.",
+          "explanation": "Right axillary artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-04",
-      "name": "Internal jugular vein",
+      "name": "Left internal jugular vein",
       "expectedImageFile": "pig-anatomy/pig-04.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "f2ec4f5b3c7aaf34922fc3d5c70973b912ae7e9deaf7bd0989d9d94c90c8525e",
+      "imageSha256": "742ffeab33d0ae8131a45a5acc66d3aca2e8344a5e224a31ec7463bea1259522",
       "annotation": {
         "kind": "arrow",
         "target": [
-          463,
-          151
+          454,
+          174
         ],
         "tail": [
-          600,
-          100
+          629,
+          109
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -202,44 +203,43 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-04",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "Internal jugular vein",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Left internal jugular vein",
+            "Right internal jugular vein",
+            "Right common carotid artery",
+            "Right axillary vein"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "internal jugular vein",
-            "internal jugular",
-            "internal jugular v."
+            "left internal jugular vein",
+            "internal jugular vein"
           ],
-          "explanation": "Drains deep structures of the head and neck.",
+          "explanation": "Left internal jugular vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-05",
-      "name": "External jugular vein",
+      "name": "Left external jugular vein",
       "expectedImageFile": "pig-anatomy/pig-05.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "f381bad9a01fd791a0148f23ab4a9a412de552384da48ca14a6d9511b7834a70",
+      "imageSha256": "fde8f4f90b81272cd996f4832251b8a49c49513b872828b112c1ba23c6ca933e",
       "annotation": {
         "kind": "arrow",
         "target": [
-          461,
+          460,
           199
         ],
         "tail": [
-          620,
-          170
+          635,
+          134
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -256,24 +256,23 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-05",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "External jugular vein",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Left external jugular vein",
+            "Right external jugular vein",
+            "Right common carotid artery",
+            "Right axillary vein"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "external jugular vein",
-            "external jugular",
-            "external jugular v."
+            "left external jugular vein",
+            "external jugular vein"
           ],
-          "explanation": "Drains superficial structures of the head and neck.",
+          "explanation": "Left external jugular vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
@@ -284,16 +283,16 @@
       "expectedImageFile": "pig-anatomy/pig-06.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "c162218aa730cec28c5c9bccdb0771653875b616a9b0f466477f3f97170d8574",
+      "imageSha256": "d5d4a9982acc93495a3e7d545b3f590fcdeffa2a39a454d4295635383859c031",
       "annotation": {
         "kind": "arrow",
         "target": [
-          406,
-          310
+          397,
+          312
         ],
         "tail": [
-          620,
-          270
+          222,
+          247
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -310,49 +309,36 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-06",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
             "Cranial vena cava",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
             "cranial vena cava",
-            "cranial caval vein",
             "superior vena cava",
             "anterior vena cava"
           ],
-          "explanation": "Returns blood from the cranial body to the right atrium. The guide calls this the superior vena cava; cranial vena cava is the veterinary term.",
+          "explanation": "Cranial vena cava. Anatomical right and left refer to the pig: its right is on the left side of this photograph. Also called the superior or anterior vena cava.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-07",
-      "name": "Umbilical vein (cut)",
-      "expectedImageFile": "pig-anatomy/pig-07.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "ad3bf69b9132f0814dc2d0233095f459bd8ffcc65b58df2346d7978bb1cda5ed",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          392,
-          596
-        ],
-        "tail": [
-          180,
-          595
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "name": "Umbilical vein",
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -362,47 +348,24 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-07",
-          "question": "Which structure is indicated by the cyan pointer?",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Umbilical vein (cut)",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "umbilical vein (cut)",
-            "umbilical vein",
-            "cut umbilical vein"
-          ],
-          "explanation": "The cut umbilical vein carries placental blood toward the fetal liver.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-08",
-      "name": "Renal vein",
+      "name": "Left renal vein",
       "expectedImageFile": "pig-anatomy/pig-08.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "8d39a1acf14bf92d8a0999d00ecdf0d3cb768579b877200bb8d61a96611cf61a",
+      "imageSha256": "6d04e1a55d85899e02ad6309dd41cb4d1206da9055294d4c051dfe32a99e84dd",
       "annotation": {
         "kind": "arrow",
         "target": [
-          462,
-          697
+          458,
+          739
         ],
         "tail": [
-          625,
-          625
+          633,
+          674
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -419,23 +382,23 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-08",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "Renal vein",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Left renal vein",
+            "Right renal vein",
+            "Right common carotid artery",
+            "Right axillary vein"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "renal vein",
-            "renal v."
+            "left renal vein",
+            "renal vein"
           ],
-          "explanation": "Drains the kidney into the caudal vena cava.",
+          "explanation": "Left renal vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
@@ -446,16 +409,16 @@
       "expectedImageFile": "pig-anatomy/pig-09.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "44adfb0c44df14edea73b66a5e7bea45ee42abe8517261988984cac6ff6d2072",
+      "imageSha256": "9d8c6146bce35c7da92f979007ac06e67f979982317ee0f1e4f804114133e8b2",
       "annotation": {
         "kind": "arrow",
         "target": [
-          420,
-          725
+          426,
+          755
         ],
         "tail": [
-          240,
-          725
+          251,
+          690
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -472,50 +435,37 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-09",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
             "Caudal vena cava",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
             "caudal vena cava",
-            "caudal caval vein",
             "inferior vena cava",
             "posterior vena cava",
             "inferior posterior vena cava"
           ],
-          "explanation": "Returns blood from the caudal body toward the right atrium. The guide labels this the inferior (posterior) vena cava; caudal vena cava is the veterinary term.",
+          "explanation": "Caudal vena cava. Anatomical right and left refer to the pig: its right is on the left side of this photograph. Also called the inferior or posterior vena cava.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-10",
-      "name": "Renal artery",
-      "expectedImageFile": "pig-anatomy/pig-10.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "9415606118be72ede89ddd1659825b1e965d4842c4d3032b24c6e134610cebde",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          465,
-          725
-        ],
-        "tail": [
-          650,
-          765
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "name": "Left renal artery",
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -525,29 +475,7 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-10",
-          "question": "Which structure is indicated by the cyan pointer?",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Renal artery",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "renal artery",
-            "renal a."
-          ],
-          "explanation": "Supplies the kidney from the abdominal aorta.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-11",
@@ -555,16 +483,16 @@
       "expectedImageFile": "pig-anatomy/pig-11.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "abdac26a268fc31450604ad266a5a0c91b5d6d5e7495e7070e05d6eaa17e11df",
+      "imageSha256": "92480b4f865fd9e7f387cb7070a91853f5415c568b699f08e1ca33268d8a3f0a",
       "annotation": {
         "kind": "arrow",
         "target": [
-          451,
-          787
+          449,
+          774
         ],
         "tail": [
-          650,
-          815
+          624,
+          709
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -581,43 +509,42 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-11",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
             "Abdominal aorta",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "abdominal aorta",
-            "abdominal a."
+            "abdominal aorta"
           ],
-          "explanation": "Supplies abdominal organs and the caudal body through its branches.",
+          "explanation": "Abdominal aorta. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
     },
     {
       "id": "pig-anatomy-12",
-      "name": "Umbilical artery",
+      "name": "Umbilical arteries",
       "expectedImageFile": "pig-anatomy/pig-12.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "0c2a72d89c0aef7b09db2ca28423312228592ae0aeaeceb7e09bc7eda212f0af",
+      "imageSha256": "fcb9912058be78e20b28bf96b7d2127602bf4ada26850f01f2b786f3dadb4c96",
       "annotation": {
         "kind": "arrow",
         "target": [
-          481,
-          913
+          482,
+          944
         ],
         "tail": [
-          250,
-          930
+          657,
+          879
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -634,24 +561,1167 @@
       "questions": [
         {
           "id": "lab-pig-anatomy-12",
-          "question": "Which structure is indicated by the cyan pointer?",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
-            "Umbilical artery",
-            "Common carotid artery",
-            "Axillary vein",
-            "Axillary artery"
+            "Umbilical arteries",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
           ],
           "correct": [
             0
           ],
           "typedAnswers": [
-            "umbilical artery",
             "umbilical arteries",
-            "umbilical a."
+            "umbilical artery"
           ],
-          "explanation": "One of the paired arteries beside the urinary bladder that carry blood toward the placenta.",
+          "explanation": "Umbilical arteries. Anatomical right and left refer to the pig: its right is on the left side of this photograph. The pointer identifies one of the paired arteries flanking the urinary bladder.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-13",
+      "name": "Right internal jugular vein",
+      "expectedImageFile": "pig-anatomy/pig-13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e11d684a1580d1d6cca331139cdb37593638ccc89ae6a122594529db76324c70",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          365,
+          172
+        ],
+        "tail": [
+          190,
+          107
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-13",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right internal jugular vein",
+            "Left internal jugular vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right internal jugular vein"
+          ],
+          "explanation": "Right internal jugular vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-14",
+      "name": "Right external jugular vein",
+      "expectedImageFile": "pig-anatomy/pig-14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "fa213f292e762de8828e2d3c4299491bd4c3ff9279f4e5c51e8d6929cc40803b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          341,
+          211
+        ],
+        "tail": [
+          166,
+          146
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-14",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right external jugular vein",
+            "Left external jugular vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right external jugular vein"
+          ],
+          "explanation": "Right external jugular vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-15",
+      "name": "Right cephalic vein",
+      "expectedImageFile": "pig-anatomy/pig-15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d9d054b84afdebe839045fcbf4326914afde549aa97064895e2351c99a56a52a",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          226,
+          345
+        ],
+        "tail": [
+          51,
+          280
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-15",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right cephalic vein",
+            "Left cephalic vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right cephalic vein"
+          ],
+          "explanation": "Right cephalic vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-16",
+      "name": "Left cephalic vein",
+      "expectedImageFile": "pig-anatomy/pig-16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5faf072deaee54628f3d5d543806fb44ff4957be2df421629145b21a739dccd3",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          588,
+          296
+        ],
+        "tail": [
+          763,
+          231
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-16",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left cephalic vein",
+            "Right cephalic vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left cephalic vein"
+          ],
+          "explanation": "Left cephalic vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-17",
+      "name": "Right subclavian vein",
+      "expectedImageFile": "pig-anatomy/pig-17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "c2fb9ffe74d2e3947c2e6b450814c5dc4df9d903d9be65cf6f035cb77a3aca1a",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          338,
+          266
+        ],
+        "tail": [
+          163,
+          201
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-17",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right subclavian vein",
+            "Left subclavian vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right subclavian vein"
+          ],
+          "explanation": "Right subclavian vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-18",
+      "name": "Left subclavian vein",
+      "expectedImageFile": "pig-anatomy/pig-18.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "6ac6b53a9b0cf7ed328907fe5ce2b1fc25c49b8debeda38562f25f79a3943e3c",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          470,
+          240
+        ],
+        "tail": [
+          645,
+          175
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-18",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left subclavian vein",
+            "Right subclavian vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left subclavian vein"
+          ],
+          "explanation": "Left subclavian vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-19",
+      "name": "Right brachiocephalic vein",
+      "expectedImageFile": "pig-anatomy/pig-19.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "43b5e93fce4aa4ebdbe66a537e8de96d57f4e1354bf20d6ac51fc2cd8826c536",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          381,
+          265
+        ],
+        "tail": [
+          206,
+          200
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-19",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right brachiocephalic vein",
+            "Left brachiocephalic vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right brachiocephalic vein"
+          ],
+          "explanation": "Right brachiocephalic vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-20",
+      "name": "Left brachiocephalic vein",
+      "expectedImageFile": "pig-anatomy/pig-20.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d8c009e298e07232690817e8660d323463144fe64c916290de1f299f428f4b44",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          420,
+          257
+        ],
+        "tail": [
+          245,
+          192
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-20",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left brachiocephalic vein",
+            "Right brachiocephalic vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left brachiocephalic vein"
+          ],
+          "explanation": "Left brachiocephalic vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-21",
+      "name": "Left common carotid artery",
+      "expectedImageFile": "pig-anatomy/pig-21.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "a70d0759a5f4da20cba79320955cc1a06781b5cdfea59f48a31a23371251e418",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          440,
+          189
+        ],
+        "tail": [
+          615,
+          124
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-21",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left common carotid artery",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left common carotid artery"
+          ],
+          "explanation": "Left common carotid artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-22",
+      "name": "Left axillary artery",
+      "expectedImageFile": "pig-anatomy/pig-22.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "74d6dd56be974bff9ef0bb1655eca9e0b9e47c37369669522c8434505f32f396",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          528,
+          280
+        ],
+        "tail": [
+          703,
+          215
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-22",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left axillary artery",
+            "Right axillary artery",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left axillary artery"
+          ],
+          "explanation": "Left axillary artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-23",
+      "name": "Right subclavian artery",
+      "expectedImageFile": "pig-anatomy/pig-23.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "b41d1ece641fb5a812230482c32dedfc566cfedb02a4450089afdc2178287783",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          358,
+          282
+        ],
+        "tail": [
+          183,
+          217
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-23",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right subclavian artery",
+            "Left subclavian artery",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right subclavian artery"
+          ],
+          "explanation": "Right subclavian artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-24",
+      "name": "Left subclavian artery",
+      "expectedImageFile": "pig-anatomy/pig-24.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2614da0b4b3da13020c14eb25ac163edd14a568ea0bdcd8d1919503db2d47ab8",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          451,
+          283
+        ],
+        "tail": [
+          626,
+          218
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-24",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left subclavian artery",
+            "Right subclavian artery",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left subclavian artery"
+          ],
+          "explanation": "Left subclavian artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-25",
+      "name": "Brachiocephalic trunk",
+      "expectedImageFile": "pig-anatomy/pig-25.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "adb672c1e92bf1f792ee8e46132fb922075ca1bfaa3cdfd8b49b24bd506083f8",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          429,
+          292
+        ],
+        "tail": [
+          254,
+          227
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-25",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Brachiocephalic trunk",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "brachiocephalic trunk",
+            "brachiocephalic artery"
+          ],
+          "explanation": "Brachiocephalic trunk. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-26",
+      "name": "Aortic arch",
+      "expectedImageFile": "pig-anatomy/pig-26.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "08e52ac5477c158d65346dd9a614f227c3fa1bbdcd42e703c016b5757ce3c138",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          447,
+          309
+        ],
+        "tail": [
+          622,
+          244
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-26",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Aortic arch",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "aortic arch",
+            "arch of aorta"
+          ],
+          "explanation": "Aortic arch. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-27",
+      "name": "Pulmonary trunk",
+      "expectedImageFile": "pig-anatomy/pig-27.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2679f2dd76d57d414d743daf083d41a56919e4e9a90aee6647581c1c30538fb1",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          429,
+          332
+        ],
+        "tail": [
+          254,
+          267
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-27",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pulmonary trunk",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pulmonary trunk",
+            "main pulmonary artery",
+            "pulmonary artery"
+          ],
+          "explanation": "Pulmonary trunk. Anatomical right and left refer to the pig: its right is on the left side of this photograph. This fetal vessel leaves the right ventricle; vessel type is defined by blood-flow direction, not the paint color.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-28",
+      "name": "Descending (thoracic) aorta",
+      "expectedImageFile": "pig-anatomy/pig-28.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "afb499a3686c02c38c66f942dd62ecc46102a076607eeb7f6105e0d387c2ca9b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          494,
+          388
+        ],
+        "tail": [
+          669,
+          323
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-28",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Descending (thoracic) aorta",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "descending (thoracic) aorta",
+            "descending aorta",
+            "thoracic aorta",
+            "descending thoracic aorta"
+          ],
+          "explanation": "Descending (thoracic) aorta. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-29",
+      "name": "Ductus arteriosus",
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "pig-anatomy-30",
+      "name": "Gonadal arteries",
+      "expectedImageFile": "pig-anatomy/pig-30.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7271f9a4ec1d126127de4d22073a77c7159be76c69abb2e9b02ed1c5a50d8ba5",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          401,
+          811
+        ],
+        "tail": [
+          226,
+          746
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-30",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Gonadal arteries",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "gonadal arteries",
+            "gonadal artery",
+            "right gonadal artery",
+            "testicular artery",
+            "ovarian artery"
+          ],
+          "explanation": "Gonadal arteries. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-31",
+      "name": "Right renal vein",
+      "expectedImageFile": "pig-anatomy/pig-31.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "156ea31e733ef822e69cba35abe820a1faad3dbdd682e7edbac3da86fa6e9be5",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          403,
+          709
+        ],
+        "tail": [
+          228,
+          644
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-31",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right renal vein",
+            "Left renal vein",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right renal vein"
+          ],
+          "explanation": "Right renal vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-32",
+      "name": "Right renal artery",
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "pig-anatomy-33",
+      "name": "Right external iliac artery",
+      "expectedImageFile": "pig-anatomy/pig-33.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "8421bf8d3310afe15bb186ae9ebd84b3db212a571a702eae851767ed02033397",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          415,
+          858
+        ],
+        "tail": [
+          240,
+          793
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-33",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right external iliac artery",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right external iliac artery",
+            "external iliac artery"
+          ],
+          "explanation": "Right external iliac artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-34",
+      "name": "Right femoral artery",
+      "expectedImageFile": "pig-anatomy/pig-34.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "fa05d13457229c1c743e27ba5d2f91b738aab81fa77a58e502a7093f383de66b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          388,
+          911
+        ],
+        "tail": [
+          213,
+          846
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-34",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right femoral artery",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right femoral artery",
+            "femoral artery"
+          ],
+          "explanation": "Right femoral artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-35",
+      "name": "Right femoral vein",
+      "expectedImageFile": "pig-anatomy/pig-35.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "630dfb7676e979a8e91c2c10eed5bdedfc2e32fe37e7ad7ff8f22cc2dd761e98",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          386,
+          938
+        ],
+        "tail": [
+          211,
+          873
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-35",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right femoral vein",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right femoral vein",
+            "femoral vein"
+          ],
+          "explanation": "Right femoral vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
           "requiresModelImage": true
         }
       ]
