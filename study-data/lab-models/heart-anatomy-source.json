@@ -32,7 +32,13 @@
       "aliases": [
         "right atrial chamber"
       ],
-      "explanation": "Receives systemic venous blood and coronary venous blood."
+      "explanation": "Receives systemic venous blood and coronary venous blood.",
+      "circleBounds": [
+        185,
+        920,
+        890,
+        1645
+      ]
     },
     {
       "id": "heart-anatomy-04",
@@ -84,7 +90,13 @@
       "aliases": [
         "right ventricular chamber"
       ],
-      "explanation": "Pumps blood toward the pulmonary trunk."
+      "explanation": "Pumps blood toward the pulmonary trunk.",
+      "circleBounds": [
+        330,
+        1750,
+        820,
+        2440
+      ]
     },
     {
       "id": "heart-anatomy-08",
@@ -109,7 +121,13 @@
       "aliases": [
         "left atrial chamber"
       ],
-      "explanation": "Receives oxygenated blood from pulmonary veins."
+      "explanation": "Receives oxygenated blood from pulmonary veins.",
+      "circleBounds": [
+        1280,
+        1200,
+        1700,
+        1700
+      ]
     },
     {
       "id": "heart-anatomy-10",
@@ -186,19 +204,13 @@
       "aliases": [
         "left ventricular chamber"
       ],
-      "explanation": "Pumps blood into the aorta for systemic circulation."
-    },
-    {
-      "id": "heart-anatomy-16",
-      "name": "Endocardium",
-      "target": [
-        1433,
-        1489
-      ],
-      "aliases": [
-        "endocardial lining"
-      ],
-      "explanation": "The thin endothelial lining of the inner heart chambers and valves. The pointer indicates a lined inner chamber surface."
+      "explanation": "Pumps blood into the aorta for systemic circulation.",
+      "circleBounds": [
+        1125,
+        1765,
+        1460,
+        2385
+      ]
     },
     {
       "id": "heart-anatomy-17",

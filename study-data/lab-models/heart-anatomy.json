@@ -87,17 +87,15 @@
       "name": "Right atrium",
       "expectedImageFile": "heart-anatomy/heart-03.jpg",
       "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "2a5080e9367e4dda0e7239d756853db7545862a789b068a6b73942acd79707e6",
+      "renderMethod": "original-photo-chamber-circle",
+      "imageSha256": "7397322c6c0dd9e2d352862f6913bcf27610f2b1cd06fd343148a045f29ea260",
       "annotation": {
-        "kind": "arrow",
-        "target": [
-          538,
-          1102
-        ],
-        "tail": [
-          118,
-          922
+        "kind": "ellipse",
+        "bounds": [
+          185,
+          920,
+          890,
+          1645
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -114,7 +112,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-03",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which heart chamber is circled in cyan?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -303,17 +301,15 @@
       "name": "Right ventricle",
       "expectedImageFile": "heart-anatomy/heart-07.jpg",
       "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "89af00e4c676358ebc0f6be1835e86e7e5338f23e1da20f7d1419265edc5a089",
+      "renderMethod": "original-photo-chamber-circle",
+      "imageSha256": "cd540c6dc52ab9aa430b0f262148a7e9425a838122e8f6267a5f0f240e64948e",
       "annotation": {
-        "kind": "arrow",
-        "target": [
-          682,
-          2143
-        ],
-        "tail": [
-          262,
-          1963
+        "kind": "ellipse",
+        "bounds": [
+          330,
+          1750,
+          820,
+          2440
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -330,7 +326,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-07",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which heart chamber is circled in cyan?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -410,17 +406,15 @@
       "name": "Left atrium",
       "expectedImageFile": "heart-anatomy/heart-09.jpg",
       "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "7fbb82d849e035655e376cf3eac814652888f0bec68b005d3cf2ac5871dc6654",
+      "renderMethod": "original-photo-chamber-circle",
+      "imageSha256": "c2c545d44888e0f5eb44a87ecdbab1206ddac9126f784a0d53fe982c630390d0",
       "annotation": {
-        "kind": "arrow",
-        "target": [
-          1480,
-          1538
-        ],
-        "tail": [
-          1900,
-          1358
+        "kind": "ellipse",
+        "bounds": [
+          1280,
+          1200,
+          1700,
+          1700
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -437,7 +431,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-09",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which heart chamber is circled in cyan?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -733,17 +727,15 @@
       "name": "Left ventricle",
       "expectedImageFile": "heart-anatomy/heart-15.jpg",
       "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "40c42b982113a9d079fde68645c2d740290e26b22c3c180951eae84f8c83a6fe",
+      "renderMethod": "original-photo-chamber-circle",
+      "imageSha256": "9d8ecc03a4c22a224d48eb12628fd90a08e812432564d7d9e941c5fadc5250e3",
       "annotation": {
-        "kind": "arrow",
-        "target": [
-          1191,
-          2180
-        ],
-        "tail": [
-          1611,
-          2000
+        "kind": "ellipse",
+        "bounds": [
+          1125,
+          1765,
+          1460,
+          2385
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -760,7 +752,7 @@
       "questions": [
         {
           "id": "lab-heart-anatomy-15",
-          "question": "Which heart structure is indicated by the cyan pointer?",
+          "question": "Which heart chamber is circled in cyan?",
           "type": "multiple_choice",
           "difficulty": "easy",
           "options": [
@@ -777,59 +769,6 @@
             "left ventricular chamber"
           ],
           "explanation": "Pumps blood into the aorta for systemic circulation.",
-          "requiresModelImage": true
-        }
-      ]
-    },
-    {
-      "id": "heart-anatomy-16",
-      "name": "Endocardium",
-      "expectedImageFile": "heart-anatomy/heart-16.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "aa626724940763e19443612d27e88ad037b3fef41e8929a3b8322fa793f67580",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          1433,
-          1489
-        ],
-        "tail": [
-          1853,
-          1309
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
-      "view": {
-        "crop": [
-          0,
-          0,
-          2160,
-          2880
-        ],
-        "scale": 1
-      },
-      "questions": [
-        {
-          "id": "lab-heart-anatomy-16",
-          "question": "Which heart structure is indicated by the cyan pointer?",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Endocardium",
-            "Fossa ovalis",
-            "Right atrium",
-            "Pectinate muscles"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "endocardium",
-            "endocardial lining"
-          ],
-          "explanation": "The thin endothelial lining of the inner heart chambers and valves. The pointer indicates a lined inner chamber surface.",
           "requiresModelImage": true
         }
       ]
