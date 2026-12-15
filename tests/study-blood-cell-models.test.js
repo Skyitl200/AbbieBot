@@ -16,3 +16,10 @@ test('typed grading across tests accepts minor typos and parenthetical alternati
  assert.equal(gradeQuestion({type:'fill_blank',answers:['16 cells']},'2 cells'),false);
  assert.equal(gradeQuestion({type:'fill_blank',answers:['ilium'],competingAnswers:['ileum']},'ileum'),false);
 });
+
+test('each cell identification immediately precedes its function in both answer modes',()=>{
+ for(const mode of ['typed','multiple_choice'])for(let repeat=0;repeat<10;repeat++){
+  const qs=labQuestions('blood-cell-models',mode);
+  for(let i=0;i<qs.length;i+=2){assert.equal(qs[i].questionKind,'identification');assert.equal(qs[i+1].questionKind,'function');assert.equal(qs[i].labModelId,qs[i+1].labModelId);assert.match(qs[i].question,/What is this (white|red) blood cell/);}
+ }
+});

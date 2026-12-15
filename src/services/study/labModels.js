@@ -13,7 +13,7 @@ const headNeckMuscles = loadModels('head-neck-muscles.json');
 const arteryModels = loadModels('arteries.json');
 const veinModels = loadModels('veins.json');
 export const LAB_SETS = [
-    { id: 'blood-cell-models', title: 'Models of WBCS + RBC', category: 'blood', showStructureList: true, models: loadModels('blood-cell-models.json') },
+    { id: 'blood-cell-models', title: 'Models of WBCS + RBC', category: 'blood', keepModelQuestionsTogether: true, showStructureList: true, models: loadModels('blood-cell-models.json') },
     { id: '16-day-embryo', title: '3D Model of 16 Day Embryo', category: 'reproductive', showStructureList: true, sharedPhoto: true, models: loadModels('16-day-embryo.json') },
     { id: 'vein-artery-structure', title: 'Veins and Artery 3D Model', category: 'blood-vessels', showStructureList: true, sharedPhoto: true, models: loadModels('vein-artery-structure.json') },
     { id: 'veins', title: 'Veins', category: 'blood-vessels', showStructureList: true, imageCount: 2, itemNoun: 'veins', optionalDetails: true, detailLabels: ['Drains', 'Empties into'], detailPrompts: ['Drains questions', 'Empties into questions'], detailDescription: 'choose whether to include drainage areas and outflow pathways.', models: veinModels, pendingStructures: veinModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their drains and empties-into questions are available when enabled.' },
@@ -151,7 +151,7 @@ export function labModeMessage(owner, selection, detailMask = 0) {
 export function labQuestions(selection, mode, detailMask = 0) {
     if (!['multiple_choice', 'typed'].includes(mode)) throw new Error('Unknown answer mode');
     const models = selectedLabModels(selection);
-    return shuffle(models.flatMap(model => model.questions
+    const groups = models.map(model => model.questions
         .filter(question => question.requiresModelImage && includeLabQuestion(question, detailMask))
         .map(question => {
             const base = { ...question, labModelId: model.id, modelName: model.name };
@@ -159,5 +159,6 @@ export function labQuestions(selection, mode, detailMask = 0) {
             if (mode === 'multiple_choice') return base;
             const { options, correct, ...typed } = base;
             return { ...typed, type: 'fill_blank', question: question.typedQuestion || question.question, answers: [...new Set(question.typedAnswers)], competingAnswers: [...models.filter(other => other.id !== model.id && other.name !== model.name).flatMap(other => other.questions.flatMap(q => q.typedAnswers)), ...(question.targetType === 'action' ? question.incorrectAnswers || [] : [])].filter(answer => !question.typedAnswers.includes(answer)) };
-        })));
+        }));
+    return labSetForSelection(selection).keepModelQuestionsTogether ? shuffle(groups).flat() : shuffle(groups.flat());
 }
