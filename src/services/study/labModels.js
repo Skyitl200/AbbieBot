@@ -14,6 +14,7 @@ const arteryModels = loadModels('arteries.json');
 const veinModels = loadModels('veins.json');
 const pigModels = loadModels('pig-anatomy.json');
 export const LAB_SETS = [
+    { id: 'cardiac-conduction', title: 'Cardiac Conduction 3D Model', category: 'heart', showStructureList: true, sharedPhoto: true, models: loadModels('cardiac-conduction.json') },
     { id: 'pig-anatomy', title: 'Pig Dissection of Veins and Arteries', category: 'blood-vessels', showStructureList: true, imageCount: 1, models: pigModels, pendingStructures: pigModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'These vessels are obscured in this view and have no identification question.' },
     { id: 'blood-cell-models', title: 'Models of WBCS + RBC', category: 'blood', keepModelQuestionsTogether: true, showStructureList: true, models: loadModels('blood-cell-models.json') },
     { id: '16-day-embryo', title: '3D Model of 16 Day Embryo', category: 'reproductive', showStructureList: true, sharedPhoto: true, models: loadModels('16-day-embryo.json') },
@@ -79,6 +80,7 @@ export const LAB_SETS = [
     { id: 'sarcomere', title: '3D Model of Sarcomere', category: 'muscular', showStructureList: true, models: loadModels('sarcomere.json') },
 ];
 export const LAB_CATEGORIES = [
+    { id: 'heart', title: 'Heart' },
     { id: 'blood', title: 'Blood' },
     { id: 'blood-vessels', title: 'Blood Vessels' },
     { id: 'integumentary', title: 'Integumentary System' },
