@@ -13,6 +13,7 @@ const headNeckMuscles = loadModels('head-neck-muscles.json');
 const arteryModels = loadModels('arteries.json');
 const veinModels = loadModels('veins.json');
 export const LAB_SETS = [
+    { id: 'vein-artery-structure', title: 'Veins and Arteries', category: 'blood-vessels', showStructureList: true, sharedPhoto: true, models: loadModels('vein-artery-structure.json') },
     { id: 'veins', title: 'Veins', category: 'blood-vessels', showStructureList: true, imageCount: 2, itemNoun: 'veins', optionalDetails: true, detailLabels: ['Drains', 'Empties into'], detailPrompts: ['Drains questions', 'Empties into questions'], detailDescription: 'choose whether to include drainage areas and outflow pathways.', models: veinModels, pendingStructures: veinModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their drains and empties-into questions are available when enabled.' },
     { id: 'arteries', title: 'Arteries', itemNoun: 'arteries', category: 'blood-vessels', showStructureList: true, imageCount: 2, optionalDetails: true, models: arteryModels, pendingStructures: arteryModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their origin and supply questions are available when enabled.' },
     { id: 'skin-model', title: '3D Skin Model', category: 'integumentary', showStructureList: true, sharedPhoto: true, models: loadModels('skin-model.json') },

@@ -1,0 +1,438 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Blood Vessels",
+  "modelGroup": "Veins and Arteries",
+  "source": "Original user model photograph; eight structures and matching layer locations from the supplied workbook reference. Full native framing retained.",
+  "sourceImageFile": "vein-artery-structure/original.jpg",
+  "sourceImageSha256": "ef2006f06dae4af1576e95101103b5f67f715add8323426a858798e120f1338e",
+  "sourceImageSize": [
+    2475,
+    2160
+  ],
+  "models": [
+    {
+      "id": "vein-artery-structure-01",
+      "name": "Tunica intima",
+      "expectedImageFile": "vein-artery-structure/va-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "665ce7d51867b5f9ad9b3b182c307b710a1aaebad30fbbd07947cde6ae652792",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          650,
+          475
+        ],
+        "tail": [
+          430,
+          420
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tunica intima",
+            "Tunica media",
+            "Valve",
+            "Tunica externa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tunica intima",
+            "tunica interna"
+          ],
+          "explanation": "The innermost vessel-wall layer lines the lumen.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-02",
+      "name": "Tunica media",
+      "expectedImageFile": "vein-artery-structure/va-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9f9cd2dc470efd124c926b0152911e1f51448c83ffac7c0ad86e9bced8f1479f",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          599,
+          520
+        ],
+        "tail": [
+          390,
+          570
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tunica media",
+            "Tunica intima",
+            "Valve",
+            "Tunica externa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tunica media"
+          ],
+          "explanation": "The middle vessel-wall layer contains smooth muscle and elastic tissue.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-03",
+      "name": "Valve",
+      "expectedImageFile": "vein-artery-structure/va-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5c3763d0d5c75a39d1da1271bdf5fd5da75d789fc6ce5f8f8b45a49ce9efcece",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          736,
+          646
+        ],
+        "tail": [
+          470,
+          720
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Valve",
+            "Tunica intima",
+            "Tunica media",
+            "Tunica externa"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "valve",
+            "venous valve"
+          ],
+          "explanation": "Venous valves are folds of the tunica intima that help prevent backflow.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-04",
+      "name": "Tunica externa",
+      "expectedImageFile": "vein-artery-structure/va-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "1b18d1f5cbec266287d9006a490685e6a2722477fa2d5f5f53285bdb2c880db0",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          594,
+          748
+        ],
+        "tail": [
+          360,
+          800
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tunica externa",
+            "Tunica intima",
+            "Tunica media",
+            "Valve"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tunica externa",
+            "tunica adventitia",
+            "adventitia"
+          ],
+          "explanation": "The outer connective-tissue layer supports and anchors the vessel.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-05",
+      "name": "Internal elastic membrane",
+      "expectedImageFile": "vein-artery-structure/va-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "c536c9015c9f11a26d458e90c2f38315728b66c8a6d57eb476b669c6a75b3c03",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1211,
+          597
+        ],
+        "tail": [
+          1400,
+          490
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal elastic membrane",
+            "Tunica intima",
+            "Tunica media",
+            "Valve"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal elastic membrane",
+            "internal elastic lamina"
+          ],
+          "explanation": "The internal elastic membrane lies between the tunica intima and tunica media.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-06",
+      "name": "Basement membrane",
+      "expectedImageFile": "vein-artery-structure/va-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "674f5149283e6fc9ae40713fd69ba1284c2bf3ca4bffb4440905da8d163a1f8e",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1655,
+          638
+        ],
+        "tail": [
+          2020,
+          590
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Basement membrane",
+            "Tunica intima",
+            "Tunica media",
+            "Valve"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "basement membrane",
+            "basal lamina"
+          ],
+          "explanation": "The basement membrane supports the endothelial lining; the gray band is indicated as in the supplied reference.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-07",
+      "name": "Smooth muscle",
+      "expectedImageFile": "vein-artery-structure/va-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "354c7a4a31c49cd58b049dc8a557aa3ef67f1a0ddfb01dd31d1e547751846e31",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1205,
+          743
+        ],
+        "tail": [
+          1400,
+          800
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Smooth muscle",
+            "Tunica intima",
+            "Tunica media",
+            "Valve"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "smooth muscle",
+            "smooth muscle layer"
+          ],
+          "explanation": "Circumferential smooth muscle in the tunica media changes vessel diameter.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "vein-artery-structure-08",
+      "name": "External elastic membrane",
+      "expectedImageFile": "vein-artery-structure/va-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "21f9284b115e618ec2c91d5cd39b0c8ad110424337db6dc70163454bb7e9fcd0",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1220,
+          908
+        ],
+        "tail": [
+          1400,
+          990
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2475,
+          2160
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-vein-artery-structure-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External elastic membrane",
+            "Tunica intima",
+            "Tunica media",
+            "Valve"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external elastic membrane",
+            "external elastic lamina"
+          ],
+          "explanation": "The external elastic membrane separates the tunica media from the tunica externa.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
