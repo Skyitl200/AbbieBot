@@ -1,0 +1,396 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Heart",
+  "modelGroup": "Cardiac Conduction 3D Model",
+  "source": "Original user heart model photograph and supplied Figure 6.4 cardiac conduction reference. Full native framing retained. SA and AV node cards ask about anatomical regions because these nodes are not separately colored in the model.",
+  "sourceImageFile": "cardiac-conduction/original.jpg",
+  "sourceImageSha256": "47a20dcfb34f0869b4bdafb578085a89f977ffad1e81b9dc50ea9ac042282e8e",
+  "sourceImageSize": [
+    790,
+    1024
+  ],
+  "models": [
+    {
+      "id": "cardiac-conduction-01",
+      "name": "SA node",
+      "expectedImageFile": "cardiac-conduction/cardiac-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f4cd2c0c29356c5fa3eebc3cb5f4d3d5cea928021739c8f0b1e43d2cebaaafd6",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          337,
+          306
+        ],
+        "tail": [
+          480,
+          250
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-01",
+          "question": "Which conduction node is normally located in the region indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "SA node",
+            "AV node",
+            "AV bundle",
+            "Right bundle branch"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "sa node",
+            "sinoatrial node",
+            "sinoatrial",
+            "sinus node"
+          ],
+          "explanation": "The sinoatrial node initiates normal cardiac impulses near the superior vena cava\u2013right atrium junction. This pointer indicates its anatomical region; the node is not separately colored on this model.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cardiac-conduction-02",
+      "name": "AV node",
+      "expectedImageFile": "cardiac-conduction/cardiac-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "d0b848e3b6ed24abcc332332c231c4df5b8c7da990340d972c53939fa9e83299",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          307,
+          505
+        ],
+        "tail": [
+          160,
+          450
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-02",
+          "question": "Which conduction node is normally located in the region indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "AV node",
+            "SA node",
+            "AV bundle",
+            "Right bundle branch"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "av node",
+            "atrioventricular node",
+            "atrioventricular"
+          ],
+          "explanation": "The atrioventricular node delays conduction before impulses enter the AV bundle. It lies in the inferior interatrial septal region near the tricuspid valve. The node is not separately colored on this model.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cardiac-conduction-03",
+      "name": "AV bundle",
+      "expectedImageFile": "cardiac-conduction/cardiac-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "51bbf6398a9277938e4263fb386ff520ac82dd7289f1ac1312ca5905f2b5673b",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          310,
+          568
+        ],
+        "tail": [
+          470,
+          540
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "AV bundle",
+            "SA node",
+            "AV node",
+            "Right bundle branch"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "av bundle",
+            "atrioventricular bundle",
+            "bundle of His",
+            "his bundle",
+            "bundle his"
+          ],
+          "explanation": "The AV bundle (bundle of His) conducts impulses from the AV node into the bundle branches near the upper interventricular septum.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cardiac-conduction-04",
+      "name": "Right bundle branch",
+      "expectedImageFile": "cardiac-conduction/cardiac-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "564f4c7634b44a02767bf07b6fe154f80424205725f14963f949936e375e2360",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          300,
+          678
+        ],
+        "tail": [
+          160,
+          620
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right bundle branch",
+            "SA node",
+            "AV node",
+            "AV bundle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right bundle branch",
+            "right atrioventricular bundle branch",
+            "right bundle"
+          ],
+          "explanation": "The right bundle branch travels along the right-ventricular side of the interventricular septum and conducts toward the right ventricular Purkinje network.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cardiac-conduction-05",
+      "name": "Left bundle branch",
+      "expectedImageFile": "cardiac-conduction/cardiac-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "6e4a0bbe0a0da219ef7e152f7c334a1c0d5de2adb6230bc7d54f53c1ae92d5ed",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          337,
+          696
+        ],
+        "tail": [
+          490,
+          650
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left bundle branch",
+            "SA node",
+            "AV node",
+            "AV bundle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left bundle branch",
+            "left atrioventricular bundle branch",
+            "left bundle"
+          ],
+          "explanation": "The left bundle branch travels along the left-ventricular side of the interventricular septum and conducts toward the left ventricular Purkinje network.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cardiac-conduction-06",
+      "name": "Purkinje fibers",
+      "expectedImageFile": "cardiac-conduction/cardiac-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e1d6c7f53d5bc650e58c5b35b959841bdc5baf17859c47384fced076e1f18904",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          471,
+          842
+        ],
+        "tail": [
+          625,
+          790
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Purkinje fibers",
+            "SA node",
+            "AV node",
+            "AV bundle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "purkinje fibers",
+            "purkinje fibres",
+            "purkinje conduction fibers",
+            "purkinje conduction fibres",
+            "conduction fibers"
+          ],
+          "explanation": "Purkinje fibers distribute impulses rapidly through the ventricular myocardium, coordinating ventricular contraction.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "cardiac-conduction-07",
+      "name": "Interventricular septum",
+      "expectedImageFile": "cardiac-conduction/cardiac-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "bb5a07436ce330eb32591d421f8f2ef194359dc9c8d7771c23b731b0bf65bccc",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          321,
+          786
+        ],
+        "tail": [
+          460,
+          820
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          790,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-cardiac-conduction-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Interventricular septum",
+            "SA node",
+            "AV node",
+            "AV bundle"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "interventricular septum",
+            "ventricular septum"
+          ],
+          "explanation": "The interventricular septum is the muscular partition separating the right and left ventricles; bundle branches run along its ventricular surfaces.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
