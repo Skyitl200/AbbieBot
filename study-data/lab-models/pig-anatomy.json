@@ -1,0 +1,657 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Blood Vessels",
+  "modelGroup": "Pig Dissection of Veins and Arteries",
+  "source": "Original user pig dissection photograph; twelve vessel targets mapped from the supplied labeled reference. Full native framing retained.",
+  "sourceImageFile": "pig-anatomy/original.jpg",
+  "sourceImageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+  "sourceImageSize": [
+    864,
+    1152
+  ],
+  "models": [
+    {
+      "id": "pig-anatomy-01",
+      "name": "Common carotid artery",
+      "expectedImageFile": "pig-anatomy/pig-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "1da0bc69766f44836e503e3593df194266461e6f0ad03bb1a2284357cd651c56",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          375,
+          145
+        ],
+        "tail": [
+          235,
+          75
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery",
+            "Internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "common carotid artery",
+            "common carotid",
+            "carotid artery"
+          ],
+          "explanation": "Carries blood toward the head and neck.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-02",
+      "name": "Axillary vein",
+      "expectedImageFile": "pig-anatomy/pig-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "6279c3f02b704fbfc2407fcb6e30dadad3f145c6bdac00df16e5b1ee1fc94503",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          343,
+          255
+        ],
+        "tail": [
+          190,
+          160
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary vein",
+            "Common carotid artery",
+            "Axillary artery",
+            "Internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary vein",
+            "axillary v."
+          ],
+          "explanation": "Drains the forelimb toward the cranial venous circulation.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-03",
+      "name": "Axillary artery",
+      "expectedImageFile": "pig-anatomy/pig-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "e052ea9e00f2e7df0efc597b661b7a35ee1f032828b474211079612fe766184f",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          311,
+          283
+        ],
+        "tail": [
+          170,
+          265
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Axillary artery",
+            "Common carotid artery",
+            "Axillary vein",
+            "Internal jugular vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "axillary artery",
+            "axillary a."
+          ],
+          "explanation": "Supplies the forelimb.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-04",
+      "name": "Internal jugular vein",
+      "expectedImageFile": "pig-anatomy/pig-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f2ec4f5b3c7aaf34922fc3d5c70973b912ae7e9deaf7bd0989d9d94c90c8525e",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          463,
+          151
+        ],
+        "tail": [
+          600,
+          100
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Internal jugular vein",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "internal jugular vein",
+            "internal jugular",
+            "internal jugular v."
+          ],
+          "explanation": "Drains deep structures of the head and neck.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-05",
+      "name": "External jugular vein",
+      "expectedImageFile": "pig-anatomy/pig-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f381bad9a01fd791a0148f23ab4a9a412de552384da48ca14a6d9511b7834a70",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          461,
+          199
+        ],
+        "tail": [
+          620,
+          170
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "External jugular vein",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "external jugular vein",
+            "external jugular",
+            "external jugular v."
+          ],
+          "explanation": "Drains superficial structures of the head and neck.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-06",
+      "name": "Cranial vena cava",
+      "expectedImageFile": "pig-anatomy/pig-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "c162218aa730cec28c5c9bccdb0771653875b616a9b0f466477f3f97170d8574",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          406,
+          310
+        ],
+        "tail": [
+          620,
+          270
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Cranial vena cava",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "cranial vena cava",
+            "cranial caval vein",
+            "superior vena cava"
+          ],
+          "explanation": "Returns blood from the cranial body to the right atrium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-07",
+      "name": "Umbilical vein (cut)",
+      "expectedImageFile": "pig-anatomy/pig-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "ad3bf69b9132f0814dc2d0233095f459bd8ffcc65b58df2346d7978bb1cda5ed",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          392,
+          596
+        ],
+        "tail": [
+          180,
+          595
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Umbilical vein (cut)",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "umbilical vein (cut)",
+            "umbilical vein",
+            "cut umbilical vein"
+          ],
+          "explanation": "The cut umbilical vein carries placental blood toward the fetal liver.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-08",
+      "name": "Renal vein",
+      "expectedImageFile": "pig-anatomy/pig-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "8d39a1acf14bf92d8a0999d00ecdf0d3cb768579b877200bb8d61a96611cf61a",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          462,
+          697
+        ],
+        "tail": [
+          625,
+          625
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Renal vein",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "renal vein",
+            "renal v."
+          ],
+          "explanation": "Drains the kidney into the caudal vena cava.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-09",
+      "name": "Caudal vena cava",
+      "expectedImageFile": "pig-anatomy/pig-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "44adfb0c44df14edea73b66a5e7bea45ee42abe8517261988984cac6ff6d2072",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          420,
+          725
+        ],
+        "tail": [
+          240,
+          725
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-09",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Caudal vena cava",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "caudal vena cava",
+            "caudal caval vein",
+            "inferior vena cava"
+          ],
+          "explanation": "Returns blood from the caudal body toward the right atrium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-10",
+      "name": "Renal artery",
+      "expectedImageFile": "pig-anatomy/pig-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "9415606118be72ede89ddd1659825b1e965d4842c4d3032b24c6e134610cebde",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          465,
+          725
+        ],
+        "tail": [
+          650,
+          765
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-10",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Renal artery",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "renal artery",
+            "renal a."
+          ],
+          "explanation": "Supplies the kidney from the abdominal aorta.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-11",
+      "name": "Abdominal aorta",
+      "expectedImageFile": "pig-anatomy/pig-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "abdac26a268fc31450604ad266a5a0c91b5d6d5e7495e7070e05d6eaa17e11df",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          451,
+          787
+        ],
+        "tail": [
+          650,
+          815
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-11",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Abdominal aorta",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "abdominal aorta",
+            "abdominal a."
+          ],
+          "explanation": "Supplies abdominal organs and the caudal body through its branches.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "pig-anatomy-12",
+      "name": "Umbilical artery",
+      "expectedImageFile": "pig-anatomy/pig-12.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "0c2a72d89c0aef7b09db2ca28423312228592ae0aeaeceb7e09bc7eda212f0af",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          481,
+          913
+        ],
+        "tail": [
+          250,
+          930
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          864,
+          1152
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-12",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Umbilical artery",
+            "Common carotid artery",
+            "Axillary vein",
+            "Axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "umbilical artery",
+            "umbilical arteries",
+            "umbilical a."
+          ],
+          "explanation": "One of the paired arteries beside the urinary bladder that carry blood toward the placenta.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,7 @@ const headNeckMuscles = loadModels('head-neck-muscles.json');
 const arteryModels = loadModels('arteries.json');
 const veinModels = loadModels('veins.json');
 export const LAB_SETS = [
+    { id: 'pig-anatomy', title: 'Pig Dissection of Veins and Arteries', category: 'blood-vessels', showStructureList: true, sharedPhoto: true, models: loadModels('pig-anatomy.json') },
     { id: 'blood-cell-models', title: 'Models of WBCS + RBC', category: 'blood', keepModelQuestionsTogether: true, showStructureList: true, models: loadModels('blood-cell-models.json') },
     { id: '16-day-embryo', title: '3D Model of 16 Day Embryo', category: 'reproductive', showStructureList: true, sharedPhoto: true, models: loadModels('16-day-embryo.json') },
     { id: 'vein-artery-structure', title: 'Veins and Artery 3D Model', category: 'blood-vessels', showStructureList: true, sharedPhoto: true, models: loadModels('vein-artery-structure.json') },
