@@ -18,3 +18,13 @@ test('all cards preserve native framing and have verified assets and distinct ta
  assert.equal(new Set(data.models.map(m=>m.annotation.target.join(','))).size,12);
  for(const m of data.models){assert.equal(hash(m.expectedImageFile),m.imageSha256);assert.deepEqual(m.view,{crop:[0,0,864,1152],scale:1});for(const [x,y] of [m.annotation.target,m.annotation.tail])assert.ok(x>=0&&x<864&&y>=0&&y<1152);}
 });
+
+test('textbook and veterinary vena cava names are interchangeable',()=>{
+ const qs=labQuestions(id,'typed');
+ const cranial=qs.find(q=>q.modelName==='Cranial vena cava');
+ const caudal=qs.find(q=>q.modelName==='Caudal vena cava');
+ for(const answer of ['superior vena cava','anterior vena cava'])assert.ok(gradeQuestion(cranial,answer));
+ for(const answer of ['inferior vena cava','posterior vena cava','inferior posterior vena cava'])assert.ok(gradeQuestion(caudal,answer));
+ assert.equal(gradeQuestion(cranial,'inferior vena cava'),false);
+ assert.equal(gradeQuestion(caudal,'superior vena cava'),false);
+});

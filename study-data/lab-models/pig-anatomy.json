@@ -2,7 +2,7 @@
   "course": "Anatomy and Physiology Lab",
   "category": "Blood Vessels",
   "modelGroup": "Pig Dissection of Veins and Arteries",
-  "source": "Original user pig dissection photograph; twelve vessel targets mapped from the supplied labeled reference. Full native framing retained.",
+  "source": "Original user pig dissection photograph; twelve vessel targets mapped from the supplied labeled reference and reviewed against fetal pig dissection Figures 16.6\u201316.9. Cranial/superior and caudal/inferior/posterior vena cava terminology accepted. Guide-only obscured structures are not assigned speculative pointers. Full native framing retained.",
   "sourceImageFile": "pig-anatomy/original.jpg",
   "sourceImageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
   "sourceImageSize": [
@@ -325,9 +325,10 @@
           "typedAnswers": [
             "cranial vena cava",
             "cranial caval vein",
-            "superior vena cava"
+            "superior vena cava",
+            "anterior vena cava"
           ],
-          "explanation": "Returns blood from the cranial body to the right atrium.",
+          "explanation": "Returns blood from the cranial body to the right atrium. The guide calls this the superior vena cava; cranial vena cava is the veterinary term.",
           "requiresModelImage": true
         }
       ]
@@ -486,9 +487,11 @@
           "typedAnswers": [
             "caudal vena cava",
             "caudal caval vein",
-            "inferior vena cava"
+            "inferior vena cava",
+            "posterior vena cava",
+            "inferior posterior vena cava"
           ],
-          "explanation": "Returns blood from the caudal body toward the right atrium.",
+          "explanation": "Returns blood from the caudal body toward the right atrium. The guide labels this the inferior (posterior) vena cava; caudal vena cava is the veterinary term.",
           "requiresModelImage": true
         }
       ]
