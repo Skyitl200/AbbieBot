@@ -1992,7 +1992,7 @@
       "expectedImageFile": "arteries/arteries-23.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "5b07a8c680d6903f07a61c219b4373f6d513661b365a6793ff65f1e05dfce573",
+      "imageSha256": "bcce18d22b3b722f8edb757d3bc04ad1c544ea5976a8dd85c5b3f6e30f222e04",
       "sourceImageFile": "arteries/original-upper.jpg",
       "sourceImageSize": [
         2160,
@@ -2010,12 +2010,12 @@
       "annotation": {
         "kind": "arrow",
         "target": [
-          1214,
-          2280
+          1211,
+          2246
         ],
         "tail": [
-          1435,
-          2170
+          1432,
+          2137
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -3499,7 +3499,7 @@
       "expectedImageFile": "arteries/arteries-38.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "e653d4bd90789da5f44a25d5bf1e23af34c8be208cec52893b892f2b84424e85",
+      "imageSha256": "ac7289b38263ee5f5d100d51f9cbdc8b7971d550c519a6be569511172a1b94d9",
       "sourceImageFile": "arteries/original-lower.jpg",
       "sourceImageSize": [
         2160,
@@ -3517,11 +3517,11 @@
       "annotation": {
         "kind": "arrow",
         "target": [
-          1330,
+          1395,
           965
         ],
         "tail": [
-          1037,
+          1102,
           820
         ],
         "color": "#00ffff",
