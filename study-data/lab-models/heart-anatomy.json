@@ -1,0 +1,1006 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Heart",
+  "modelGroup": "3D Heart Anatomy",
+  "source": "Original user heart model photograph and supplied Figure 4.3 internal heart anatomy reference. Full native framing retained. Seven structures not clearly exposed are listed without identification questions.",
+  "sourceImageFile": "heart-anatomy/original.jpg",
+  "sourceImageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+  "sourceImageSize": [
+    2160,
+    2880
+  ],
+  "models": [
+    {
+      "id": "heart-anatomy-01",
+      "name": "Pulmonary valve",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "heart-anatomy-02",
+      "name": "Fossa ovalis",
+      "expectedImageFile": "heart-anatomy/heart-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "c98e46e8a6c0628da01ebab4e7ce4b347eb24b267648f9701161f0614182ef8f",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          819,
+          1293
+        ],
+        "tail": [
+          399,
+          1113
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-02",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles",
+            "Coronary sinus opening"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "fossa ovalis",
+            "oval fossa"
+          ],
+          "explanation": "A depression on the interatrial septum, the adult remnant of the fetal foramen ovale.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-03",
+      "name": "Right atrium",
+      "expectedImageFile": "heart-anatomy/heart-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "2a5080e9367e4dda0e7239d756853db7545862a789b068a6b73942acd79707e6",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          538,
+          1102
+        ],
+        "tail": [
+          118,
+          922
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-03",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right atrium",
+            "Left atrium",
+            "Fossa ovalis",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right atrium",
+            "right atrial chamber"
+          ],
+          "explanation": "Receives systemic venous blood and coronary venous blood.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-04",
+      "name": "Pectinate muscles",
+      "expectedImageFile": "heart-anatomy/heart-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "aecab0f7b51c8354092fa3c5063a34549d6e91264d545c3b3ee1ed6227ddc6d0",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          365,
+          1270
+        ],
+        "tail": [
+          25,
+          1090
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-04",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Pectinate muscles",
+            "Fossa ovalis",
+            "Right atrium",
+            "Coronary sinus opening"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "pectinate muscles",
+            "pectinate muscle"
+          ],
+          "explanation": "Comb-like muscular ridges in the atrial wall.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-05",
+      "name": "Coronary sinus opening",
+      "expectedImageFile": "heart-anatomy/heart-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "bda3cc0bc2e83ef57b73a1709209c0a6b60c7915a72b61039e28bb17505c7f86",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          674,
+          1330
+        ],
+        "tail": [
+          254,
+          1150
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-05",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Coronary sinus opening",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "coronary sinus opening",
+            "opening of coronary sinus",
+            "coronary sinus orifice",
+            "coronary sinus"
+          ],
+          "explanation": "The coronary sinus opens into the right atrium and returns venous blood from the myocardium.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-06",
+      "name": "Tricuspid valve",
+      "expectedImageFile": "heart-anatomy/heart-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "124243882aea993330ed5bae7c5d9f808738cbc4afbcd920a995bc91578f3118",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          491,
+          1749
+        ],
+        "tail": [
+          71,
+          1569
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-06",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Tricuspid valve",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "tricuspid valve",
+            "right atrioventricular valve",
+            "right av valve",
+            "tricuspid"
+          ],
+          "explanation": "The right AV valve lies between the right atrium and right ventricle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-07",
+      "name": "Right ventricle",
+      "expectedImageFile": "heart-anatomy/heart-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "89af00e4c676358ebc0f6be1835e86e7e5338f23e1da20f7d1419265edc5a089",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          682,
+          2143
+        ],
+        "tail": [
+          262,
+          1963
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-07",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Right ventricle",
+            "Left ventricle",
+            "Fossa ovalis",
+            "Right atrium"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "right ventricle",
+            "right ventricular chamber"
+          ],
+          "explanation": "Pumps blood toward the pulmonary trunk.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-08",
+      "name": "Trabeculae carneae",
+      "expectedImageFile": "heart-anatomy/heart-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "86750b3e5df5579f321d2b02d0fc0e7bd9114651a53c43c316a5718f7e81a187",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1263,
+          2382
+        ],
+        "tail": [
+          1683,
+          2202
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-08",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Trabeculae carneae",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "trabeculae carneae",
+            "trabeculae carnae",
+            "trabeculae carneae ridges"
+          ],
+          "explanation": "Irregular muscular ridges in the ventricular walls, distinct from atrial pectinate muscles.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-09",
+      "name": "Left atrium",
+      "expectedImageFile": "heart-anatomy/heart-09.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7fbb82d849e035655e376cf3eac814652888f0bec68b005d3cf2ac5871dc6654",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1480,
+          1538
+        ],
+        "tail": [
+          1900,
+          1358
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-09",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left atrium",
+            "Right atrium",
+            "Fossa ovalis",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left atrium",
+            "left atrial chamber"
+          ],
+          "explanation": "Receives oxygenated blood from pulmonary veins.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-10",
+      "name": "Aortic valve",
+      "expectedImageFile": "heart-anatomy/heart-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "699ef8e3deb2d9e6eb5f7ed51691bda030328e507662debf1a30fb8da88f0b94",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1074,
+          1455
+        ],
+        "tail": [
+          654,
+          1275
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-10",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Aortic valve",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "aortic valve",
+            "aortic semilunar valve"
+          ],
+          "explanation": "Controls flow from the left ventricle into the aorta.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-11",
+      "name": "Bicuspid valve",
+      "expectedImageFile": "heart-anatomy/heart-11.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "8a3ec0147b9a998502232d3c735cb377c3d2d477e61f43ce51b19f2dc94de78e",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1380,
+          1740
+        ],
+        "tail": [
+          1800,
+          1560
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-11",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Bicuspid valve",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "bicuspid valve",
+            "mitral valve",
+            "left atrioventricular valve",
+            "left av valve",
+            "bicuspid"
+          ],
+          "explanation": "The mitral or bicuspid valve lies between the left atrium and left ventricle.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-12",
+      "name": "Chordae tendineae",
+      "expectedImageFile": "heart-anatomy/heart-12.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "7744077c72813e9c481db217b20b66a3a101d248841bf420c2298050273c6d90",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1363,
+          1871
+        ],
+        "tail": [
+          1783,
+          1691
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-12",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Chordae tendineae",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "chordae tendineae",
+            "chordae tendinae",
+            "tendinous cords",
+            "chordae"
+          ],
+          "explanation": "Fibrous cords connect AV valve cusps to papillary muscles and help prevent valve prolapse during contraction.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-13",
+      "name": "Interventricular septum",
+      "expectedImageFile": "heart-anatomy/heart-13.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "5ff40d80f15cb5634e7c2ae3e85de1e96ecff215c55feb9b08f3c86d173c12d8",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          967,
+          2180
+        ],
+        "tail": [
+          547,
+          2000
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-13",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Interventricular septum",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "interventricular septum",
+            "ventricular septum"
+          ],
+          "explanation": "The muscular partition between the right and left ventricles.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-14",
+      "name": "Papillary muscles",
+      "expectedImageFile": "heart-anatomy/heart-14.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "ab83159c17309efbd82e6ba9c99b9444d75b7d2ccd72f6e4e31e457a4eb56050",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1301,
+          2081
+        ],
+        "tail": [
+          1721,
+          1901
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-14",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Papillary muscles",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "papillary muscles",
+            "papillary muscle"
+          ],
+          "explanation": "Ventricular muscles that attach to chordae tendineae and stabilize AV valve cusps during ventricular contraction.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-15",
+      "name": "Left ventricle",
+      "expectedImageFile": "heart-anatomy/heart-15.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "40c42b982113a9d079fde68645c2d740290e26b22c3c180951eae84f8c83a6fe",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1191,
+          2180
+        ],
+        "tail": [
+          1611,
+          2000
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-15",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left ventricle",
+            "Right ventricle",
+            "Fossa ovalis",
+            "Right atrium"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left ventricle",
+            "left ventricular chamber"
+          ],
+          "explanation": "Pumps blood into the aorta for systemic circulation.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-16",
+      "name": "Endocardium",
+      "expectedImageFile": "heart-anatomy/heart-16.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "aa626724940763e19443612d27e88ad037b3fef41e8929a3b8322fa793f67580",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1433,
+          1489
+        ],
+        "tail": [
+          1853,
+          1309
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-16",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Endocardium",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "endocardium",
+            "endocardial lining"
+          ],
+          "explanation": "The thin endothelial lining of the inner heart chambers and valves. The pointer indicates a lined inner chamber surface.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-17",
+      "name": "Myocardium",
+      "expectedImageFile": "heart-anatomy/heart-17.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "71c834895d7561a596db805cc88b2c2e63b45b33e05b5731f467ae5bc954ba59",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          1518,
+          2225
+        ],
+        "tail": [
+          1938,
+          2045
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-heart-anatomy-17",
+          "question": "Which heart structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Myocardium",
+            "Fossa ovalis",
+            "Right atrium",
+            "Pectinate muscles"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "myocardium",
+            "cardiac muscle layer",
+            "myocardial layer"
+          ],
+          "explanation": "The thick cardiac muscle layer provides the force of heart contraction.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy-18",
+      "name": "Epicardium",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "heart-anatomy-19",
+      "name": "Pericardium",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "heart-anatomy-20",
+      "name": "Pericardial cavity",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "heart-anatomy-21",
+      "name": "Serous layer of parietal pericardium",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "heart-anatomy-22",
+      "name": "Fibrous layer of parietal pericardium",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    },
+    {
+      "id": "heart-anatomy-23",
+      "name": "Coronary blood vessels",
+      "expectedImageFile": "heart-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "8ff1d24a3502393fa9eee8454ffd746b05ce1ac772c35417b083959296dfaa65",
+      "annotation": null,
+      "view": {
+        "crop": [
+          0,
+          0,
+          2160,
+          2880
+        ],
+        "scale": 1
+      },
+      "questions": []
+    }
+  ]
+}

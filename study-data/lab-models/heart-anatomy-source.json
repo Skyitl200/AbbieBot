@@ -1,0 +1,274 @@
+{
+  "coordinateSystem": "Native 2160 \u00d7 2880 pixels. Textbook Figure 4.3 is the labeling reference. Null targets indicate structures not clearly exposed in this photo.",
+  "items": [
+    {
+      "id": "heart-anatomy-01",
+      "name": "Pulmonary valve",
+      "target": null,
+      "aliases": [
+        "pulmonary semilunar valve"
+      ],
+      "explanation": "Controls flow from the right ventricle into the pulmonary trunk."
+    },
+    {
+      "id": "heart-anatomy-02",
+      "name": "Fossa ovalis",
+      "target": [
+        819,
+        1293
+      ],
+      "aliases": [
+        "oval fossa"
+      ],
+      "explanation": "A depression on the interatrial septum, the adult remnant of the fetal foramen ovale."
+    },
+    {
+      "id": "heart-anatomy-03",
+      "name": "Right atrium",
+      "target": [
+        538,
+        1102
+      ],
+      "aliases": [
+        "right atrial chamber"
+      ],
+      "explanation": "Receives systemic venous blood and coronary venous blood."
+    },
+    {
+      "id": "heart-anatomy-04",
+      "name": "Pectinate muscles",
+      "target": [
+        365,
+        1270
+      ],
+      "aliases": [
+        "pectinate muscle"
+      ],
+      "explanation": "Comb-like muscular ridges in the atrial wall."
+    },
+    {
+      "id": "heart-anatomy-05",
+      "name": "Coronary sinus opening",
+      "target": [
+        674,
+        1330
+      ],
+      "aliases": [
+        "opening of coronary sinus",
+        "coronary sinus orifice",
+        "coronary sinus"
+      ],
+      "explanation": "The coronary sinus opens into the right atrium and returns venous blood from the myocardium."
+    },
+    {
+      "id": "heart-anatomy-06",
+      "name": "Tricuspid valve",
+      "target": [
+        491,
+        1749
+      ],
+      "aliases": [
+        "right atrioventricular valve",
+        "right AV valve",
+        "tricuspid"
+      ],
+      "explanation": "The right AV valve lies between the right atrium and right ventricle."
+    },
+    {
+      "id": "heart-anatomy-07",
+      "name": "Right ventricle",
+      "target": [
+        682,
+        2143
+      ],
+      "aliases": [
+        "right ventricular chamber"
+      ],
+      "explanation": "Pumps blood toward the pulmonary trunk."
+    },
+    {
+      "id": "heart-anatomy-08",
+      "name": "Trabeculae carneae",
+      "target": [
+        1263,
+        2382
+      ],
+      "aliases": [
+        "trabeculae carnae",
+        "trabeculae carneae ridges"
+      ],
+      "explanation": "Irregular muscular ridges in the ventricular walls, distinct from atrial pectinate muscles."
+    },
+    {
+      "id": "heart-anatomy-09",
+      "name": "Left atrium",
+      "target": [
+        1480,
+        1538
+      ],
+      "aliases": [
+        "left atrial chamber"
+      ],
+      "explanation": "Receives oxygenated blood from pulmonary veins."
+    },
+    {
+      "id": "heart-anatomy-10",
+      "name": "Aortic valve",
+      "target": [
+        1074,
+        1455
+      ],
+      "aliases": [
+        "aortic semilunar valve"
+      ],
+      "explanation": "Controls flow from the left ventricle into the aorta."
+    },
+    {
+      "id": "heart-anatomy-11",
+      "name": "Bicuspid valve",
+      "target": [
+        1380,
+        1740
+      ],
+      "aliases": [
+        "mitral valve",
+        "left atrioventricular valve",
+        "left AV valve",
+        "bicuspid"
+      ],
+      "explanation": "The mitral or bicuspid valve lies between the left atrium and left ventricle."
+    },
+    {
+      "id": "heart-anatomy-12",
+      "name": "Chordae tendineae",
+      "target": [
+        1363,
+        1871
+      ],
+      "aliases": [
+        "chordae tendinae",
+        "tendinous cords",
+        "chordae"
+      ],
+      "explanation": "Fibrous cords connect AV valve cusps to papillary muscles and help prevent valve prolapse during contraction."
+    },
+    {
+      "id": "heart-anatomy-13",
+      "name": "Interventricular septum",
+      "target": [
+        967,
+        2180
+      ],
+      "aliases": [
+        "ventricular septum"
+      ],
+      "explanation": "The muscular partition between the right and left ventricles."
+    },
+    {
+      "id": "heart-anatomy-14",
+      "name": "Papillary muscles",
+      "target": [
+        1301,
+        2081
+      ],
+      "aliases": [
+        "papillary muscle"
+      ],
+      "explanation": "Ventricular muscles that attach to chordae tendineae and stabilize AV valve cusps during ventricular contraction."
+    },
+    {
+      "id": "heart-anatomy-15",
+      "name": "Left ventricle",
+      "target": [
+        1191,
+        2180
+      ],
+      "aliases": [
+        "left ventricular chamber"
+      ],
+      "explanation": "Pumps blood into the aorta for systemic circulation."
+    },
+    {
+      "id": "heart-anatomy-16",
+      "name": "Endocardium",
+      "target": [
+        1433,
+        1489
+      ],
+      "aliases": [
+        "endocardial lining"
+      ],
+      "explanation": "The thin endothelial lining of the inner heart chambers and valves. The pointer indicates a lined inner chamber surface."
+    },
+    {
+      "id": "heart-anatomy-17",
+      "name": "Myocardium",
+      "target": [
+        1518,
+        2225
+      ],
+      "aliases": [
+        "cardiac muscle layer",
+        "myocardial layer"
+      ],
+      "explanation": "The thick cardiac muscle layer provides the force of heart contraction."
+    },
+    {
+      "id": "heart-anatomy-18",
+      "name": "Epicardium",
+      "target": null,
+      "aliases": [
+        "visceral pericardium",
+        "visceral layer of serous pericardium"
+      ],
+      "explanation": "The outer heart-wall layer is the visceral layer of the serous pericardium."
+    },
+    {
+      "id": "heart-anatomy-19",
+      "name": "Pericardium",
+      "target": null,
+      "aliases": [
+        "pericardial sac"
+      ],
+      "explanation": "The sac enclosing the heart."
+    },
+    {
+      "id": "heart-anatomy-20",
+      "name": "Pericardial cavity",
+      "target": null,
+      "aliases": [
+        "pericardial space"
+      ],
+      "explanation": "The potential space between visceral and parietal serous pericardium."
+    },
+    {
+      "id": "heart-anatomy-21",
+      "name": "Serous layer of parietal pericardium",
+      "target": null,
+      "aliases": [
+        "parietal serous pericardium",
+        "parietal layer of serous pericardium"
+      ],
+      "explanation": "The serous membrane lining the inner surface of the fibrous pericardium."
+    },
+    {
+      "id": "heart-anatomy-22",
+      "name": "Fibrous layer of parietal pericardium",
+      "target": null,
+      "aliases": [
+        "fibrous pericardium",
+        "fibrous layer of pericardium"
+      ],
+      "explanation": "The tough outer fibrous pericardial sac."
+    },
+    {
+      "id": "heart-anatomy-23",
+      "name": "Coronary blood vessels",
+      "target": null,
+      "aliases": [
+        "coronary vessels"
+      ],
+      "explanation": "Coronary arteries and veins supply and drain the heart muscle."
+    }
+  ]
+}

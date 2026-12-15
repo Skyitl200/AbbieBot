@@ -13,7 +13,9 @@ const headNeckMuscles = loadModels('head-neck-muscles.json');
 const arteryModels = loadModels('arteries.json');
 const veinModels = loadModels('veins.json');
 const pigModels = loadModels('pig-anatomy.json');
+const heartAnatomyModels = loadModels('heart-anatomy.json');
 export const LAB_SETS = [
+    { id: 'heart-anatomy', title: '3D Heart Anatomy', category: 'heart', showStructureList: true, imageCount: 1, models: heartAnatomyModels, pendingStructures: heartAnatomyModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'These textbook structures are not clearly exposed in this photo and have no identification question.' },
     { id: 'cardiac-conduction', title: 'Cardiac Conduction 3D Model', category: 'heart', showStructureList: true, sharedPhoto: true, models: loadModels('cardiac-conduction.json') },
     { id: 'pig-anatomy', title: 'Pig Dissection of Veins and Arteries', category: 'blood-vessels', showStructureList: true, imageCount: 1, models: pigModels, pendingStructures: pigModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'These vessels are obscured in this view and have no identification question.' },
     { id: 'blood-cell-models', title: 'Models of WBCS + RBC', category: 'blood', keepModelQuestionsTogether: true, showStructureList: true, models: loadModels('blood-cell-models.json') },
