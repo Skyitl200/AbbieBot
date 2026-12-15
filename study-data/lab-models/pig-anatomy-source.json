@@ -1,0 +1,358 @@
+{
+  "coordinateSystem": "Native 864 \u00d7 1152 pixels; anatomical right is viewer left. Targets follow the new user photo and Figures 16.6\u201316.9. Null targets indicate obscured vessels, listed without identification questions.",
+  "items": [
+    {
+      "id": "pig-anatomy-01",
+      "name": "Right common carotid artery",
+      "target": [
+        377,
+        164
+      ],
+      "aliases": [
+        "common carotid artery",
+        "common carotid",
+        "carotid artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-02",
+      "name": "Right axillary vein",
+      "target": [
+        273,
+        305
+      ],
+      "aliases": [
+        "axillary vein"
+      ]
+    },
+    {
+      "id": "pig-anatomy-03",
+      "name": "Right axillary artery",
+      "target": [
+        295,
+        283
+      ],
+      "aliases": [
+        "axillary artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-04",
+      "name": "Left internal jugular vein",
+      "target": [
+        454,
+        174
+      ],
+      "aliases": [
+        "internal jugular vein"
+      ]
+    },
+    {
+      "id": "pig-anatomy-05",
+      "name": "Left external jugular vein",
+      "target": [
+        460,
+        199
+      ],
+      "aliases": [
+        "external jugular vein"
+      ]
+    },
+    {
+      "id": "pig-anatomy-06",
+      "name": "Cranial vena cava",
+      "target": [
+        397,
+        312
+      ],
+      "aliases": [
+        "superior vena cava",
+        "anterior vena cava"
+      ]
+    },
+    {
+      "id": "pig-anatomy-07",
+      "name": "Umbilical vein",
+      "target": null,
+      "aliases": [
+        "umbilical vein cut",
+        "cut umbilical vein"
+      ]
+    },
+    {
+      "id": "pig-anatomy-08",
+      "name": "Left renal vein",
+      "target": [
+        458,
+        739
+      ],
+      "aliases": [
+        "renal vein"
+      ]
+    },
+    {
+      "id": "pig-anatomy-09",
+      "name": "Caudal vena cava",
+      "target": [
+        426,
+        755
+      ],
+      "aliases": [
+        "inferior vena cava",
+        "posterior vena cava",
+        "inferior posterior vena cava"
+      ]
+    },
+    {
+      "id": "pig-anatomy-10",
+      "name": "Left renal artery",
+      "target": null,
+      "aliases": [
+        "renal artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-11",
+      "name": "Abdominal aorta",
+      "target": [
+        449,
+        774
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-12",
+      "name": "Umbilical arteries",
+      "target": [
+        482,
+        944
+      ],
+      "aliases": [
+        "umbilical artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-13",
+      "name": "Right internal jugular vein",
+      "target": [
+        365,
+        172
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-14",
+      "name": "Right external jugular vein",
+      "target": [
+        341,
+        211
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-15",
+      "name": "Right cephalic vein",
+      "target": [
+        226,
+        345
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-16",
+      "name": "Left cephalic vein",
+      "target": [
+        588,
+        296
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-17",
+      "name": "Right subclavian vein",
+      "target": [
+        338,
+        266
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-18",
+      "name": "Left subclavian vein",
+      "target": [
+        470,
+        240
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-19",
+      "name": "Right brachiocephalic vein",
+      "target": [
+        381,
+        265
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-20",
+      "name": "Left brachiocephalic vein",
+      "target": [
+        420,
+        257
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-21",
+      "name": "Left common carotid artery",
+      "target": [
+        440,
+        189
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-22",
+      "name": "Left axillary artery",
+      "target": [
+        528,
+        280
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-23",
+      "name": "Right subclavian artery",
+      "target": [
+        358,
+        282
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-24",
+      "name": "Left subclavian artery",
+      "target": [
+        451,
+        283
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-25",
+      "name": "Brachiocephalic trunk",
+      "target": [
+        429,
+        292
+      ],
+      "aliases": [
+        "brachiocephalic artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-26",
+      "name": "Aortic arch",
+      "target": [
+        447,
+        309
+      ],
+      "aliases": [
+        "arch of aorta"
+      ]
+    },
+    {
+      "id": "pig-anatomy-27",
+      "name": "Pulmonary trunk",
+      "target": [
+        429,
+        332
+      ],
+      "aliases": [
+        "main pulmonary artery",
+        "pulmonary artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-28",
+      "name": "Descending (thoracic) aorta",
+      "target": [
+        494,
+        388
+      ],
+      "aliases": [
+        "descending aorta",
+        "thoracic aorta",
+        "descending thoracic aorta"
+      ]
+    },
+    {
+      "id": "pig-anatomy-29",
+      "name": "Ductus arteriosus",
+      "target": null,
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-30",
+      "name": "Gonadal arteries",
+      "target": [
+        401,
+        811
+      ],
+      "aliases": [
+        "gonadal artery",
+        "right gonadal artery",
+        "testicular artery",
+        "ovarian artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-31",
+      "name": "Right renal vein",
+      "target": [
+        403,
+        709
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-32",
+      "name": "Right renal artery",
+      "target": null,
+      "aliases": []
+    },
+    {
+      "id": "pig-anatomy-33",
+      "name": "Right external iliac artery",
+      "target": [
+        415,
+        858
+      ],
+      "aliases": [
+        "external iliac artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-34",
+      "name": "Right femoral artery",
+      "target": [
+        388,
+        911
+      ],
+      "aliases": [
+        "femoral artery"
+      ]
+    },
+    {
+      "id": "pig-anatomy-35",
+      "name": "Right femoral vein",
+      "target": [
+        386,
+        938
+      ],
+      "aliases": [
+        "femoral vein"
+      ]
+    }
+  ]
+}
