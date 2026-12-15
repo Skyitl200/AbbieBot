@@ -1,0 +1,439 @@
+{
+  "course": "Anatomy and Physiology Lab",
+  "category": "Reproductive System",
+  "modelGroup": "3D Model of 16 Day Embryo",
+  "source": "Original user embryo model photograph; eight structures and matching locations from the supplied 16-day embryo workbook reference. Full native framing retained.",
+  "sourceImageFile": "16-day-embryo/original.jpg",
+  "sourceImageSha256": "f6df980584ff719034746c2043cb55b87b1739333e48a6dc9ab5f05f871956a2",
+  "sourceImageSize": [
+    768,
+    1024
+  ],
+  "models": [
+    {
+      "id": "16-day-embryo-01",
+      "name": "Intervillous space",
+      "expectedImageFile": "16-day-embryo/embryo-01.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "8ef124d35e88512729095987b15dc431a9652a04de6621c0543d28605480e248",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          387,
+          295
+        ],
+        "tail": [
+          540,
+          225
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-01",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Intervillous space",
+            "Chorionic villus",
+            "Amniotic cavity",
+            "Ectoderm"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "intervillous space",
+            "intervillous spaces"
+          ],
+          "explanation": "Maternal blood occupies the intervillous spaces surrounding chorionic villi.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-02",
+      "name": "Chorionic villus",
+      "expectedImageFile": "16-day-embryo/embryo-02.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "72a73164ba015eeaa4470ea3e0525187a7ce62b71c097c765b0140c041d7c662",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          249,
+          374
+        ],
+        "tail": [
+          125,
+          410
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-02",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Chorionic villus",
+            "Intervillous space",
+            "Amniotic cavity",
+            "Ectoderm"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "chorionic villus",
+            "chorionic villi"
+          ],
+          "explanation": "Chorionic villi project into the surrounding maternal blood spaces.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-03",
+      "name": "Amniotic cavity",
+      "expectedImageFile": "16-day-embryo/embryo-03.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "03daacd1459180671023383c5c0b8e0afa3a4febef9b7a12c99e7d6d24dfd154",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          369,
+          438
+        ],
+        "tail": [
+          240,
+          440
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-03",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Amniotic cavity",
+            "Intervillous space",
+            "Chorionic villus",
+            "Ectoderm"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "amniotic cavity",
+            "amniotic space"
+          ],
+          "explanation": "The amniotic cavity lies above the embryonic disc, inside the amnion.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-04",
+      "name": "Ectoderm",
+      "expectedImageFile": "16-day-embryo/embryo-04.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "685a57e75f9b01e79da34c974fc08911c685f5f773c997746fee8ff507e4bafb",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          367,
+          453
+        ],
+        "tail": [
+          255,
+          505
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-04",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Ectoderm",
+            "Intervillous space",
+            "Chorionic villus",
+            "Amniotic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "ectoderm",
+            "embryonic ectoderm"
+          ],
+          "explanation": "The ectoderm is the embryonic layer facing the amniotic cavity.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-05",
+      "name": "Endoderm",
+      "expectedImageFile": "16-day-embryo/embryo-05.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "700e04366baf42d0bbedb215c612917c6259abe01994c62e5d8451cde87d459a",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          369,
+          470
+        ],
+        "tail": [
+          260,
+          550
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-05",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Endoderm",
+            "Intervillous space",
+            "Chorionic villus",
+            "Amniotic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "endoderm",
+            "embryonic endoderm"
+          ],
+          "explanation": "The endoderm is the embryonic layer facing the yolk sac.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-06",
+      "name": "Yolk sac",
+      "expectedImageFile": "16-day-embryo/embryo-06.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "c19d1ec4a6b026e16631ff2affa5dcfc259b02aee0caa9237e681fee4ca9f18c",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          375,
+          502
+        ],
+        "tail": [
+          500,
+          555
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-06",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Yolk sac",
+            "Intervillous space",
+            "Chorionic villus",
+            "Amniotic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "yolk sac",
+            "yolk sack",
+            "umbilical vesicle"
+          ],
+          "explanation": "The yolk sac is the yellow sac below the embryonic disc.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-07",
+      "name": "Amnion",
+      "expectedImageFile": "16-day-embryo/embryo-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "79744e18ad4a9682f8a68ff7d74ac05dbcd8933b93451e8265feca4a430a1b62",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          382,
+          415
+        ],
+        "tail": [
+          485,
+          375
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-07",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Amnion",
+            "Intervillous space",
+            "Chorionic villus",
+            "Amniotic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "amnion",
+            "amniotic membrane"
+          ],
+          "explanation": "The amnion is the membrane enclosing the amniotic cavity.",
+          "requiresModelImage": true
+        }
+      ]
+    },
+    {
+      "id": "16-day-embryo-08",
+      "name": "Allantois",
+      "expectedImageFile": "16-day-embryo/embryo-08.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "cc41b8c88a05c9db81df0c04682b0d205b272796d9d7bfbc9e3acd097ba73f64",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          455,
+          448
+        ],
+        "tail": [
+          570,
+          465
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
+      "view": {
+        "crop": [
+          0,
+          0,
+          768,
+          1024
+        ],
+        "scale": 1
+      },
+      "questions": [
+        {
+          "id": "lab-16-day-embryo-08",
+          "question": "Which structure is indicated by the cyan pointer?",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Allantois",
+            "Intervillous space",
+            "Chorionic villus",
+            "Amniotic cavity"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "allantois",
+            "allantoic diverticulum"
+          ],
+          "explanation": "The allantois is the small outpouching extending from the yolk-sac region into the connecting stalk.",
+          "requiresModelImage": true
+        }
+      ]
+    }
+  ]
+}
