@@ -2,9 +2,9 @@
   "course": "Anatomy and Physiology Lab",
   "category": "Blood Vessels",
   "modelGroup": "Pig Dissection of Veins and Arteries",
-  "source": "Updated user-provided vessel-enhanced pig photograph, with the blood vessels labeled in fetal pig dissection Figures 16.6\u201316.9. Original full framing preserved. Obscured structures are listed without speculative identification arrows.",
+  "source": "Original unenhanced user-provided pig dissection photograph, with the blood vessels labeled in fetal pig dissection Figures 16.6\u201316.9. Original full framing preserved. Obscured structures are listed without speculative identification arrows.",
   "sourceImageFile": "pig-anatomy/original.jpg",
-  "sourceImageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+  "sourceImageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
   "sourceImageSize": [
     864,
     1152
@@ -16,16 +16,16 @@
       "expectedImageFile": "pig-anatomy/pig-01.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "0dfe0e9b97e10f8b3b9e67d268fae09025ae39cc28231f65f42108a87a187390",
+      "imageSha256": "2fecfaa3fa865ccf0ab151053d05be2c636ef61c14b8f90a4aa8e8925d98e36c",
       "annotation": {
         "kind": "arrow",
         "target": [
-          377,
-          164
+          375,
+          145
         ],
         "tail": [
-          202,
-          99
+          200,
+          80
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -71,16 +71,16 @@
       "expectedImageFile": "pig-anatomy/pig-02.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "651db7fb718082aa6daa6c1cd1cff48127e7419f7f303f6532aa5b21346ec052",
+      "imageSha256": "a62d8e9db57ddfda145ebef244ff5c2c15405160ce542ecf3588d2b3eb7a792c",
       "annotation": {
         "kind": "arrow",
         "target": [
-          273,
-          305
+          343,
+          255
         ],
         "tail": [
-          98,
-          240
+          168,
+          190
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -124,15 +124,15 @@
       "expectedImageFile": "pig-anatomy/pig-03.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "b0de230e1db2ce220f073ccb769e8110e66a66596aae693f68babaaf94e38166",
+      "imageSha256": "05572f395ad6694dffc5d3e4a2578535ed101542ce280ee949915a69d136112f",
       "annotation": {
         "kind": "arrow",
         "target": [
-          295,
+          311,
           283
         ],
         "tail": [
-          120,
+          136,
           218
         ],
         "color": "#00ffff",
@@ -177,16 +177,16 @@
       "expectedImageFile": "pig-anatomy/pig-04.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "742ffeab33d0ae8131a45a5acc66d3aca2e8344a5e224a31ec7463bea1259522",
+      "imageSha256": "ab029536d78c7b8a14dc082a8961979120916ab7c1c7567b2732b44e1417186d",
       "annotation": {
         "kind": "arrow",
         "target": [
-          454,
-          174
+          463,
+          151
         ],
         "tail": [
-          629,
-          109
+          638,
+          86
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -230,15 +230,15 @@
       "expectedImageFile": "pig-anatomy/pig-05.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "fde8f4f90b81272cd996f4832251b8a49c49513b872828b112c1ba23c6ca933e",
+      "imageSha256": "61eff8323a397c7ed2bb966f7f6aa408c86a73faac6c2bc9cc9b2ce362c046c8",
       "annotation": {
         "kind": "arrow",
         "target": [
-          460,
+          461,
           199
         ],
         "tail": [
-          635,
+          636,
           134
         ],
         "color": "#00ffff",
@@ -283,16 +283,16 @@
       "expectedImageFile": "pig-anatomy/pig-06.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "d5d4a9982acc93495a3e7d545b3f590fcdeffa2a39a454d4295635383859c031",
+      "imageSha256": "2e661450b0b312bb41192fd2613e8683606bb93bf1c2e50c5ae62367682ca2d0",
       "annotation": {
         "kind": "arrow",
         "target": [
-          397,
-          312
+          406,
+          310
         ],
         "tail": [
-          222,
-          247
+          231,
+          245
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -334,11 +334,23 @@
     {
       "id": "pig-anatomy-07",
       "name": "Umbilical vein",
-      "expectedImageFile": "pig-anatomy/original.jpg",
-      "verificationStatus": "reference-only",
-      "renderMethod": "unmodified-reference-photo",
-      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
-      "annotation": null,
+      "expectedImageFile": "pig-anatomy/pig-07.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "680317fced6ad6d8773545aebb181f0cfcac21e7003f72121f93353a129640da",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          392,
+          596
+        ],
+        "tail": [
+          217,
+          531
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
       "view": {
         "crop": [
           0,
@@ -348,7 +360,30 @@
         ],
         "scale": 1
       },
-      "questions": []
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-07",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Umbilical vein",
+            "Right common carotid artery",
+            "Right axillary vein",
+            "Right axillary artery"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "umbilical vein",
+            "umbilical vein cut",
+            "cut umbilical vein"
+          ],
+          "explanation": "Umbilical vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
     },
     {
       "id": "pig-anatomy-08",
@@ -356,16 +391,16 @@
       "expectedImageFile": "pig-anatomy/pig-08.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "6d04e1a55d85899e02ad6309dd41cb4d1206da9055294d4c051dfe32a99e84dd",
+      "imageSha256": "5c22d7b2be43add83336b6292a7e1aad9187b88712d8c7cec9c236e975498bb0",
       "annotation": {
         "kind": "arrow",
         "target": [
-          458,
-          739
+          462,
+          697
         ],
         "tail": [
-          633,
-          674
+          637,
+          632
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -409,16 +444,16 @@
       "expectedImageFile": "pig-anatomy/pig-09.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "9d8c6146bce35c7da92f979007ac06e67f979982317ee0f1e4f804114133e8b2",
+      "imageSha256": "aec64790d5cb397db31f0f369fdc627ea1d22de38e2aba67a0e55cf05a7e4c93",
       "annotation": {
         "kind": "arrow",
         "target": [
-          426,
-          755
+          420,
+          725
         ],
         "tail": [
-          251,
-          690
+          245,
+          660
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -461,11 +496,23 @@
     {
       "id": "pig-anatomy-10",
       "name": "Left renal artery",
-      "expectedImageFile": "pig-anatomy/original.jpg",
-      "verificationStatus": "reference-only",
-      "renderMethod": "unmodified-reference-photo",
-      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
-      "annotation": null,
+      "expectedImageFile": "pig-anatomy/pig-10.jpg",
+      "verificationStatus": "ready",
+      "renderMethod": "original-photo-pointer-overlay",
+      "imageSha256": "f14c35b52db2e01bd8d18a544ae3638b19eef63ea440fc466207cb6430938b9d",
+      "annotation": {
+        "kind": "arrow",
+        "target": [
+          465,
+          725
+        ],
+        "tail": [
+          640,
+          660
+        ],
+        "color": "#00ffff",
+        "outline": "#051b26"
+      },
       "view": {
         "crop": [
           0,
@@ -475,7 +522,29 @@
         ],
         "scale": 1
       },
-      "questions": []
+      "questions": [
+        {
+          "id": "lab-pig-anatomy-10",
+          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
+          "type": "multiple_choice",
+          "difficulty": "easy",
+          "options": [
+            "Left renal artery",
+            "Right renal artery",
+            "Right common carotid artery",
+            "Right axillary vein"
+          ],
+          "correct": [
+            0
+          ],
+          "typedAnswers": [
+            "left renal artery",
+            "renal artery"
+          ],
+          "explanation": "Left renal artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
+          "requiresModelImage": true
+        }
+      ]
     },
     {
       "id": "pig-anatomy-11",
@@ -483,16 +552,16 @@
       "expectedImageFile": "pig-anatomy/pig-11.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "92480b4f865fd9e7f387cb7070a91853f5415c568b699f08e1ca33268d8a3f0a",
+      "imageSha256": "e104e5cfcbd774d0394c461396caf837cbcb38ff57a868414f44098cecf59ef6",
       "annotation": {
         "kind": "arrow",
         "target": [
-          449,
-          774
+          451,
+          787
         ],
         "tail": [
-          624,
-          709
+          626,
+          722
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -535,16 +604,16 @@
       "expectedImageFile": "pig-anatomy/pig-12.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "fcb9912058be78e20b28bf96b7d2127602bf4ada26850f01f2b786f3dadb4c96",
+      "imageSha256": "e5b176002926a0d794690cb20f968e31182d754be89ac4279c4dcd3f3b54b3e0",
       "annotation": {
         "kind": "arrow",
         "target": [
-          482,
-          944
+          481,
+          913
         ],
         "tail": [
-          657,
-          879
+          656,
+          848
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -588,16 +657,16 @@
       "expectedImageFile": "pig-anatomy/pig-13.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "e11d684a1580d1d6cca331139cdb37593638ccc89ae6a122594529db76324c70",
+      "imageSha256": "86caaaae2a8e73eefffdd70ab4e8d1bcfd8e10785641cf751b97733ab156b80a",
       "annotation": {
         "kind": "arrow",
         "target": [
           365,
-          172
+          173
         ],
         "tail": [
           190,
-          107
+          108
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -640,16 +709,16 @@
       "expectedImageFile": "pig-anatomy/pig-14.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "fa213f292e762de8828e2d3c4299491bd4c3ff9279f4e5c51e8d6929cc40803b",
+      "imageSha256": "c5d410dab0abd18c5504569aa4548f04d803f1838be0c44224aa8c6850758ffc",
       "annotation": {
         "kind": "arrow",
         "target": [
-          341,
-          211
+          346,
+          207
         ],
         "tail": [
-          166,
-          146
+          171,
+          142
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -689,23 +758,11 @@
     {
       "id": "pig-anatomy-15",
       "name": "Right cephalic vein",
-      "expectedImageFile": "pig-anatomy/pig-15.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "d9d054b84afdebe839045fcbf4326914afde549aa97064895e2351c99a56a52a",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          226,
-          345
-        ],
-        "tail": [
-          51,
-          280
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -715,49 +772,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-15",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Right cephalic vein",
-            "Left cephalic vein",
-            "Right common carotid artery",
-            "Right axillary vein"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "right cephalic vein"
-          ],
-          "explanation": "Right cephalic vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-16",
       "name": "Left cephalic vein",
-      "expectedImageFile": "pig-anatomy/pig-16.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "5faf072deaee54628f3d5d543806fb44ff4957be2df421629145b21a739dccd3",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          588,
-          296
-        ],
-        "tail": [
-          763,
-          231
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -767,28 +791,7 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-16",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Left cephalic vein",
-            "Right cephalic vein",
-            "Right common carotid artery",
-            "Right axillary vein"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "left cephalic vein"
-          ],
-          "explanation": "Left cephalic vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-17",
@@ -796,16 +799,16 @@
       "expectedImageFile": "pig-anatomy/pig-17.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "c2fb9ffe74d2e3947c2e6b450814c5dc4df9d903d9be65cf6f035cb77a3aca1a",
+      "imageSha256": "cd2dd5b6c3bf98139748c9adde707c23ab1f2b6a7d911dab943e9f7865d449f9",
       "annotation": {
         "kind": "arrow",
         "target": [
-          338,
-          266
+          367,
+          265
         ],
         "tail": [
-          163,
-          201
+          192,
+          200
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -848,16 +851,16 @@
       "expectedImageFile": "pig-anatomy/pig-18.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "6ac6b53a9b0cf7ed328907fe5ce2b1fc25c49b8debeda38562f25f79a3943e3c",
+      "imageSha256": "89102d5c02d37124d5e7f6e6fc0340657bb63be2dddfdb4d46e86bb7c038190a",
       "annotation": {
         "kind": "arrow",
         "target": [
-          470,
-          240
+          451,
+          254
         ],
         "tail": [
-          645,
-          175
+          626,
+          189
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -900,16 +903,16 @@
       "expectedImageFile": "pig-anatomy/pig-19.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "43b5e93fce4aa4ebdbe66a537e8de96d57f4e1354bf20d6ac51fc2cd8826c536",
+      "imageSha256": "a0fe07c2c25e7ee518013a5090cc2d54f29a05802ff652337549416d832b8465",
       "annotation": {
         "kind": "arrow",
         "target": [
-          381,
-          265
+          390,
+          275
         ],
         "tail": [
-          206,
-          200
+          215,
+          210
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -952,16 +955,16 @@
       "expectedImageFile": "pig-anatomy/pig-20.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "d8c009e298e07232690817e8660d323463144fe64c916290de1f299f428f4b44",
+      "imageSha256": "6daa7b2763578411f18b6d9b3fbd2acc66417feed966a86d5ef416c702daf1ba",
       "annotation": {
         "kind": "arrow",
         "target": [
-          420,
-          257
+          417,
+          269
         ],
         "tail": [
-          245,
-          192
+          242,
+          204
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -1004,16 +1007,16 @@
       "expectedImageFile": "pig-anatomy/pig-21.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "a70d0759a5f4da20cba79320955cc1a06781b5cdfea59f48a31a23371251e418",
+      "imageSha256": "a577f32be08185868d4d2158b97ecd751534c5f4e8219d2fcddcb5d2f9fa2118",
       "annotation": {
         "kind": "arrow",
         "target": [
-          440,
-          189
+          443,
+          178
         ],
         "tail": [
-          615,
-          124
+          618,
+          113
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -1056,16 +1059,16 @@
       "expectedImageFile": "pig-anatomy/pig-22.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "74d6dd56be974bff9ef0bb1655eca9e0b9e47c37369669522c8434505f32f396",
+      "imageSha256": "f214e955ac0fd2b89eb62cef4fc6dbf8b39b4678207761f5d0e2e24b590e29c0",
       "annotation": {
         "kind": "arrow",
         "target": [
-          528,
-          280
+          489,
+          255
         ],
         "tail": [
-          703,
-          215
+          664,
+          190
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -1108,16 +1111,16 @@
       "expectedImageFile": "pig-anatomy/pig-23.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "b41d1ece641fb5a812230482c32dedfc566cfedb02a4450089afdc2178287783",
+      "imageSha256": "1a06ead21061e0549f1749eabb20fbe706a29ab5c0d220342fb2e465368137fb",
       "annotation": {
         "kind": "arrow",
         "target": [
-          358,
-          282
+          365,
+          279
         ],
         "tail": [
-          183,
-          217
+          190,
+          214
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -1160,16 +1163,16 @@
       "expectedImageFile": "pig-anatomy/pig-24.jpg",
       "verificationStatus": "ready",
       "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "2614da0b4b3da13020c14eb25ac163edd14a568ea0bdcd8d1919503db2d47ab8",
+      "imageSha256": "22ac274655e535127d88b636e786a425d8bbb3ba8bc949829dcbae112ddec777",
       "annotation": {
         "kind": "arrow",
         "target": [
-          451,
-          283
+          436,
+          273
         ],
         "tail": [
-          626,
-          218
+          611,
+          208
         ],
         "color": "#00ffff",
         "outline": "#051b26"
@@ -1209,23 +1212,11 @@
     {
       "id": "pig-anatomy-25",
       "name": "Brachiocephalic trunk",
-      "expectedImageFile": "pig-anatomy/pig-25.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "adb672c1e92bf1f792ee8e46132fb922075ca1bfaa3cdfd8b49b24bd506083f8",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          429,
-          292
-        ],
-        "tail": [
-          254,
-          227
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1235,50 +1226,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-25",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Brachiocephalic trunk",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "brachiocephalic trunk",
-            "brachiocephalic artery"
-          ],
-          "explanation": "Brachiocephalic trunk. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-26",
       "name": "Aortic arch",
-      "expectedImageFile": "pig-anatomy/pig-26.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "08e52ac5477c158d65346dd9a614f227c3fa1bbdcd42e703c016b5757ce3c138",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          447,
-          309
-        ],
-        "tail": [
-          622,
-          244
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1288,50 +1245,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-26",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Aortic arch",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "aortic arch",
-            "arch of aorta"
-          ],
-          "explanation": "Aortic arch. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-27",
       "name": "Pulmonary trunk",
-      "expectedImageFile": "pig-anatomy/pig-27.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "2679f2dd76d57d414d743daf083d41a56919e4e9a90aee6647581c1c30538fb1",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          429,
-          332
-        ],
-        "tail": [
-          254,
-          267
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1341,51 +1264,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-27",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Pulmonary trunk",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "pulmonary trunk",
-            "main pulmonary artery",
-            "pulmonary artery"
-          ],
-          "explanation": "Pulmonary trunk. Anatomical right and left refer to the pig: its right is on the left side of this photograph. This fetal vessel leaves the right ventricle; vessel type is defined by blood-flow direction, not the paint color.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-28",
       "name": "Descending (thoracic) aorta",
-      "expectedImageFile": "pig-anatomy/pig-28.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "afb499a3686c02c38c66f942dd62ecc46102a076607eeb7f6105e0d387c2ca9b",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          494,
-          388
-        ],
-        "tail": [
-          669,
-          323
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1395,31 +1283,7 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-28",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Descending (thoracic) aorta",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "descending (thoracic) aorta",
-            "descending aorta",
-            "thoracic aorta",
-            "descending thoracic aorta"
-          ],
-          "explanation": "Descending (thoracic) aorta. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-29",
@@ -1427,7 +1291,7 @@
       "expectedImageFile": "pig-anatomy/original.jpg",
       "verificationStatus": "reference-only",
       "renderMethod": "unmodified-reference-photo",
-      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
       "annotation": null,
       "view": {
         "crop": [
@@ -1443,23 +1307,11 @@
     {
       "id": "pig-anatomy-30",
       "name": "Gonadal arteries",
-      "expectedImageFile": "pig-anatomy/pig-30.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "7271f9a4ec1d126127de4d22073a77c7159be76c69abb2e9b02ed1c5a50d8ba5",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          401,
-          811
-        ],
-        "tail": [
-          226,
-          746
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1469,53 +1321,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-30",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Gonadal arteries",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "gonadal arteries",
-            "gonadal artery",
-            "right gonadal artery",
-            "testicular artery",
-            "ovarian artery"
-          ],
-          "explanation": "Gonadal arteries. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-31",
       "name": "Right renal vein",
-      "expectedImageFile": "pig-anatomy/pig-31.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "156ea31e733ef822e69cba35abe820a1faad3dbdd682e7edbac3da86fa6e9be5",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          403,
-          709
-        ],
-        "tail": [
-          228,
-          644
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1525,28 +1340,7 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-31",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Right renal vein",
-            "Left renal vein",
-            "Right common carotid artery",
-            "Right axillary vein"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "right renal vein"
-          ],
-          "explanation": "Right renal vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-32",
@@ -1554,7 +1348,7 @@
       "expectedImageFile": "pig-anatomy/original.jpg",
       "verificationStatus": "reference-only",
       "renderMethod": "unmodified-reference-photo",
-      "imageSha256": "f6e362ba80bb5c1ef8943852b80e57d179b79bc2aff09b080d80a918a2488e55",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
       "annotation": null,
       "view": {
         "crop": [
@@ -1570,23 +1364,11 @@
     {
       "id": "pig-anatomy-33",
       "name": "Right external iliac artery",
-      "expectedImageFile": "pig-anatomy/pig-33.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "8421bf8d3310afe15bb186ae9ebd84b3db212a571a702eae851767ed02033397",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          415,
-          858
-        ],
-        "tail": [
-          240,
-          793
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1596,50 +1378,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-33",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Right external iliac artery",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "right external iliac artery",
-            "external iliac artery"
-          ],
-          "explanation": "Right external iliac artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-34",
       "name": "Right femoral artery",
-      "expectedImageFile": "pig-anatomy/pig-34.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "fa05d13457229c1c743e27ba5d2f91b738aab81fa77a58e502a7093f383de66b",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          388,
-          911
-        ],
-        "tail": [
-          213,
-          846
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1649,50 +1397,16 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-34",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Right femoral artery",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "right femoral artery",
-            "femoral artery"
-          ],
-          "explanation": "Right femoral artery. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     },
     {
       "id": "pig-anatomy-35",
       "name": "Right femoral vein",
-      "expectedImageFile": "pig-anatomy/pig-35.jpg",
-      "verificationStatus": "ready",
-      "renderMethod": "original-photo-pointer-overlay",
-      "imageSha256": "630dfb7676e979a8e91c2c10eed5bdedfc2e32fe37e7ad7ff8f22cc2dd761e98",
-      "annotation": {
-        "kind": "arrow",
-        "target": [
-          386,
-          938
-        ],
-        "tail": [
-          211,
-          873
-        ],
-        "color": "#00ffff",
-        "outline": "#051b26"
-      },
+      "expectedImageFile": "pig-anatomy/original.jpg",
+      "verificationStatus": "reference-only",
+      "renderMethod": "unmodified-reference-photo",
+      "imageSha256": "127b0ccbf45640209b9129b6d6ea7345dbc1e6eac0db98653f50e779624216fe",
+      "annotation": null,
       "view": {
         "crop": [
           0,
@@ -1702,29 +1416,7 @@
         ],
         "scale": 1
       },
-      "questions": [
-        {
-          "id": "lab-pig-anatomy-35",
-          "question": "Which blood vessel is indicated by the cyan pointer? Include right or left when applicable.",
-          "type": "multiple_choice",
-          "difficulty": "easy",
-          "options": [
-            "Right femoral vein",
-            "Right common carotid artery",
-            "Right axillary vein",
-            "Right axillary artery"
-          ],
-          "correct": [
-            0
-          ],
-          "typedAnswers": [
-            "right femoral vein",
-            "femoral vein"
-          ],
-          "explanation": "Right femoral vein. Anatomical right and left refer to the pig: its right is on the left side of this photograph.",
-          "requiresModelImage": true
-        }
-      ]
+      "questions": []
     }
   ]
 }
