@@ -23,7 +23,7 @@
       "questions": [
         {
           "id": "lab-blood-cell-01-identification",
-          "question": "Which blood cell is shown?",
+          "question": "What is this red blood cell?",
           "questionKind": "identification",
           "type": "multiple_choice",
           "difficulty": "easy",
@@ -92,7 +92,7 @@
       "questions": [
         {
           "id": "lab-blood-cell-02-identification",
-          "question": "Which blood cell is shown?",
+          "question": "What is this white blood cell?",
           "questionKind": "identification",
           "type": "multiple_choice",
           "difficulty": "easy",
@@ -159,7 +159,7 @@
       "questions": [
         {
           "id": "lab-blood-cell-03-identification",
-          "question": "Which blood cell is shown?",
+          "question": "What is this white blood cell?",
           "questionKind": "identification",
           "type": "multiple_choice",
           "difficulty": "easy",
@@ -227,7 +227,7 @@
       "questions": [
         {
           "id": "lab-blood-cell-04-identification",
-          "question": "Which blood cell is shown?",
+          "question": "What is this white blood cell?",
           "questionKind": "identification",
           "type": "multiple_choice",
           "difficulty": "easy",
@@ -295,7 +295,7 @@
       "questions": [
         {
           "id": "lab-blood-cell-05-identification",
-          "question": "Which blood cell is shown?",
+          "question": "What is this white blood cell?",
           "questionKind": "identification",
           "type": "multiple_choice",
           "difficulty": "easy",
@@ -361,7 +361,7 @@
       "questions": [
         {
           "id": "lab-blood-cell-06-identification",
-          "question": "Which blood cell is shown?",
+          "question": "What is this white blood cell?",
           "questionKind": "identification",
           "type": "multiple_choice",
           "difficulty": "easy",
