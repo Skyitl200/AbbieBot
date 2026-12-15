@@ -11,8 +11,10 @@ const nerveModels = loadModels('nerves.json');
 const eyeAnatomyModels = loadModels('eye-anatomy.json');
 const headNeckMuscles = loadModels('head-neck-muscles.json');
 const arteryModels = loadModels('arteries.json');
+const veinModels = loadModels('veins.json');
 export const LAB_SETS = [
-    { id: 'arteries', title: 'Arteries', category: 'blood-vessels', showStructureList: true, imageCount: 2, optionalDetails: true, models: arteryModels, pendingStructures: arteryModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their origin and supply questions are available when enabled.' },
+    { id: 'veins', title: 'Veins', category: 'blood-vessels', showStructureList: true, imageCount: 2, itemNoun: 'veins', optionalDetails: true, detailLabels: ['Drains', 'Empties into'], detailPrompts: ['Drains questions', 'Empties into questions'], detailDescription: 'choose whether to include drainage areas and outflow pathways.', models: veinModels, pendingStructures: veinModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their drains and empties-into questions are available when enabled.' },
+    { id: 'arteries', title: 'Arteries', itemNoun: 'arteries', category: 'blood-vessels', showStructureList: true, imageCount: 2, optionalDetails: true, models: arteryModels, pendingStructures: arteryModels.filter(m => m.verificationStatus === 'reference-only').map(m => m.name), pendingNote: 'Identification is unavailable for these obscured vessels; their origin and supply questions are available when enabled.' },
     { id: 'skin-model', title: '3D Skin Model', category: 'integumentary', showStructureList: true, sharedPhoto: true, models: loadModels('skin-model.json') },
     { id: 'compound-microscope', title: 'Anatomy of the Compound Microscope', category: 'histology', showStructureList: true, sharedPhoto: true, models: loadModels('compound-microscope.json') },
     { id: 'anatomical-positions', title: 'Anatomical Positions', category: 'anatomical-terminology', showStructureList: true, models: loadModels('anatomical-positions.json') },
@@ -118,7 +120,7 @@ export function labModelsMessage(owner, categoryId = 'reproductive') {
     const sets = LAB_SETS.filter(set => set.category === category.id);
     const missing = sets.some(set => set.models.some(model => !labModelImage({ labModelId: model.id })));
     return { content: '', embeds: [new EmbedBuilder({ title: `${category.title} · Model Sets`, description: 'Choose a set to study its images together.\n\n' + (missing ? 'Some model photos are unavailable. Sets need all their photos before a quiz can start.' : 'Identify the model or the structure indicated by the arrow. Use multiple choice or type your answer.') })], components: [
-        row(new StringSelectMenuBuilder().setCustomId(`study:labmodels:${owner}`).setPlaceholder('Choose a model set').addOptions(sets.map(set => ({ label: set.title, value: set.id, description: set.imageCount ? `${set.models.length} arteries · ${set.imageCount} original photos` : `${set.models.length} ${set.sharedPhoto ? 'structures · 1 original photo' : 'images studied together'}` })))),
+        row(new StringSelectMenuBuilder().setCustomId(`study:labmodels:${owner}`).setPlaceholder('Choose a model set').addOptions(sets.map(set => ({ label: set.title, value: set.id, description: set.imageCount ? `${set.models.length} ${set.itemNoun || 'structures'} · ${set.imageCount} original photos` : `${set.models.length} ${set.sharedPhoto ? 'structures · 1 original photo' : 'images studied together'}` })))),
         row(new ButtonBuilder().setCustomId(`study:labhome:${owner}`).setLabel('Back to Anatomy and Physiology Lab').setStyle(ButtonStyle.Secondary)),
     ] };
 }
@@ -126,10 +128,12 @@ export function labModeMessage(owner, selection, detailMask = 0) {
     const models = selectedLabModels(selection);
     const set = labSetForSelection(selection);
     const mask = labDetailsMask(detailMask);
-    const optionalText = set.optionalDetails ? `\n\n**Before you begin:** choose whether to include origins and supply areas.\n**Origin questions: ${mask & 1 ? 'ON' : 'OFF'} · Supply questions: ${mask & 2 ? 'ON' : 'OFF'}**\nThen choose your answer mode to start. These choices apply only to your quiz.` : '';
+    const detailLabels = set.detailLabels || ['Origins', 'Supplies'];
+    const detailPrompts = set.detailPrompts || ['Origin questions', 'Supply questions'];
+    const optionalText = set.optionalDetails ? `\n\n**Before you begin:** ${set.detailDescription || 'choose whether to include origins and supply areas.'}\n**${detailPrompts[0]}: ${mask & 1 ? 'ON' : 'OFF'} · ${detailPrompts[1]}: ${mask & 2 ? 'ON' : 'OFF'}**\nThen choose your answer mode to start. These choices apply only to your quiz.` : '';
     const extraRows = set.optionalDetails ? [new ActionRowBuilder().addComponents(
-        new ButtonBuilder().setCustomId(`study:labdetails:${owner}:${selection}:${mask ^ 1}`).setLabel(`Origins: ${mask & 1 ? 'ON' : 'OFF'}`).setStyle(mask & 1 ? ButtonStyle.Success : ButtonStyle.Secondary),
-        new ButtonBuilder().setCustomId(`study:labdetails:${owner}:${selection}:${mask ^ 2}`).setLabel(`Supplies: ${mask & 2 ? 'ON' : 'OFF'}`).setStyle(mask & 2 ? ButtonStyle.Success : ButtonStyle.Secondary),
+        new ButtonBuilder().setCustomId(`study:labdetails:${owner}:${selection}:${mask ^ 1}`).setLabel(`${detailLabels[0]}: ${mask & 1 ? 'ON' : 'OFF'}`).setStyle(mask & 1 ? ButtonStyle.Success : ButtonStyle.Secondary),
+        new ButtonBuilder().setCustomId(`study:labdetails:${owner}:${selection}:${mask ^ 2}`).setLabel(`${detailLabels[1]}: ${mask & 2 ? 'ON' : 'OFF'}`).setStyle(mask & 2 ? ButtonStyle.Success : ButtonStyle.Secondary),
     )] : [];
     return { content: '', embeds: [new EmbedBuilder({ title: 'Choose your answer mode', description: `${set.title} — ${set.imageCount ? `${labQuestions(selection, 'multiple_choice', mask).length} questions from ${set.imageCount} original photos` : `${set.sharedPhoto ? '' : 'all '}${models.length} ${set.sharedPhoto ? 'structures studied from one original photo' : 'photos studied together'}`}. Choose how you want to answer.${optionalText}${set.showStructureList ? `\n\nIncluded structures: ${models.map(model => model.name).join(', ')}.` : ''}${set.pendingStructures?.length ? `\n\nAwaiting a labeled reference: ${set.pendingStructures.join(', ')}. ${set.pendingNote || 'These structures are not included in this quiz yet.'}` : ''}` })], components: [
         row(new StringSelectMenuBuilder().setCustomId(`study:labmode:${owner}:${selection}${set.optionalDetails ? `:${mask}` : ''}`).setPlaceholder('Multiple choice or type in').addOptions(

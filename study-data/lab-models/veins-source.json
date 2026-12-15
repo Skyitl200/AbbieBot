@@ -1,0 +1,588 @@
+{
+  "items": [
+    {
+      "id": "veins-01",
+      "name": "Superficial temporal vein",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        1165,
+        400
+      ],
+      "drains": "Temporal scalp and chewing muscles",
+      "empties": "Retromandibular vein",
+      "aliases": [
+        "superficial temporal v."
+      ],
+      "note": "The lab table summarizes downstream jugular drainage; superficial temporal joins maxillary to form the retromandibular vein, which communicates with internal/external jugular pathways."
+    },
+    {
+      "id": "veins-02",
+      "name": "Facial vein",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        940,
+        650
+      ],
+      "drains": "Face",
+      "empties": "Internal jugular vein via the common facial vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-03",
+      "name": "Superior sagittal sinus",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "drains": "Brain and cranial meninges",
+      "empties": "Confluence of sinuses, then transverse and sigmoid sinuses to internal jugular vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-04",
+      "name": "Inferior sagittal sinus",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "drains": "Medial cerebral hemispheres",
+      "empties": "Straight sinus",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-05",
+      "name": "Internal jugular vein",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        1240,
+        1120
+      ],
+      "drains": "Brain, face and neck",
+      "empties": "Joins subclavian vein to form brachiocephalic vein",
+      "aliases": [],
+      "note": "It joins the subclavian at the venous angle; it does not simply empty into the subclavian as the summary table implies."
+    },
+    {
+      "id": "veins-06",
+      "name": "Occipital vein",
+      "region": "head",
+      "photo": "upper",
+      "target": [
+        1390,
+        350
+      ],
+      "drains": "Posterior scalp",
+      "empties": "External jugular vein through variable occipital venous connections",
+      "aliases": [],
+      "note": "Occipital drainage is variable and also communicates with suboccipital, vertebral and deep cervical venous pathways; external jugular is the lab-table simplification."
+    },
+    {
+      "id": "veins-07",
+      "name": "External jugular vein",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "drains": "Superficial scalp and face",
+      "empties": "Subclavian vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-08",
+      "name": "Vertebral vein",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "drains": "Cervical spinal structures and deep neck muscles",
+      "empties": "Brachiocephalic vein",
+      "aliases": [],
+      "note": "The vertebral vein usually drains to the brachiocephalic vein rather than directly to the subclavian listed in the summary table."
+    },
+    {
+      "id": "veins-09",
+      "name": "Straight sinus",
+      "region": "head",
+      "photo": "upper",
+      "target": null,
+      "drains": "Inferior sagittal sinus and great cerebral vein",
+      "empties": "Confluence of sinuses",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-10",
+      "name": "Subclavian vein",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        725,
+        1375
+      ],
+      "drains": "Upper limb via axillary vein",
+      "empties": "Brachiocephalic vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-11",
+      "name": "Brachiocephalic vein",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        1170,
+        1345
+      ],
+      "drains": "Internal jugular, subclavian and vertebral veins and other tributaries",
+      "empties": "Superior vena cava",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-12",
+      "name": "Superior vena cava",
+      "region": "thorax",
+      "photo": "upper",
+      "target": [
+        1030,
+        1510
+      ],
+      "drains": "Upper body via brachiocephalic and azygos veins",
+      "empties": "Right atrium",
+      "aliases": [
+        "SVC"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-13",
+      "name": "Radial veins",
+      "region": "upper",
+      "photo": "upper",
+      "target": null,
+      "drains": "Lateral hand and forearm",
+      "empties": "Brachial veins",
+      "aliases": [
+        "radial vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-14",
+      "name": "Ulnar veins",
+      "region": "upper",
+      "photo": "upper",
+      "target": null,
+      "drains": "Medial hand and forearm",
+      "empties": "Brachial veins",
+      "aliases": [
+        "ulnar vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-15",
+      "name": "Brachial veins",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        630,
+        1660
+      ],
+      "drains": "Deep upper limb via radial and ulnar veins",
+      "empties": "Axillary vein",
+      "aliases": [
+        "brachial vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-16",
+      "name": "Median cubital vein",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        445,
+        2555
+      ],
+      "drains": "Superficial venous blood across anterior elbow",
+      "empties": "Basilic vein, connecting cephalic and basilic veins",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-17",
+      "name": "Basilic vein",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        550,
+        2040
+      ],
+      "drains": "Medial hand, forearm and arm",
+      "empties": "Joins brachial veins to form axillary vein",
+      "aliases": [],
+      "note": "The lab table summarizes its connection as brachial; anatomically the basilic and brachial veins unite to form the axillary vein."
+    },
+    {
+      "id": "veins-18",
+      "name": "Cephalic vein",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        375,
+        1950
+      ],
+      "drains": "Lateral hand, forearm and arm",
+      "empties": "Axillary vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-19",
+      "name": "Axillary vein",
+      "region": "upper",
+      "photo": "upper",
+      "target": [
+        745,
+        1500
+      ],
+      "drains": "Upper limb via brachial, basilic and cephalic veins",
+      "empties": "Subclavian vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-20",
+      "name": "Hepatic veins",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        825,
+        2105
+      ],
+      "drains": "Liver",
+      "empties": "Inferior vena cava",
+      "aliases": [
+        "hepatic vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-21",
+      "name": "Suprarenal veins",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": null,
+      "drains": "Adrenal glands",
+      "empties": "Right: inferior vena cava; left: left renal vein",
+      "aliases": [
+        "suprarenal vein",
+        "adrenal vein",
+        "adrenal veins"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-22",
+      "name": "Renal veins",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        1260,
+        2355
+      ],
+      "drains": "Kidneys",
+      "empties": "Inferior vena cava",
+      "aliases": [
+        "renal vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-23",
+      "name": "Gonadal veins",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": null,
+      "drains": "Ovaries or testes",
+      "empties": "Right: inferior vena cava; left: left renal vein",
+      "aliases": [
+        "gonadal vein",
+        "ovarian vein",
+        "testicular vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-24",
+      "name": "Lumbar veins",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": null,
+      "drains": "Posterior abdominal wall and spinal structures",
+      "empties": "Inferior vena cava",
+      "aliases": [
+        "lumbar vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-25",
+      "name": "Inferior vena cava",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": [
+        1125,
+        2605
+      ],
+      "drains": "Lower body via common iliac, lumbar, renal, hepatic and other tributaries",
+      "empties": "Right atrium",
+      "aliases": [
+        "IVC"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-26",
+      "name": "Median sacral vein",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": null,
+      "drains": "Sacrum and coccyx",
+      "empties": "Left common iliac vein",
+      "aliases": [
+        "middle sacral vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-27",
+      "name": "Ascending lumbar veins",
+      "region": "abdomen",
+      "photo": "upper",
+      "target": null,
+      "drains": "Lumbar venous connections and posterior body wall",
+      "empties": "Right: azygos vein; left: hemiazygos vein",
+      "aliases": [
+        "ascending lumbar vein"
+      ],
+      "note": "Ascending lumbar veins connect lumbar venous drainage to the azygos/hemiazygos system."
+    },
+    {
+      "id": "veins-28",
+      "name": "Inferior mesenteric vein",
+      "region": "portal",
+      "photo": "upper",
+      "target": null,
+      "drains": "Distal colon and upper rectum",
+      "empties": "Splenic vein",
+      "aliases": [
+        "IMV"
+      ],
+      "note": "The inferior mesenteric vein most often joins the splenic vein; anatomical variants occur."
+    },
+    {
+      "id": "veins-29",
+      "name": "Superior mesenteric vein",
+      "region": "portal",
+      "photo": "upper",
+      "target": [
+        1115,
+        2390
+      ],
+      "drains": "Small intestine and proximal colon (midgut)",
+      "empties": "Hepatic portal vein after joining splenic vein",
+      "aliases": [
+        "SMV"
+      ],
+      "note": "The superior mesenteric and splenic veins unite to form the hepatic portal vein."
+    },
+    {
+      "id": "veins-30",
+      "name": "Splenic vein",
+      "region": "portal",
+      "photo": "upper",
+      "target": [
+        1300,
+        2275
+      ],
+      "drains": "Spleen and pancreas, with gastric tributaries",
+      "empties": "Hepatic portal vein after joining superior mesenteric vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-31",
+      "name": "Gastric veins",
+      "region": "portal",
+      "photo": "upper",
+      "target": null,
+      "drains": "Stomach",
+      "empties": "Hepatic portal vein",
+      "aliases": [
+        "gastric vein"
+      ],
+      "note": "Left/right gastric veins drain to the portal vein; short gastric and left gastro-omental veins drain through the splenic vein."
+    },
+    {
+      "id": "veins-32",
+      "name": "Hepatic portal vein",
+      "region": "portal",
+      "photo": "upper",
+      "target": [
+        1050,
+        2234
+      ],
+      "drains": "Digestive organs, spleen, pancreas and gallbladder",
+      "empties": "Liver sinusoids",
+      "aliases": [
+        "portal vein",
+        "hepatic portal"
+      ],
+      "note": "Portal blood enters liver sinusoids before returning through hepatic veins to the inferior vena cava."
+    },
+    {
+      "id": "veins-33",
+      "name": "Small saphenous vein",
+      "region": "lower",
+      "photo": "lower",
+      "target": null,
+      "drains": "Superficial lateral foot and posterior lower leg",
+      "empties": "Popliteal vein",
+      "aliases": [
+        "lesser saphenous vein",
+        "short saphenous vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-34",
+      "name": "Posterior tibial veins",
+      "region": "lower",
+      "photo": "lower",
+      "target": null,
+      "drains": "Posterior lower leg and plantar foot",
+      "empties": "Popliteal vein via tibioperoneal venous trunk",
+      "aliases": [
+        "posterior tibial vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-35",
+      "name": "Fibular veins",
+      "region": "lower",
+      "photo": "lower",
+      "target": null,
+      "drains": "Lateral lower leg",
+      "empties": "Popliteal vein via tibioperoneal venous trunk",
+      "aliases": [
+        "fibular vein",
+        "peroneal vein",
+        "peroneal veins"
+      ],
+      "note": "The table simplifies the route to popliteal; fibular and posterior tibial veins commonly join before reaching it."
+    },
+    {
+      "id": "veins-36",
+      "name": "Anterior tibial veins",
+      "region": "lower",
+      "photo": "lower",
+      "target": null,
+      "drains": "Anterior lower leg and dorsal foot",
+      "empties": "Popliteal vein",
+      "aliases": [
+        "anterior tibial vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-37",
+      "name": "Popliteal vein",
+      "region": "lower",
+      "photo": "lower",
+      "target": null,
+      "drains": "Deep lower leg and knee, including small saphenous drainage",
+      "empties": "Femoral vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-38",
+      "name": "Great saphenous vein",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        965,
+        2450
+      ],
+      "drains": "Superficial medial foot, leg and thigh",
+      "empties": "Femoral vein",
+      "aliases": [
+        "greater saphenous vein",
+        "long saphenous vein"
+      ],
+      "note": ""
+    },
+    {
+      "id": "veins-39",
+      "name": "Femoral vein",
+      "region": "lower",
+      "photo": "lower",
+      "target": [
+        850,
+        1020
+      ],
+      "drains": "Deep thigh and lower limb via popliteal and great saphenous veins",
+      "empties": "External iliac vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-40",
+      "name": "External iliac vein",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        960,
+        420
+      ],
+      "drains": "Lower limb via femoral vein",
+      "empties": "Common iliac vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-41",
+      "name": "Internal iliac vein",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        1025,
+        277
+      ],
+      "drains": "Pelvic wall and viscera",
+      "empties": "Common iliac vein",
+      "aliases": [],
+      "note": ""
+    },
+    {
+      "id": "veins-42",
+      "name": "Common iliac vein",
+      "region": "pelvis",
+      "photo": "lower",
+      "target": [
+        1210,
+        150
+      ],
+      "drains": "Pelvis and lower limb via internal and external iliac veins",
+      "empties": "Inferior vena cava",
+      "aliases": [],
+      "note": ""
+    }
+  ]
+}
